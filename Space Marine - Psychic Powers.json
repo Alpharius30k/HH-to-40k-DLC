@@ -47,6 +47,14 @@
             "typeId": "9b8f-694b-e5e-b573"
           }
         ]
+      },
+      {
+        "name": "Prophet of the Dark Lords (Psyker Level 5)",
+        "id": "6325-5b1f-0417-d6dd",
+        "hidden": false,
+        "typeId": "9cc3-6d83-4dd3-9b64",
+        "typeName": "Abilities",
+        "characteristics": [{"name": "Description", "$text": "**Lorgar** has the psychic abilities listed in the Psychic Abilities section.", "typeId": "9b8f-694b-e5e-b573"}]
       }
     ],
     "sharedRules": [
@@ -63,6 +71,7 @@
         "id": "c02f-fd30-e9d5-f7a5",
         "hidden": false,
         "import": true,
+        "sortIndex": 1,
         "type": "upgrade",
         "constraints": [
           {"id": "1d1b-eebb-6115-9003", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
@@ -161,6 +170,7 @@
         "id": "322c-89a6-7f84-e3f7",
         "hidden": false,
         "import": true,
+        "sortIndex": 1,
         "type": "upgrade",
         "profiles": [
           {
@@ -202,6 +212,333 @@
                 "name": "Descriptions",
                 "$text": "In your Command phase, if this unit is unengaged and not **battle-shocked**, you can use this ability. If you do make a **psychic roll** on 1D6: \n- On a a 1: **Lion El'Jonson: Lord of the First** is **Battle-shocked**\n\n\n- Else: While a friendly ^^**Dark Angels**^^ unit is within 6\" of this unit, that unit has Feel No Pain 5+ against **psychic** attacks and **mortal** wounds.",
                 "typeId": "1917-301f-5d49-2f76"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Divination",
+        "id": "2ba7-bfde-4c96-3399",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "entryLinks": [{"name": "Aetheric Lightning", "id": "64ce-d76e-9f44-0435", "hidden": false, "import": true, "targetId": "7685-7a57-3161-efb9", "type": "selectionEntry"}],
+        "infoLinks": [
+          {"name": "Psychic", "id": "9eeb-b567-fd27-077a", "hidden": false, "targetId": "e9c4-2bb8-12ee-cd1b", "type": "rule"},
+          {"name": "Precision", "id": "f750-5782-ed3d-f35d", "hidden": false, "targetId": "9143-31ae-e0a6-6007", "type": "rule"},
+          {"name": "Indirect Fire", "id": "4b91-602f-2320-230d", "hidden": false, "targetId": "4ddd-4e29-acdd-5e6d", "type": "rule"}
+        ],
+        "modifiers": [
+          {
+            "field": "name",
+            "type": "append",
+            "value": "- Diviner",
+            "conditions": [{"childId": "4f3a-f0f7-6647-348d", "childName": "Epic Hero", "field": "selections", "scope": "ancestor", "shared": true, "type": "notInstanceOf", "value": 1}]
+          },
+          {
+            "affects": "profiles.Unit",
+            "field": "name",
+            "type": "append",
+            "value": "- Diviner",
+            "conditions": [{"childId": "4f3a-f0f7-6647-348d", "childName": "Epic Hero", "field": "selections", "scope": "ancestor", "shared": true, "type": "notInstanceOf", "value": 1}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Divination",
+            "id": "e369-8201-4de4-4406",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "18\"", "typeId": "9896-9419-16a1-92fc"},
+              {"name": "A", "$text": "1", "typeId": "3bb-c35f-f54-fb08"},
+              {"name": "BS", "$text": "2+", "typeId": "94d-8a98-cf90-183e"},
+              {"name": "S", "$text": "6", "typeId": "2229-f494-25db-c5d3"},
+              {"name": "AP", "$text": "-4", "typeId": "9ead-8a10-520-de15"},
+              {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
+              {"name": "Keywords", "$text": "Precision, Indirect Fire, Psychic", "typeId": "7f1b-8591-2fcf-d01c"},
+              {"name": "Weapon Type", "$text": "Psychic", "typeId": "d9da-56f2-8362-c7d8"}
+            ]
+          },
+          {
+            "name": "Divination (Psychic level 2)",
+            "id": "c3ac-84a9-2360-da6d",
+            "hidden": false,
+            "typeId": "7e03-38c2-7fea-e955",
+            "typeName": "Psychic Abilities",
+            "characteristics": [
+              {
+                "name": "Descriptions",
+                "$text": "In your **shooting phase** if this model is not **battle-shocked** and has not **shot** it can use this instead. Select 1 **friendly unit** withing 12\". It gains **Precision** on **critical hits** or this model can make a **psychic roll** on 1D6:\n- On a 1: This unit is **battle-shocked**\n- Else it gains **Precision** on **natural hit rolls** of 5 instead",
+                "typeId": "1917-301f-5d49-2f76"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Thaumaturgy",
+        "id": "7715-bdcf-5023-7c2d",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "entryLinks": [{"name": "Aetheric Lightning", "id": "83e3-ef14-b5ce-1c9a", "hidden": false, "import": true, "targetId": "7685-7a57-3161-efb9", "type": "selectionEntry"}],
+        "infoLinks": [
+          {"name": "Blast", "id": "4c5d-c73d-0ef9-462d", "hidden": false, "targetId": "6c1f-1cf7-ff25-c99e", "type": "rule"},
+          {"name": "Anti", "id": "e823-bac6-ed7e-9128", "hidden": false, "targetId": "4111-82e3-9444-e942", "type": "rule"},
+          {"name": "Psychic", "id": "37a5-ca88-e493-f6c2", "hidden": false, "targetId": "e9c4-2bb8-12ee-cd1b", "type": "rule"},
+          {"name": "Torrent", "id": "823e-8f9e-1c28-bf91", "hidden": false, "targetId": "5edf-d619-23e0-9b56", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Thaumaturgy",
+            "id": "cfbd-f74d-a698-0169",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "12\"", "typeId": "9896-9419-16a1-92fc"},
+              {"name": "A", "$text": "3", "typeId": "3bb-c35f-f54-fb08"},
+              {"name": "BS", "$text": "N/A", "typeId": "94d-8a98-cf90-183e"},
+              {"name": "S", "$text": "4", "typeId": "2229-f494-25db-c5d3"},
+              {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
+              {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
+              {"name": "Keywords", "$text": "Torrent, Blast 1, Anti-Daemon 2+, Psychic", "typeId": "7f1b-8591-2fcf-d01c"},
+              {"name": "Weapon Type", "$text": "Psychic", "typeId": "d9da-56f2-8362-c7d8"}
+            ]
+          },
+          {
+            "name": "Thaumaturgy (Psychic Level 1)",
+            "id": "4d63-63dd-9df7-8e33",
+            "hidden": false,
+            "typeId": "7e03-38c2-7fea-e955",
+            "typeName": "Psychic Abilities",
+            "characteristics": [
+              {
+                "name": "Descriptions",
+                "$text": "In your **shooting phase** if this model is not **battle-shocked** and has not **shot** this model can make a **psychic roll** on 1D6:\n- On a 1: This unit is **battle-shocked**\n- Else: Select one **friendly non-vehicle** unit withing 12\". Roll a dice for each model below its **starting wounds**. For each 5+ that model **restores** 1 **wound**",
+                "typeId": "1917-301f-5d49-2f76"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Anathemata",
+        "id": "18b8-e9c0-c5b1-3302",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "entryLinks": [{"name": "Aetheric Lightning", "id": "96f5-529b-304c-9f8e", "hidden": false, "import": true, "targetId": "7685-7a57-3161-efb9", "type": "selectionEntry"}],
+        "infoLinks": [
+          {"name": "Devastating Wounds", "id": "76a9-78dd-c3de-db02", "hidden": false, "targetId": "be1e-ac8e-1e2c-3528", "type": "rule"},
+          {"name": "Psychic", "id": "a228-5704-514c-4de5", "hidden": false, "targetId": "e9c4-2bb8-12ee-cd1b", "type": "rule"},
+          {"name": "Anti", "id": "5a7e-2275-73ae-60cc", "hidden": false, "targetId": "4111-82e3-9444-e942", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Void Dart",
+            "id": "7896-7338-1f42-cfb7",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "18\"", "typeId": "9896-9419-16a1-92fc"},
+              {"name": "A", "$text": "12", "typeId": "3bb-c35f-f54-fb08"},
+              {"name": "BS", "$text": "2+", "typeId": "94d-8a98-cf90-183e"},
+              {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
+              {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
+              {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
+              {"name": "Keywords", "$text": "Anti-Daemon 2+, Devastating Wounds, Psychic", "typeId": "7f1b-8591-2fcf-d01c"},
+              {"name": "Weapon Type", "$text": "Psychic", "typeId": "d9da-56f2-8362-c7d8"}
+            ]
+          },
+          {
+            "name": "Seal the Veil (Psychic Level 1)",
+            "id": "314d-76ed-2609-d9cb",
+            "hidden": false,
+            "typeId": "7e03-38c2-7fea-e955",
+            "typeName": "Psychic Abilities",
+            "characteristics": [
+              {
+                "name": "Descriptions",
+                "$text": "If this model is not **battle-shocked**, in your shooting phase if this model has not shot it can select 1 **Daemon**/**Corrupted** unit withing 18\" and **line of sight** then it must make a **psychic roll** on 1D6:\n- On a 1: This unit is **battle-shocked**\n- Else: That targeted unit has -1 **Strength** and **Toughness** till the end of your **next turn**",
+                "typeId": "1917-301f-5d49-2f76"
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "009a-9811-99c8-ab31",
+                    "childName": "Loyalist",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Breach the Veil (Psychic Level 2)",
+            "id": "fa91-337a-5b15-11ac",
+            "hidden": false,
+            "typeId": "7e03-38c2-7fea-e955",
+            "typeName": "Psychic Abilities",
+            "characteristics": [
+              {
+                "name": "Descriptions",
+                "$text": "If this model is not **battle-shocked** instead of shooting in your **shooting phase** select 1 point withing 12\" of this model and 3\" away from all **enemy units** then this model makes a **psychic roll** on 1D6:\n- On a 1: This model suffers D3 **psychic mortal wounds** and is **battle-shocked**\n- Else: Roll 1D6+1D3 and depending on the roll you can spawn in 1 **Daemon** unit:\n           - 2: This model suffers D3 **Psychic Mortal Wounds**\n           - 3: 3 **Nurglings**\n           - 4: 5 **Flesh Hounds**\n           - 5: 10 **Pink Horrors**\n           - 6: 5 **Daemonetts**\n           - 7: 10 **Plauge Bearers**\n           - 8: 10 **Bloodletters**\n           - 9: 3 **Flamers of Tzeench**",
+                "typeId": "1917-301f-5d49-2f76"
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "d4b8-2b6d-8f77-fed4",
+                    "childName": "Traitor",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Diabolism",
+        "id": "da67-9c77-af55-ebd9",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 17,
+        "type": "upgrade",
+        "infoLinks": [
+          {"name": "Psychic", "id": "308a-bf24-b396-c6f4", "hidden": false, "targetId": "e9c4-2bb8-12ee-cd1b", "type": "rule"},
+          {"name": "Lethal Hits", "id": "1681-c01b-4d51-48a1", "hidden": false, "targetId": "d1d1-611e-5191-1095", "type": "rule"},
+          {"name": "Devastating Wounds", "id": "9ef2-a7de-8a48-6a2b", "hidden": false, "targetId": "be1e-ac8e-1e2c-3528", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "A Dark and Terrible Power (Psychic Level 3)",
+            "id": "2d01-43d4-392f-256a",
+            "hidden": false,
+            "typeId": "7e03-38c2-7fea-e955",
+            "typeName": "Psychic Abilities",
+            "characteristics": [
+              {
+                "name": "Descriptions",
+                "$text": "In the charge phase if this model is not **battle-shocked** it can make a **Psychic Roll** on 1D6-1:\n- On a 1: This unit is **battle-shocked**, this model suffers 1 **psychic mortal wound** and all **models** in this unit gain +1 **Strength** and **Toughness** till the end of the turn\n- Else: This unit gains **Hammer of Wrath (3)** and +1 **Strength** and **Toughness** till the start of your next turn",
+                "typeId": "1917-301f-5d49-2f76"
+              }
+            ]
+          },
+          {
+            "name": "Hellfire",
+            "id": "ff5b-8748-86b8-61d3",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "12\"", "typeId": "9896-9419-16a1-92fc"},
+              {"name": "A", "$text": "4", "typeId": "3bb-c35f-f54-fb08"},
+              {"name": "BS", "$text": "N/A", "typeId": "94d-8a98-cf90-183e"},
+              {"name": "S", "$text": "7", "typeId": "2229-f494-25db-c5d3"},
+              {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
+              {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
+              {"name": "Keywords", "$text": "Lethal Hits, Devastating Wounds,Psychic", "typeId": "7f1b-8591-2fcf-d01c"},
+              {"name": "Weapon Type", "$text": "Psychic", "typeId": "d9da-56f2-8362-c7d8"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Aetheric Lightning",
+        "id": "7685-7a57-3161-efb9",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {"id": "2cd2-ffc4-c963-3d7c", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+          {"id": "a547-6a96-cf6a-143f", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+        ],
+        "infoLinks": [{"name": "Psychic", "id": "a4d0-a129-6ef0-14d2", "hidden": false, "targetId": "e9c4-2bb8-12ee-cd1b", "type": "rule"}],
+        "profiles": [
+          {
+            "name": "Aetheric Lightning",
+            "id": "9e4e-d3fb-4b7a-7a0e",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "18\"", "typeId": "9896-9419-16a1-92fc"},
+              {"name": "A", "$text": "4", "typeId": "3bb-c35f-f54-fb08"},
+              {"name": "BS", "$text": "2+", "typeId": "94d-8a98-cf90-183e"},
+              {"name": "S", "$text": "3", "typeId": "2229-f494-25db-c5d3"},
+              {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
+              {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
+              {"name": "Keywords", "$text": "Psychic", "typeId": "7f1b-8591-2fcf-d01c"},
+              {"name": "Weapon Type", "$text": "Psychic", "typeId": "d9da-56f2-8362-c7d8"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Harbinger of Chaos",
+        "id": "d32b-d7c5-8e68-8927",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 17,
+        "type": "upgrade",
+        "entryLinks": [{"name": "Aetheric Lightning", "id": "b966-aa71-0477-a688", "hidden": false, "import": true, "targetId": "7685-7a57-3161-efb9", "type": "selectionEntry"}],
+        "profiles": [
+          {
+            "name": "Breach the Veil (Psychic Level 2)",
+            "id": "7eed-52b6-7e22-840b",
+            "hidden": false,
+            "typeId": "7e03-38c2-7fea-e955",
+            "typeName": "Psychic Abilities",
+            "characteristics": [
+              {
+                "name": "Descriptions",
+                "$text": "If this model is not **battle-shocked** instead of shooting in your **shooting phase** select 1 point withing 12\" of this model and 3\" away from all **enemy units** then this model makes a **psychic roll** on 1D6:\n- On a 1: This model suffers D3 **psychic mortal wounds** and is **battle-shocked**\n- Else: Roll 1D6+1D3 and depending on the roll you can spawn in 1 **Daemon** unit:\n           - 2: This model suffers D3 **Psychic Mortal Wounds**\n           - 3: 3 **Nurglings**\n           - 4: 5 **Flesh Hounds**\n           - 5: 10 **Pink Horrors**\n           - 6: 5 **Daemonetts**\n           - 7: 10 **Plauge Bearers**\n           - 8: 10 **Bloodletters**\n           - 9: 3 **Flamers of Tzeench**",
+                "typeId": "1917-301f-5d49-2f76"
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "d4b8-2b6d-8f77-fed4",
+                    "childName": "Traitor",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
               }
             ]
           }

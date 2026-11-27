@@ -349,6 +349,16 @@
         "import": true,
         "type": "upgrade",
         "constraints": [{"id": "2296-6475-36e2-0839", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+        "infoLinks": [
+          {
+            "name": "Hammer of Wrath (X)",
+            "id": "981b-5bfc-dbad-c4e9",
+            "hidden": false,
+            "targetId": "8d4d-d408-cace-b71e",
+            "type": "profile",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "1"}, {"arg": "X", "field": "9b8f-694b-e5e-b573", "type": "replace", "value": "1"}]
+          }
+        ],
         "modifiers": [
           {"affects": "profiles.Unit", "field": "e703-ecb6-5ce7-aec1", "scope": "parent", "type": "set", "value": "12\""},
           {"field": "category", "scope": "parent", "type": "add", "value": "c619-2086-bbcf-69c9"},

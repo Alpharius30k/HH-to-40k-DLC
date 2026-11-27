@@ -5,6 +5,7 @@
     "battleScribeVersion": "2.03",
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 18,
+    "icon": "icons/factions/space-marine-thousand-sons.webp",
     "library": false,
     "revision": 1,
     "type": "catalogue",

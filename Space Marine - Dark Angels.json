@@ -42,7 +42,8 @@
       {"name": "Lion El'Jonson", "id": "c3f5-68ce-d0f1-1ccf", "hidden": false},
       {"name": "Deathwing Companion", "id": "9397-3db3-42f1-349d", "hidden": false},
       {"name": "Bitter Duty", "id": "8b50-e02a-ce01-55c1", "hidden": false},
-      {"name": "Dreadwing Interemptor Squad", "id": "4677-5266-7362-03c1", "hidden": false}
+      {"name": "Dreadwing Interemptor Squad", "id": "4677-5266-7362-03c1", "hidden": false},
+      {"name": "Inner Circle Knights Cenobium", "id": "c33e-69ef-1f2a-49ce", "hidden": false}
     ],
     "entryLinks": [
       {"name": "Asmodai", "id": "29e9-42cd-7331-9409", "hidden": false, "import": true, "sortIndex": 1, "targetId": "3453-11da-dae3-ac34", "type": "selectionEntry"},
@@ -305,10 +306,26 @@
         "sortIndex": 1,
         "targetId": "1fff-26f5-623e-dd8b",
         "type": "selectionEntry"
+      },
+      {
+        "name": "Inner Circle Knights Cenobium",
+        "id": "75bc-b5a5-124d-ee5f",
+        "hidden": false,
+        "import": true,
+        "targetId": "d20f-d66e-0033-fb2e",
+        "type": "selectionEntry"
       }
     ],
     "infoLinks": [{"name": "Hexagrammation", "id": "1805-6d5d-3343-3310", "hidden": false, "targetId": "ba6b-f71a-ddd3-7fba", "type": "rule"}],
-    "profileTypes": [{"name": "Hexagrammation", "id": "71f4-df2f-ce9f-a793", "hidden": false, "characteristicTypes": [{"name": "Description", "id": "04bd-1cf7-b54a-38b8"}]}],
+    "profileTypes": [
+      {
+        "name": "Hexagrammation",
+        "id": "71f4-df2f-ce9f-a793",
+        "hidden": false,
+        "sortIndex": 7,
+        "characteristicTypes": [{"name": "Description", "id": "04bd-1cf7-b54a-38b8"}]
+      }
+    ],
     "sharedProfiles": [
       {
         "name": "Bolter Fire",
@@ -7241,8 +7258,8 @@
                         "value": 1
                       },
                       {
-                        "childId": "5d38-e929-b805-882f",
-                        "childName": "Warlord",
+                        "childId": "9631-4211-8c74-3943",
+                        "childName": "Inner Circle Knights Cenobium",
                         "field": "selections",
                         "includeChildSelections": true,
                         "queryFromSelf": true,
@@ -7320,8 +7337,8 @@
                         "value": 1
                       },
                       {
-                        "childId": "5d38-e929-b805-882f",
-                        "childName": "Warlord",
+                        "childId": "9631-4211-8c74-3943",
+                        "childName": "Inner Circle Knights Cenobium",
                         "field": "selections",
                         "includeChildSelections": true,
                         "queryFromSelf": true,
@@ -7422,8 +7439,8 @@
                         "value": 1
                       },
                       {
-                        "childId": "5d38-e929-b805-882f",
-                        "childName": "Warlord",
+                        "childId": "9631-4211-8c74-3943",
+                        "childName": "Inner Circle Knights Cenobium",
                         "field": "selections",
                         "includeChildSelections": true,
                         "queryFromSelf": true,
@@ -7470,6 +7487,24 @@
             "sortIndex": 2,
             "targetId": "4ff8-dd98-0ad7-d2f5",
             "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Inner Circle Knights Cenobium",
+            "id": "9631-4211-8c74-3943",
+            "collapsible": true,
+            "hidden": false,
+            "import": true,
+            "targetId": "d20f-d66e-0033-fb2e",
+            "type": "selectionEntry",
+            "constraints": [{"id": "cc9f-804b-188f-71dd", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [{"childId": "5d38-e929-b805-882f", "childName": "Warlord", "field": "selections", "scope": "parent", "shared": true, "type": "lessThan", "value": 1}]
+              }
+            ]
           }
         ],
         "profiles": [
@@ -7489,25 +7524,6 @@
               {"name": "InSv", "$text": "4+", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "40mm", "typeId": "nr-base-size"},
               {"name": "Transport Space", "$text": "2", "typeId": "066b-99aa-fbd6-9a44"}
-            ]
-          }
-        ],
-        "selectionEntries": [
-          {
-            "name": "Preceptor of the Shattered Sceptre",
-            "id": "6923-92f9-1fa2-6e51",
-            "hidden": false,
-            "import": true,
-            "type": "upgrade",
-            "profiles": [
-              {
-                "name": "Preceptor of the Shattered Sceptre",
-                "id": "3ef8-095f-e6a9-b2de",
-                "hidden": false,
-                "typeId": "06b4-d033-2e7e-29cf",
-                "typeName": "Warlord Trait",
-                "characteristics": [{"name": "Description", "$text": "", "typeId": "2e54-59ab-a675-e413"}]
-              }
             ]
           }
         ],
@@ -8036,6 +8052,7 @@
           {"name": "Faction: Dark Angels", "id": "4596-64db-b687-2f93", "hidden": false, "primary": false, "targetId": "4827-bb51-0781-40b0"},
           {"name": "Dreadwing Interemptor Squad", "id": "1350-22ba-d35f-f2ef", "hidden": false, "primary": false, "targetId": "4677-5266-7362-03c1"}
         ],
+        "constraints": [{"id": "ee3c-f977-2159-96f1", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
         "costs": [
           {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 25},
           {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -8313,6 +8330,367 @@
             ]
           }
         ]
+      },
+      {
+        "name": "Inner Circle Knights Cenobium",
+        "id": "d20f-d66e-0033-fb2e",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "ELITES", "id": "d67c-73dc-99d8-a2f8", "hidden": false, "primary": true, "targetId": "a71a-4e72-fc7b-8ed2"},
+          {"name": "Infantry", "id": "5609-70ce-5fd7-7914", "hidden": false, "primary": false, "targetId": "cf47-a0d7-7207-29dc"},
+          {"name": "Explosives", "id": "8829-ccba-bbc2-6faf", "hidden": false, "primary": false, "targetId": "e33d-891d-33aa-e9bf"},
+          {"name": "Cataphractii", "id": "52cc-751a-b54f-c5c6", "hidden": false, "primary": false, "targetId": "6c1d-06aa-5624-0e1e"},
+          {"name": "Terminator", "id": "65b7-97f3-15e0-0ac0", "hidden": false, "primary": false, "targetId": "edeb-3881-fbe3-ab92"},
+          {"name": "Inner Circle Knights Cenobium", "id": "ed96-20ed-56cb-1c3b", "hidden": false, "primary": false, "targetId": "c33e-69ef-1f2a-49ce"}
+        ],
+        "constraints": [{"id": "da12-9598-ff6e-058c", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 3}],
+        "costs": [
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 25},
+          {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+          {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+          {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+          {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+          {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+          {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+          {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0}
+        ],
+        "entryLinks": [
+          {
+            "name": "Hexagrammation",
+            "id": "d61e-8c97-3409-85d5",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "4ff8-dd98-0ad7-d2f5",
+            "type": "selectionEntryGroup"
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Order Preceptor",
+            "id": "ef10-1ac6-82ab-ac21",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 2,
+            "type": "model",
+            "categoryLinks": [{"name": "Sergeant", "id": "4fde-4621-9e99-9c03", "hidden": false, "primary": false, "targetId": "1b89-2a11-284b-ccaa"}],
+            "constraints": [
+              {"id": "0809-2a8d-1ab6-b731", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "e8c3-76c8-b68e-d222", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
+            "costs": [
+              {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 50},
+              {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+              {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+              {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+              {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+              {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+              {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+              {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0}
+            ],
+            "entryLinks": [
+              {
+                "name": "Legion Wargear",
+                "id": "9038-6f7b-0150-7af7",
+                "hidden": false,
+                "import": true,
+                "sortIndex": 1,
+                "targetId": "c9cb-1373-c8b7-96a1",
+                "type": "selectionEntryGroup"
+              }
+            ],
+            "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2337-daa1-6682-b110", "type": "increment", "value": 1}],
+            "profiles": [
+              {
+                "name": "Order Preceptor",
+                "id": "45b3-ec39-1994-65e1",
+                "hidden": false,
+                "typeId": "c547-1836-d8a-ff4f",
+                "typeName": "Unit",
+                "characteristics": [
+                  {"name": "M", "$text": "5\"", "typeId": "e703-ecb6-5ce7-aec1"},
+                  {"name": "T", "$text": "6", "typeId": "d29d-cf75-fc2d-34a4"},
+                  {"name": "Sv", "$text": "2+", "typeId": "450-a17e-9d5e-29da"},
+                  {"name": "W", "$text": "3", "typeId": "750a-a2ec-90d3-21fe"},
+                  {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
+                  {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
+                  {"name": "InSv", "$text": "4+", "typeId": "55a7-5b54-c60d-11dc"},
+                  {"name": "Base", "$text": "40mm", "typeId": "nr-base-size"},
+                  {"name": "Transport Space", "$text": "2", "typeId": "066b-99aa-fbd6-9a44"}
+                ]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "Weapons",
+                "id": "56c1-4bc9-0e9f-8395",
+                "defaultSelectionEntryId": "7346-f1d6-3366-377b",
+                "hidden": false,
+                "entryLinks": [
+                  {
+                    "name": "Plasma Caster",
+                    "id": "6db8-f50d-f5a6-300a",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "be43-49ab-28a7-469c",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {"id": "aa07-be90-259f-9b13", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "aee0-fbe1-0286-0cd2", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ]
+                  }
+                ],
+                "selectionEntryGroups": [
+                  {
+                    "name": "Melee",
+                    "id": "459d-9a13-ad07-83cc",
+                    "defaultSelectionEntryId": "7346-f1d6-3366-377b",
+                    "hidden": false,
+                    "constraints": [
+                      {"id": "b4ac-4edb-404c-d120", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "be3d-5bcc-38b6-0897", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ],
+                    "entryLinks": [
+                      {"name": "Terranic Greatsword", "id": "7346-f1d6-3366-377b", "hidden": false, "import": true, "targetId": "75ee-34d6-2c11-496b", "type": "selectionEntry"},
+                      {
+                        "name": "Thunder Hammer and Varients",
+                        "id": "a593-d50e-77eb-fcfe",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "310d-3386-d97d-8d4c",
+                        "type": "selectionEntryGroup",
+                        "modifiers": [{"affects": "self.entries.recursive", "field": "51b2-306e-1021-d207", "type": "decrement", "value": 20}]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Ordo Cenobite",
+            "id": "2fbc-0cb0-abc8-f85a",
+            "hidden": false,
+            "import": true,
+            "type": "model",
+            "constraints": [
+              {"id": "3652-1e46-7f0c-a077", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 4},
+              {"id": "8ad6-d5bb-9ae5-4c7a", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 9}
+            ],
+            "costs": [
+              {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 50},
+              {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+              {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+              {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+              {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+              {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+              {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+              {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0}
+            ],
+            "profiles": [
+              {
+                "name": "Ordo Cenobite",
+                "id": "d8ed-afc5-4270-8c22",
+                "hidden": false,
+                "typeId": "c547-1836-d8a-ff4f",
+                "typeName": "Unit",
+                "characteristics": [
+                  {"name": "M", "$text": "5\"", "typeId": "e703-ecb6-5ce7-aec1"},
+                  {"name": "T", "$text": "6", "typeId": "d29d-cf75-fc2d-34a4"},
+                  {"name": "Sv", "$text": "2+", "typeId": "450-a17e-9d5e-29da"},
+                  {"name": "W", "$text": "3", "typeId": "750a-a2ec-90d3-21fe"},
+                  {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
+                  {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
+                  {"name": "InSv", "$text": "4+", "typeId": "55a7-5b54-c60d-11dc"},
+                  {"name": "Base", "$text": "40mm", "typeId": "nr-base-size"},
+                  {"name": "Transport Space", "$text": "2", "typeId": "066b-99aa-fbd6-9a44"}
+                ]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "Weapons",
+                "id": "7e3b-92f4-cd48-d806",
+                "defaultSelectionEntryId": "7346-f1d6-3366-377b",
+                "hidden": false,
+                "entryLinks": [
+                  {
+                    "name": "Plasma Caster",
+                    "id": "39d6-2494-11c6-5835",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "be43-49ab-28a7-469c",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {"id": "5114-87aa-24ed-4721", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "f256-855b-0aac-ad81", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ]
+                  }
+                ],
+                "selectionEntryGroups": [
+                  {
+                    "name": "Melee",
+                    "id": "2a65-0b5e-7da1-9963",
+                    "defaultSelectionEntryId": "7346-f1d6-3366-377b",
+                    "hidden": false,
+                    "constraints": [
+                      {"id": "809e-a5b2-5bb4-0608", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "a9bb-7ffe-0505-36e5", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ],
+                    "entryLinks": [
+                      {"name": "Terranic Greatsword", "id": "9b1d-cdaa-fad5-14f0", "hidden": false, "import": true, "targetId": "75ee-34d6-2c11-496b", "type": "selectionEntry"},
+                      {
+                        "name": "Thunder Hammer and Varients",
+                        "id": "fb81-8f21-771f-312b",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "310d-3386-d97d-8d4c",
+                        "type": "selectionEntryGroup",
+                        "modifiers": [{"affects": "self.entries.recursive", "field": "51b2-306e-1021-d207", "type": "decrement", "value": 20}]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Order Exemplars",
+            "id": "ede8-080d-4c94-c20b",
+            "hidden": false,
+            "sortIndex": 1,
+            "constraints": [
+              {"id": "c649-ab28-8de8-7e24", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "7750-7abf-cfc3-57c5", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
+            "selectionEntries": [
+              {
+                "name": "Augures of Weakness",
+                "id": "da04-ee1c-1289-83a0",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Augures of Weakness",
+                    "id": "198e-54df-bb7c-f1fc",
+                    "hidden": false,
+                    "typeId": "71f4-df2f-ce9f-a793",
+                    "typeName": "Hexagrammation",
+                    "characteristics": [{"name": "Description", "$text": "This unit has +1 **strength** when targeting a model with more then **9 toughness**", "typeId": "04bd-1cf7-b54a-38b8"}]
+                  }
+                ]
+              },
+              {
+                "name": "Icons of Resolve",
+                "id": "9cf0-386d-3dcf-a5bc",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Icons of Resolve",
+                    "id": "1059-762a-1d95-54f8",
+                    "hidden": false,
+                    "typeId": "71f4-df2f-ce9f-a793",
+                    "typeName": "Hexagrammation",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "$text": "This unit gains +1 to **leadership rolls** till the start of your **next charge phase** when this unit **charges**",
+                        "typeId": "04bd-1cf7-b54a-38b8"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Slayers of Kings",
+                "id": "f1c3-42ea-5f30-193e",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Slayers of Kings",
+                    "id": "dd71-7c6a-f778-a645",
+                    "hidden": false,
+                    "typeId": "71f4-df2f-ce9f-a793",
+                    "typeName": "Hexagrammation",
+                    "characteristics": [{"name": "Description", "$text": "When targeting a **Character** model this unit can **re-roll melee hit rolls** of 1", "typeId": "04bd-1cf7-b54a-38b8"}]
+                  }
+                ]
+              },
+              {
+                "name": "Hunters of Beasts",
+                "id": "750b-78e6-f07f-fb93",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Hunters of Beasts",
+                    "id": "6e07-6dcb-b496-bd72",
+                    "hidden": false,
+                    "typeId": "71f4-df2f-ce9f-a793",
+                    "typeName": "Hexagrammation",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "$text": "This unit can **re-roll wound rolls** of 1 when targeting a **Beast** or **Swarm** unit or a **monster** with less then 7 **toughness**. If it targets a **monster** with a **toughness** greater then 7 this becomes **full re-rolls**",
+                        "typeId": "04bd-1cf7-b54a-38b8"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Reaper of Hosts",
+                "id": "6ad5-cc8d-33e8-7a56",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Reaper of Hosts",
+                    "id": "bed9-feff-6799-74d3",
+                    "hidden": false,
+                    "typeId": "71f4-df2f-ce9f-a793",
+                    "typeName": "Hexagrammation",
+                    "characteristics": [{"name": "Description", "$text": "This units **melee weapons** gain **[Cleave 1]**", "typeId": "04bd-1cf7-b54a-38b8"}]
+                  }
+                ]
+              },
+              {
+                "name": "Breaker of Witches",
+                "id": "e7a4-24d9-952b-7bd9",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Breaker of Witches",
+                    "id": "a76b-e1ed-2a52-edef",
+                    "hidden": false,
+                    "typeId": "71f4-df2f-ce9f-a793",
+                    "typeName": "Hexagrammation",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "$text": "This unit can **re-roll melee hit** and **wound rolls** against **Psyker**, **Daemon** and/or **corrupted** units.",
+                        "typeId": "04bd-1cf7-b54a-38b8"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "sharedSelectionEntryGroups": [
@@ -8505,53 +8883,32 @@
                 ]
               },
               {
-                "field": "error",
-                "type": "add",
-                "value": "You must include 1 **master of legion** with this",
-                "localConditionGroups": [
+                "field": "9c22-c561-8d53-0a27",
+                "type": "set",
+                "value": 1,
+                "conditionGroups": [
                   {
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "repeats": 1,
-                    "scope": "force",
-                    "type": "lessThan",
-                    "value": 1,
-                    "conditionGroups": [
+                    "type": "and",
+                    "conditions": [
                       {
-                        "type": "and",
-                        "conditions": [
-                          {
-                            "childId": "98f5-cee5-ba90-3197",
-                            "childName": "The Unbroken Vow",
-                            "field": "selections",
-                            "includeChildSelections": true,
-                            "scope": "force",
-                            "shared": true,
-                            "type": "atLeast",
-                            "value": 1
-                          },
-                          {
-                            "childId": "8cce-9e9a-a752-1132",
-                            "childName": "Master of the Legion",
-                            "field": "selections",
-                            "includeChildSelections": true,
-                            "scope": "self",
-                            "shared": true,
-                            "type": "instanceOf",
-                            "value": 1
-                          },
-                          {
-                            "childId": "c3f5-68ce-d0f1-1ccf",
-                            "childName": "Lion El'Jonson",
-                            "field": "selections",
-                            "includeChildSelections": true,
-                            "scope": "force",
-                            "shared": true,
-                            "type": "lessThan",
-                            "value": 1
-                          }
-                        ]
+                        "childId": "98f5-cee5-ba90-3197",
+                        "childName": "The Unbroken Vow",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "5d38-e929-b805-882f",
+                        "childName": "Warlord",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
                       }
                     ]
                   }

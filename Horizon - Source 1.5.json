@@ -1,0 +1,1748 @@
+{
+  "catalogue": {
+    "name": "Horizon - Source",
+    "id": "a733-da97-315b-562b",
+    "battleScribeVersion": "2.03",
+    "gameSystemId": "sys-352e-adc2-7639-d610",
+    "gameSystemRevision": 18,
+    "library": true,
+    "revision": 1,
+    "type": "catalogue",
+    "categoryEntries": [
+      {"name": "Acquisition Class", "id": "e506-ff9a-c2e3-6c2e", "hidden": false},
+      {"name": "AGGRESSORS", "id": "97f0-2f74-517c-e3a1", "hidden": false},
+      {"name": "Amphibious", "id": "36f3-7d82-f7be-9ebd", "hidden": false},
+      {"name": "Broadhead", "id": "8d0a-3ba1-498a-de4c", "hidden": false},
+      {"name": "Burrower", "id": "309f-5d59-e604-ad93", "hidden": false},
+      {
+        "name": "CAULDRON",
+        "id": "ecd0-0be5-e870-03f5",
+        "hidden": false,
+        "constraints": [
+          {"id": "6879-43cd-301a-2f44", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
+          {"id": "8054-f28d-6b7d-8d8b", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
+        ]
+      },
+      {"name": "Charger", "id": "2ba9-8949-3f3e-4fa5", "hidden": false},
+      {"name": "COLLECTION", "id": "2601-e178-a556-a73b", "hidden": false},
+      {"name": "Combat Class", "id": "639d-5f26-bfca-74f1", "hidden": false},
+      {"name": "Communication Class", "id": "7ec2-8554-506a-8023", "hidden": false},
+      {"name": "Grazer", "id": "909e-35ff-1e9a-e9b6", "hidden": false},
+      {"name": "Grazing", "id": "7bff-593e-0613-f94f", "hidden": false},
+      {"name": "Grazing Herd", "id": "f482-8ccd-46c3-a3f9", "hidden": false},
+      {"name": "Machine", "id": "efb5-54c8-074a-bbb8", "hidden": false},
+      {"name": "PROTECTORS", "id": "713a-cb83-ee12-aac3", "hidden": false},
+      {"name": "Recon Class", "id": "eae1-9a86-2092-c750", "hidden": false},
+      {"name": "Red-Eye Watcher", "id": "40fe-1256-84d8-cff4", "hidden": false},
+      {"name": "Scanner", "id": "a131-0bb0-fe48-3a4e", "hidden": false},
+      {"name": "SERVELLIENCE", "id": "c8db-df17-23d6-1c78", "hidden": false},
+      {"name": "Small", "id": "9f35-1b70-ef8f-3f70", "hidden": false},
+      {"name": "Strider", "id": "64d8-01e9-ae62-725e", "hidden": false},
+      {"name": "TRANSPORT", "id": "bd58-697e-92d3-59e1", "hidden": false},
+      {"name": "Transport Class", "id": "b01b-3504-72c0-f0e9", "hidden": false},
+      {"name": "Watcher", "id": "571b-f5d2-60d8-9dff", "hidden": false},
+      {"name": "Heavy weight", "id": "2ee9-a053-7ff5-56ce", "hidden": false},
+      {"name": "Bilegut", "id": "d5cb-6199-73e1-a539", "hidden": false},
+      {"name": "Apex", "id": "9e0c-a847-06ef-baf2", "hidden": false},
+      {"name": "Mid Weight", "id": "6a36-fa43-794a-8569", "hidden": false},
+      {"name": "Bristleback", "id": "8d74-5f06-517e-b808", "hidden": false},
+      {"name": "Digger", "id": "4daf-7a1e-71e3-1cc2", "hidden": false}
+    ],
+    "costTypes": [{"name": "Chips", "id": "3b4a-3a63-e468-91a7", "defaultCostLimit": "", "hidden": false}],
+    "entryLinks": [
+      {"name": "Bilegut", "id": "3408-0dd0-e7da-1d47", "hidden": false, "import": true, "targetId": "7e7b-bd31-13c9-e141", "type": "selectionEntry"},
+      {"name": "Keyword Refrence", "id": "b5cc-04b3-6879-bb1f", "hidden": false, "import": true, "targetId": "a1a7-12a2-7ce1-8519", "type": "selectionEntry"},
+      {"name": "Apex Bilegut", "id": "dd0d-edb1-5717-6523", "hidden": false, "import": true, "targetId": "1b3c-3923-e294-65f9", "type": "selectionEntry"},
+      {"name": "Bristleback", "id": "7c7a-5b14-7822-5949", "hidden": false, "import": true, "targetId": "b6bf-91b3-4a24-e415", "type": "selectionEntry"},
+      {"name": "Apex Bristleback", "id": "cda8-03c3-9263-39d9", "hidden": false, "import": true, "targetId": "3256-d4a5-511c-9eda", "type": "selectionEntry"}
+    ],
+    "forceEntries": [
+      {
+        "name": "Machine fleet",
+        "id": "f36b-d98b-b70d-c73f",
+        "hidden": false,
+        "categoryLinks": [
+          {"name": "Configuration", "id": "b537-86cf-7c36-26c8", "hidden": false, "targetId": "4ac9-fd30-1e3d-b249"},
+          {"name": "CAULDRON", "id": "532d-887e-8bfd-dd43", "hidden": false, "targetId": "ecd0-0be5-e870-03f5"},
+          {"name": "COLLECTION", "id": "5d4c-b489-80bf-1962", "hidden": false, "targetId": "2601-e178-a556-a73b"},
+          {"name": "SERVELLIENCE", "id": "962e-6dc6-cad0-c679", "hidden": false, "targetId": "c8db-df17-23d6-1c78"},
+          {"name": "TRANSPORT", "id": "7451-b7f2-62fd-a3c6", "hidden": false, "targetId": "bd58-697e-92d3-59e1"},
+          {"name": "AGGRESSORS", "id": "f5b9-28da-522e-3986", "hidden": false, "targetId": "97f0-2f74-517c-e3a1"}
+        ],
+        "constraints": [
+          {
+            "id": "edf0-2f40-d3e4-3df9",
+            "field": "ec74-e330-b4a8-8abf",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "force",
+            "shared": true,
+            "traverseAssociationGroup": false,
+            "type": "max",
+            "value": 0
+          }
+        ],
+        "modifiers": [
+          {"affects": "self.entries.forces.group.recursive.564e-fbc6-5266-3ea4", "field": "hidden", "type": "set", "value": true},
+          {"affects": "self.entries.forces.group.recursive.2f69-9148-45b4-86a8", "field": "hidden", "type": "set", "value": true},
+          {
+            "field": "edf0-2f40-d3e4-3df9",
+            "type": "increment",
+            "value": 1,
+            "repeats": [
+              {
+                "childId": "any",
+                "field": "51b2-306e-1021-d207",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "repeats": 1,
+                "roundUp": false,
+                "scope": "roster",
+                "shared": true,
+                "value": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Test Force",
+        "id": "3d42-3a98-03a5-e5fc",
+        "hidden": false,
+        "categoryLinks": [
+          {"name": "Configuration", "id": "9e47-f9e1-1cae-3b7e", "hidden": false, "targetId": "4ac9-fd30-1e3d-b249"},
+          {"name": "CAULDRON", "id": "62fb-9e78-158f-8868", "hidden": false, "targetId": "ecd0-0be5-e870-03f5"},
+          {"name": "Acquisition Class", "id": "8025-4af6-3dd2-f336", "hidden": false, "targetId": "e506-ff9a-c2e3-6c2e", "tracked": true},
+          {"name": "Combat Class", "id": "c7b8-0fe1-109b-96a1", "hidden": false, "targetId": "639d-5f26-bfca-74f1"},
+          {"name": "Communication Class", "id": "a1c0-a21e-be72-4d80", "hidden": false, "targetId": "7ec2-8554-506a-8023"},
+          {"name": "Recon Class", "id": "1bbb-254a-58f3-858b", "hidden": false, "targetId": "eae1-9a86-2092-c750"},
+          {"name": "Transport Class", "id": "d4ef-e542-ae31-a4b3", "hidden": false, "targetId": "b01b-3504-72c0-f0e9"}
+        ],
+        "constraints": [
+          {
+            "id": "f84a-5634-8687-b541",
+            "field": "3b4a-3a63-e468-91a7",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "force",
+            "shared": true,
+            "traverseAssociationGroup": false,
+            "type": "max",
+            "value": 0
+          }
+        ],
+        "modifiers": [
+          {"affects": "self.entries.forces.group.recursive.564e-fbc6-5266-3ea4", "field": "hidden", "type": "set", "value": true},
+          {"affects": "self.entries.forces.group.recursive.2f69-9148-45b4-86a8", "field": "hidden", "type": "set", "value": true},
+          {
+            "field": "f84a-5634-8687-b541",
+            "type": "increment",
+            "value": 1,
+            "repeats": [
+              {
+                "childId": "any",
+                "field": "51b2-306e-1021-d207",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "repeats": 1,
+                "roundUp": false,
+                "scope": "roster",
+                "shared": true,
+                "value": 50
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "profileTypes": [
+      {
+        "name": "Chip Upgrade",
+        "id": "1a4b-7126-227a-03eb",
+        "hidden": false,
+        "characteristicTypes": [{"name": "Desciption", "id": "6128-976d-0171-2dfe", "kind": "longText"}]
+      }
+    ],
+    "sharedProfiles": [
+      {
+        "name": "Ramming",
+        "id": "d643-7297-f720-3d31",
+        "hidden": false,
+        "typeId": "9cc3-6d83-4dd3-9b64",
+        "typeName": "Abilities",
+        "characteristics": [
+          {
+            "name": "Description",
+            "$text": "When this **MODEL** makes a **charge** select 1 **enemy unit** that is now withing **engagment range** of this model. It suffers X auto-hits at strength Y AP -Z and damage Q.",
+            "typeId": "9b8f-694b-e5e-b573"
+          }
+        ]
+      }
+    ],
+    "sharedRules": [
+      {"name": "critical damage", "id": "e01c-957a-dfae-0e02", "description": "A natural **unmodified** Armour Save roll of **1**", "hidden": false},
+      {"name": "critical hit", "id": "8d50-6369-23c9-ea38", "description": "A natural **unmodified** hit roll of **6**", "hidden": false},
+      {"name": "critical save", "id": "a9f1-255a-3303-37dc", "description": "A natural **unmodified** Armour Save roll of **6**", "hidden": false},
+      {"name": "critical wound", "id": "2ca2-777d-f47a-bc5c", "description": "A natural **unmodified** wound roll of **6**", "hidden": false}
+    ],
+    "sharedSelectionEntries": [
+      {
+        "name": "Bilegut",
+        "id": "7e7b-bd31-13c9-e141",
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "categoryLinks": [
+          {"name": "Acquisition Class", "id": "6afc-8199-7f0b-9899", "hidden": false, "primary": true, "targetId": "e506-ff9a-c2e3-6c2e"},
+          {"name": "Heavywight", "id": "c587-31e0-3656-877e", "hidden": false, "primary": false, "targetId": "2ee9-a053-7ff5-56ce"},
+          {"name": "Amphibious", "id": "a4da-d961-391f-7d0e", "hidden": false, "primary": false, "targetId": "36f3-7d82-f7be-9ebd"},
+          {"name": "Bilegut", "id": "b4d9-29dd-1d69-4c07", "hidden": false, "primary": false, "targetId": "d5cb-6199-73e1-a539"}
+        ],
+        "costs": [
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 250},
+          {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+          {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+          {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+          {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+          {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+          {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+          {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+          {"name": "Chips", "typeId": "3b4a-3a63-e468-91a7", "value": 0}
+        ],
+        "entryLinks": [
+          {
+            "name": "Chip Upgrades",
+            "id": "20d5-b721-f14d-2da1",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "be01-dccb-45f3-b16d",
+            "type": "selectionEntryGroup"
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Bilegut",
+            "id": "ad93-766a-fbb2-6ac7",
+            "hidden": false,
+            "typeId": "c547-1836-d8a-ff4f",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "M", "$text": "5\"", "typeId": "e703-ecb6-5ce7-aec1"},
+              {"name": "T", "$text": "10", "typeId": "d29d-cf75-fc2d-34a4"},
+              {"name": "Sv", "$text": "4+", "typeId": "450-a17e-9d5e-29da"},
+              {"name": "W", "$text": "13", "typeId": "750a-a2ec-90d3-21fe"},
+              {"name": "LD", "$text": "-", "typeId": "58d2-b879-49c7-43bc"},
+              {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
+              {"name": "InSv", "$text": "6+", "typeId": "55a7-5b54-c60d-11dc"},
+              {"name": "Base", "$text": "80mm", "typeId": "nr-base-size"},
+              {"name": "Transport Space", "$text": "-", "typeId": "066b-99aa-fbd6-9a44"}
+            ]
+          },
+          {
+            "name": "Great Leap",
+            "id": "3050-34fd-7916-f067",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "**Bilegut** can move up to 15\" but it must move all 15\" in a **straight line**. It gains the **mobile** keyword while doing this.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Acid Spray",
+            "id": "35e5-29bc-2691-b55c",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Once per turn after this **Bilegut** uses **Great Leap** it can use this.  Every model withing D6+3\" suffers D3 auto-wounds at AP -1 acidic wounds",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Exposed Back",
+            "id": "c25d-fe96-c510-c1c7",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "When this **Bilegut** suffers a **critical hit**, **critical wounds** and **critical damage** all in the same **phase** it gains +2\" **movement** but looses **Egg launch** and **Bomb Blast**",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Weapons",
+            "id": "2a64-86ce-1d9d-016c",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {"id": "f098-cdda-7223-6608", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "09ce-618e-7f9d-1106", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
+            "selectionEntries": [
+              {
+                "name": "Back Launcher",
+                "id": "8cac-4fd9-7a59-f2a4",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "c2bf-ab91-2b1a-e8c6", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "775e-e81c-d24b-7a4f", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "profiles": [
+                  {
+                    "name": "Bomb Blast",
+                    "id": "d326-12e4-1b81-418f",
+                    "hidden": false,
+                    "typeId": "f77d-b953-8fa4-b762",
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {"name": "Range", "$text": "18\"", "typeId": "9896-9419-16a1-92fc"},
+                      {"name": "A", "$text": "3", "typeId": "3bb-c35f-f54-fb08"},
+                      {"name": "BS", "$text": "5+", "typeId": "94d-8a98-cf90-183e"},
+                      {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
+                      {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
+                      {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
+                      {"name": "Keywords", "$text": "Blast 2", "typeId": "7f1b-8591-2fcf-d01c"},
+                      {"name": "Weapon Type", "$text": "Explosive", "typeId": "d9da-56f2-8362-c7d8"}
+                    ]
+                  },
+                  {
+                    "name": "Egg Launch",
+                    "id": "ea1b-7c3f-6214-b1d2",
+                    "hidden": false,
+                    "typeId": "9cc3-6d83-4dd3-9b64",
+                    "typeName": "Abilities",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "$text": "In your shooting phase instead of shooting a **Bilegut** can spawn up to 3 **Stingspawn** withing 3\" of itself.",
+                        "typeId": "9b8f-694b-e5e-b573"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Tougne Lauch",
+                "id": "48a4-ff7b-3805-b7e4",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "24e8-e0b3-b2cb-78b7", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "f754-e5d8-aea8-4241", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "infoLinks": [
+                  {"name": "Precision", "id": "e64d-b665-4642-6e84", "hidden": false, "targetId": "9143-31ae-e0a6-6007", "type": "rule"},
+                  {"name": "Close-quarters", "id": "0e61-ad06-9d20-ed71", "hidden": false, "targetId": "5238-5ad4-52f7-6eb4", "type": "rule"}
+                ],
+                "profiles": [
+                  {
+                    "name": "Tougne Lauch",
+                    "id": "508b-5dcc-c199-5c6f",
+                    "hidden": false,
+                    "typeId": "f77d-b953-8fa4-b762",
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {"name": "Range", "$text": "3\"", "typeId": "9896-9419-16a1-92fc"},
+                      {"name": "A", "$text": "1", "typeId": "3bb-c35f-f54-fb08"},
+                      {"name": "BS", "$text": "4+", "typeId": "94d-8a98-cf90-183e"},
+                      {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
+                      {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
+                      {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
+                      {"name": "Keywords", "$text": "Precision", "typeId": "7f1b-8591-2fcf-d01c"},
+                      {"name": "Weapon Type", "$text": "Bludgoning, Close-Quarters", "typeId": "d9da-56f2-8362-c7d8"}
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Body Slam",
+                "id": "5b52-a74b-0fe8-4a5c",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "4c56-a37f-4bbc-6862", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "7c5f-deb3-33b6-dfc8", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "profiles": [
+                  {
+                    "name": "Body Slam",
+                    "id": "05ec-2157-66eb-827b",
+                    "hidden": false,
+                    "typeId": "8a40-4aaa-c780-9046",
+                    "typeName": "Melee Weapons",
+                    "characteristics": [
+                      {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+                      {"name": "A", "$text": "6", "typeId": "2337-daa1-6682-b110"},
+                      {"name": "WS", "$text": "4+", "typeId": "95d1-95f-45b4-11d6"},
+                      {"name": "S", "$text": "5", "typeId": "ab33-d393-96ce-ccba"},
+                      {"name": "AP", "$text": "-1", "typeId": "41a0-1301-112a-e2f2"},
+                      {"name": "D", "$text": "2", "typeId": "3254-9fe6-d824-513e"},
+                      {"name": "Keywords", "$text": "\n", "typeId": "893f-9000-ccf7-648e"},
+                      {"name": "Weapon Type", "$text": "Bludgening", "typeId": "ac37-f66f-253c-2d41"}
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Keyword Refrence",
+        "id": "a1a7-12a2-7ce1-8519",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Configuration", "id": "a711-4b3d-517e-f2b1", "hidden": false, "primary": true, "targetId": "4ac9-fd30-1e3d-b249"}],
+        "constraints": [
+          {"id": "4cef-c329-7aab-2859", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+          {"id": "79a6-92c1-3e15-916f", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+        ],
+        "profiles": [
+          {
+            "name": "Keyword Refrence",
+            "id": "e830-e937-c3fa-ede7",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "**Mid Weight**: Larger machines cost more to enhance and thus **Shared Chips** cost 1 more**\n**Heavy Weight**: Due to their larger size **Shared Chips** cost 2 more\n**Amphibious**: Ignore penalties of **water** \n**Apex**: A hyper enhanced version that gains massive stat boosts but looses the ability to take **Shared Chips**, Costs 1/10 of its pts in chips and double its pts of its orgional plus a max of 1 version per force",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Apex Bilegut",
+        "id": "1b3c-3923-e294-65f9",
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "categoryLinks": [
+          {"name": "Acquisition Class", "id": "2869-ebba-6c17-41d1", "hidden": false, "primary": true, "targetId": "e506-ff9a-c2e3-6c2e"},
+          {"name": "Heavy weight", "id": "e6d8-96e3-dd0b-f6b3", "hidden": false, "primary": false, "targetId": "2ee9-a053-7ff5-56ce"},
+          {"name": "Amphibious", "id": "4441-5283-052f-e396", "hidden": false, "primary": false, "targetId": "36f3-7d82-f7be-9ebd"},
+          {"name": "Bilegut", "id": "7485-6b36-2e08-6c5a", "hidden": false, "primary": false, "targetId": "d5cb-6199-73e1-a539"},
+          {"name": "Apex", "id": "7f92-1d52-fd59-510c", "hidden": false, "primary": false, "targetId": "9e0c-a847-06ef-baf2"}
+        ],
+        "constraints": [{"id": "d630-126a-54ad-494e", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
+        "costs": [
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 500},
+          {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+          {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+          {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+          {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+          {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+          {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+          {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+          {"name": "Chips", "typeId": "3b4a-3a63-e468-91a7", "value": 50}
+        ],
+        "profiles": [
+          {
+            "name": "Apex Bilegut",
+            "id": "e94a-1dd7-3d54-2aac",
+            "hidden": false,
+            "typeId": "c547-1836-d8a-ff4f",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "M", "$text": "5\"", "typeId": "e703-ecb6-5ce7-aec1"},
+              {"name": "T", "$text": "15", "typeId": "d29d-cf75-fc2d-34a4"},
+              {"name": "Sv", "$text": "4+", "typeId": "450-a17e-9d5e-29da"},
+              {"name": "W", "$text": "20", "typeId": "750a-a2ec-90d3-21fe"},
+              {"name": "LD", "$text": "-", "typeId": "58d2-b879-49c7-43bc"},
+              {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
+              {"name": "InSv", "$text": "6+", "typeId": "55a7-5b54-c60d-11dc"},
+              {"name": "Base", "$text": "80mm", "typeId": "nr-base-size"},
+              {"name": "Transport Space", "$text": "-", "typeId": "066b-99aa-fbd6-9a44"}
+            ]
+          },
+          {
+            "name": "Great Leap",
+            "id": "79e2-a62f-c7e7-4ac3",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "**Apex Bilegut** can move up to 20\" but it must move all 20\" in a **straight line**. It gains the **mobile** keyword while doing this.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Exposed Back",
+            "id": "84de-78c8-710f-0781",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "When this **Apex Bilegut** suffers 2 **critical hit**, 2 **critical wounds** and 2 **critical damage** all in the same **phase** it gains +2\" **movement** but looses **Egg launch** and **Bomb Blast**",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Acid Spray",
+            "id": "2afd-15e4-8e47-8430",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Once per turn after this **Apex Bilegut** uses **Great Leap** it can use this.  Every model withing D3+6\" suffers D3+2 auto-wounds at AP -1 acidic wounds",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Weapons",
+            "id": "a593-bfe7-8a2d-b7a6",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {"id": "7a12-eae5-9aa2-bf17", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "28da-6677-7530-6306", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
+            "selectionEntries": [
+              {
+                "name": "Back Laucher",
+                "id": "b2c2-f621-1300-f352",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "08ab-46e3-495f-c5a7", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "3ebd-564f-ce3b-fb6e", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "profiles": [
+                  {
+                    "name": "Bomb Blast",
+                    "id": "4030-f625-9850-f329",
+                    "hidden": false,
+                    "typeId": "f77d-b953-8fa4-b762",
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {"name": "Range", "$text": "18\"", "typeId": "9896-9419-16a1-92fc"},
+                      {"name": "A", "$text": "6", "typeId": "3bb-c35f-f54-fb08"},
+                      {"name": "BS", "$text": "5+", "typeId": "94d-8a98-cf90-183e"},
+                      {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
+                      {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
+                      {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
+                      {"name": "Keywords", "$text": "Blast 2", "typeId": "7f1b-8591-2fcf-d01c"},
+                      {"name": "Weapon Type", "$text": "Explosive", "typeId": "d9da-56f2-8362-c7d8"}
+                    ]
+                  },
+                  {
+                    "name": "Egg Launch",
+                    "id": "e8e0-b08d-8693-530c",
+                    "hidden": false,
+                    "typeId": "9cc3-6d83-4dd3-9b64",
+                    "typeName": "Abilities",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "$text": "In your shooting phase instead of shooting a **Apex Bilegut** can spawn up to 5 **Stingspawn** withing 3\" of itself.",
+                        "typeId": "9b8f-694b-e5e-b573"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Tougne Lauch",
+                "id": "6dbc-7d74-5684-83e1",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "7aa0-8a95-7847-d589", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "9760-934b-123a-7dc0", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "infoLinks": [
+                  {"name": "Precision", "id": "0b46-e686-483b-99bc", "hidden": false, "targetId": "9143-31ae-e0a6-6007", "type": "rule"},
+                  {"name": "Close-quarters", "id": "9fdd-19f5-204e-e999", "hidden": false, "targetId": "5238-5ad4-52f7-6eb4", "type": "rule"}
+                ],
+                "profiles": [
+                  {
+                    "name": "Tougne Lauch",
+                    "id": "fb6b-4df5-2594-f77e",
+                    "hidden": false,
+                    "typeId": "f77d-b953-8fa4-b762",
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {"name": "Range", "$text": "3\"", "typeId": "9896-9419-16a1-92fc"},
+                      {"name": "A", "$text": "1", "typeId": "3bb-c35f-f54-fb08"},
+                      {"name": "BS", "$text": "4+", "typeId": "94d-8a98-cf90-183e"},
+                      {"name": "S", "$text": "8", "typeId": "2229-f494-25db-c5d3"},
+                      {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
+                      {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
+                      {"name": "Keywords", "$text": "Precision", "typeId": "7f1b-8591-2fcf-d01c"},
+                      {"name": "Weapon Type", "$text": "Bludgoning, Close-Quarters", "typeId": "d9da-56f2-8362-c7d8"}
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Body Slam",
+                "id": "0758-5ff2-86cb-6343",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "33dc-7dad-76a9-a0dd", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "e7b2-c5fa-1557-d59f", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "profiles": [
+                  {
+                    "name": "Body Slam",
+                    "id": "24f8-0c5c-fac1-992a",
+                    "hidden": false,
+                    "typeId": "8a40-4aaa-c780-9046",
+                    "typeName": "Melee Weapons",
+                    "characteristics": [
+                      {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+                      {"name": "A", "$text": "6", "typeId": "2337-daa1-6682-b110"},
+                      {"name": "WS", "$text": "4+", "typeId": "95d1-95f-45b4-11d6"},
+                      {"name": "S", "$text": "7", "typeId": "ab33-d393-96ce-ccba"},
+                      {"name": "AP", "$text": "-1", "typeId": "41a0-1301-112a-e2f2"},
+                      {"name": "D", "$text": "2", "typeId": "3254-9fe6-d824-513e"},
+                      {"name": "Keywords", "$text": "\n", "typeId": "893f-9000-ccf7-648e"},
+                      {"name": "Weapon Type", "$text": "Bludgening", "typeId": "ac37-f66f-253c-2d41"}
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Bristleback",
+        "id": "b6bf-91b3-4a24-e415",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "categoryLinks": [
+          {"name": "Acquisition Class", "id": "948e-012f-8acd-b413", "hidden": false, "primary": true, "targetId": "e506-ff9a-c2e3-6c2e"},
+          {"name": "Mid Weight", "id": "3ccb-b80b-6586-ff3d", "hidden": false, "primary": false, "targetId": "6a36-fa43-794a-8569"},
+          {"name": "Digger", "id": "0927-a030-55a4-f545", "hidden": false, "primary": false, "targetId": "4daf-7a1e-71e3-1cc2"},
+          {"name": "Bristleback", "id": "ec6a-e3cd-f7ae-0b4e", "hidden": false, "primary": false, "targetId": "8d74-5f06-517e-b808"}
+        ],
+        "costs": [
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 100},
+          {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+          {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+          {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+          {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+          {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+          {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+          {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+          {"name": "Chips", "typeId": "3b4a-3a63-e468-91a7", "value": 0}
+        ],
+        "entryLinks": [
+          {
+            "name": "Shared Chips",
+            "id": "3e89-cde2-daf0-f25c",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "be01-dccb-45f3-b16d",
+            "type": "selectionEntryGroup"
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Ramming",
+            "id": "af96-bb31-a1d0-b866",
+            "hidden": false,
+            "targetId": "d643-7297-f720-3d31",
+            "type": "profile",
+            "modifiers": [
+              {"field": "name", "type": "prepend", "value": "Horned"},
+              {
+                "arg": "MODEL",
+                "field": "9b8f-694b-e5e-b573",
+                "type": "replace",
+                "value": "Bristleback",
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "450a-9375-a7f3-89c0",
+                        "childName": "Fire",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "lessThan",
+                        "value": 1
+                      },
+                      {
+                        "childId": "6841-d4f4-4377-c8fd",
+                        "childName": "Acid",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "lessThan",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "arg": "MODEL",
+                "field": "9b8f-694b-e5e-b573",
+                "type": "replace",
+                "value": "Acid Bristleback",
+                "conditions": [
+                  {
+                    "childId": "6841-d4f4-4377-c8fd",
+                    "childName": "Acid",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "arg": "MODEL",
+                "field": "9b8f-694b-e5e-b573",
+                "type": "replace",
+                "value": "Fire Bristleback",
+                "conditions": [
+                  {
+                    "childId": "450a-9375-a7f3-89c0",
+                    "childName": "Fire",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              },
+              {"arg": "X", "field": "9b8f-694b-e5e-b573", "type": "replace", "value": "2"},
+              {"arg": "Y", "field": "9b8f-694b-e5e-b573", "type": "replace", "value": "6"},
+              {"arg": "Z", "field": "9b8f-694b-e5e-b573", "type": "replace", "value": "1"},
+              {"arg": "Q", "field": "9b8f-694b-e5e-b573", "type": "replace", "value": "1"}
+            ]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Bristleback",
+            "id": "e22a-6ed6-4912-aec3",
+            "hidden": false,
+            "typeId": "c547-1836-d8a-ff4f",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "M", "$text": "6\"", "typeId": "e703-ecb6-5ce7-aec1"},
+              {"name": "T", "$text": "7", "typeId": "d29d-cf75-fc2d-34a4"},
+              {"name": "Sv", "$text": "5+", "typeId": "450-a17e-9d5e-29da"},
+              {"name": "W", "$text": "6", "typeId": "750a-a2ec-90d3-21fe"},
+              {"name": "LD", "$text": "-", "typeId": "58d2-b879-49c7-43bc"},
+              {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
+              {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
+              {"name": "Base", "$text": "40mm", "typeId": "nr-base-size"},
+              {"name": "Transport Space", "$text": "-", "typeId": "066b-99aa-fbd6-9a44"}
+            ]
+          },
+          {
+            "name": "Digger",
+            "id": "d647-b3a0-68ac-845e",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Once per turn if there is at least 1 **MODEL** in this unit roll a D6 adding 1 for each turn **in a row** this has not **triggered** on a 6+ you gain 1 **command point**",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ],
+            "modifiers": [
+              {
+                "arg": "MODEL",
+                "field": "9b8f-694b-e5e-b573",
+                "type": "replace",
+                "value": "Bristleback",
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "450a-9375-a7f3-89c0",
+                        "childName": "Fire",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "lessThan",
+                        "value": 1
+                      },
+                      {
+                        "childId": "6841-d4f4-4377-c8fd",
+                        "childName": "Acid",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "lessThan",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "arg": "MODEL",
+                "field": "9b8f-694b-e5e-b573",
+                "type": "replace",
+                "value": "Acid Bristleback",
+                "conditions": [
+                  {
+                    "childId": "6841-d4f4-4377-c8fd",
+                    "childName": "Acid",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "arg": "MODEL",
+                "field": "9b8f-694b-e5e-b573",
+                "type": "replace",
+                "value": "Fire Bristleback",
+                "conditions": [
+                  {
+                    "childId": "450a-9375-a7f3-89c0",
+                    "childName": "Fire",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Damaged Horns",
+            "id": "8551-d7c3-c3ba-1499",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "When this **MODEL** suffers 2 **critical hits** in the same phase both **Horn Slash** and **Horned Ramming** loose 1 **strength** and **AP**",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ],
+            "modifiers": [
+              {
+                "arg": "MODEL",
+                "field": "9b8f-694b-e5e-b573",
+                "type": "replace",
+                "value": "Bristleback",
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "450a-9375-a7f3-89c0",
+                        "childName": "Fire",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "lessThan",
+                        "value": 1
+                      },
+                      {
+                        "childId": "6841-d4f4-4377-c8fd",
+                        "childName": "Acid",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "lessThan",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "arg": "MODEL",
+                "field": "9b8f-694b-e5e-b573",
+                "type": "replace",
+                "value": "Acid Bristleback",
+                "conditions": [
+                  {
+                    "childId": "6841-d4f4-4377-c8fd",
+                    "childName": "Acid",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "arg": "MODEL",
+                "field": "9b8f-694b-e5e-b573",
+                "type": "replace",
+                "value": "Fire Bristleback",
+                "conditions": [
+                  {
+                    "childId": "450a-9375-a7f3-89c0",
+                    "childName": "Fire",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Horn Slash",
+            "id": "a141-abad-01e0-c52d",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {"id": "3c33-8f23-fc79-c9ff", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "56ee-e1d6-f9df-69db", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
+            "profiles": [
+              {
+                "name": "Horn Slash",
+                "id": "a9a5-6f0d-3636-1426",
+                "hidden": false,
+                "typeId": "8a40-4aaa-c780-9046",
+                "typeName": "Melee Weapons",
+                "characteristics": [
+                  {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+                  {"name": "A", "$text": "4", "typeId": "2337-daa1-6682-b110"},
+                  {"name": "WS", "$text": "5+", "typeId": "95d1-95f-45b4-11d6"},
+                  {"name": "S", "$text": "5", "typeId": "ab33-d393-96ce-ccba"},
+                  {"name": "AP", "$text": "-1", "typeId": "41a0-1301-112a-e2f2"},
+                  {"name": "D", "$text": "1", "typeId": "3254-9fe6-d824-513e"},
+                  {"name": "Keywords", "$text": "", "typeId": "893f-9000-ccf7-648e"},
+                  {"name": "Weapon Type", "$text": "Slashing", "typeId": "ac37-f66f-253c-2d41"}
+                ]
+              }
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Varient",
+            "id": "6702-3866-5d38-71db",
+            "hidden": false,
+            "sortIndex": 2,
+            "constraints": [{"id": "b6e1-83a7-5471-8cc9", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+            "selectionEntries": [
+              {
+                "name": "Fire",
+                "id": "450a-9375-a7f3-89c0",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "costs": [
+                  {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 25},
+                  {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+                  {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+                  {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+                  {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+                  {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+                  {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+                  {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+                  {"name": "Chips", "typeId": "3b4a-3a63-e468-91a7", "value": 0}
+                ],
+                "infoLinks": [
+                  {"name": "Blast", "id": "a8bd-6c2e-8e32-2bb7", "hidden": false, "targetId": "6c1f-1cf7-ff25-c99e", "type": "rule"},
+                  {"name": "Torrent", "id": "7494-cd92-ed42-e460", "hidden": false, "targetId": "5edf-d619-23e0-9b56", "type": "rule"}
+                ],
+                "modifiers": [
+                  {"field": "name", "join": " ", "scope": "parent", "type": "prepend", "value": "Fire"},
+                  {"affects": "profiles.Unit", "field": "name", "join": " ", "scope": "parent", "type": "prepend", "value": "Fire"}
+                ],
+                "profiles": [
+                  {
+                    "name": "Fire",
+                    "id": "ae7c-8a76-40a7-c3ba",
+                    "hidden": false,
+                    "typeId": "f77d-b953-8fa4-b762",
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {"name": "Range", "$text": "6\"", "typeId": "9896-9419-16a1-92fc"},
+                      {"name": "A", "$text": "3", "typeId": "3bb-c35f-f54-fb08"},
+                      {"name": "BS", "$text": "N/A", "typeId": "94d-8a98-cf90-183e"},
+                      {"name": "S", "$text": "4", "typeId": "2229-f494-25db-c5d3"},
+                      {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
+                      {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
+                      {"name": "Keywords", "$text": "Torrent, Blast 2", "typeId": "7f1b-8591-2fcf-d01c"},
+                      {"name": "Weapon Type", "$text": "Fire", "typeId": "d9da-56f2-8362-c7d8"}
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Acid",
+                "id": "6841-d4f4-4377-c8fd",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "costs": [
+                  {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 25},
+                  {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+                  {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+                  {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+                  {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+                  {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+                  {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+                  {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+                  {"name": "Chips", "typeId": "3b4a-3a63-e468-91a7", "value": 0}
+                ],
+                "infoLinks": [
+                  {"name": "Blast", "id": "67cb-7f4d-1fe4-2afb", "hidden": false, "targetId": "6c1f-1cf7-ff25-c99e", "type": "rule"},
+                  {"name": "Torrent", "id": "5c20-5ccd-0c01-5f09", "hidden": false, "targetId": "5edf-d619-23e0-9b56", "type": "rule"}
+                ],
+                "modifiers": [
+                  {"field": "name", "join": " ", "scope": "parent", "type": "prepend", "value": "Acid"},
+                  {"affects": "profiles.Unit", "field": "name", "join": " ", "scope": "parent", "type": "prepend", "value": "Acid"}
+                ],
+                "profiles": [
+                  {
+                    "name": "Acid Spew",
+                    "id": "7510-157f-7c3f-86fd",
+                    "hidden": false,
+                    "typeId": "f77d-b953-8fa4-b762",
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {"name": "Range", "$text": "6\"", "typeId": "9896-9419-16a1-92fc"},
+                      {"name": "A", "$text": "4", "typeId": "3bb-c35f-f54-fb08"},
+                      {"name": "BS", "$text": "N/A", "typeId": "94d-8a98-cf90-183e"},
+                      {"name": "S", "$text": "3", "typeId": "2229-f494-25db-c5d3"},
+                      {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
+                      {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
+                      {"name": "Keywords", "$text": "Torrent, Blast 1", "typeId": "7f1b-8591-2fcf-d01c"},
+                      {"name": "Weapon Type", "$text": "Acidic", "typeId": "d9da-56f2-8362-c7d8"}
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Apex Bristleback",
+        "id": "3256-d4a5-511c-9eda",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "categoryLinks": [
+          {"name": "Acquisition Class", "id": "a0ce-054c-1212-59c2", "hidden": false, "primary": true, "targetId": "e506-ff9a-c2e3-6c2e"},
+          {"name": "Mid Weight", "id": "f5b2-13cb-68e6-a115", "hidden": false, "primary": false, "targetId": "6a36-fa43-794a-8569"},
+          {"name": "Digger", "id": "af8a-05ff-318c-673f", "hidden": false, "primary": false, "targetId": "4daf-7a1e-71e3-1cc2"},
+          {"name": "Bristleback", "id": "f1d4-babb-de7e-14c2", "hidden": false, "primary": false, "targetId": "8d74-5f06-517e-b808"}
+        ],
+        "constraints": [{"id": "a09a-adaa-bc84-00d5", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
+        "costs": [
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 200},
+          {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+          {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+          {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+          {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+          {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+          {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+          {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+          {"name": "Chips", "typeId": "3b4a-3a63-e468-91a7", "value": 20}
+        ],
+        "infoLinks": [
+          {
+            "name": "Ramming",
+            "id": "450a-e95e-a6ee-881c",
+            "hidden": false,
+            "targetId": "d643-7297-f720-3d31",
+            "type": "profile",
+            "modifiers": [
+              {"field": "name", "type": "prepend", "value": "Horned"},
+              {
+                "arg": "MODEL",
+                "field": "9b8f-694b-e5e-b573",
+                "type": "replace",
+                "value": "Apex Bristleback",
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "6850-7b31-f1b8-a125",
+                        "childName": "Fire",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "lessThan",
+                        "value": 1
+                      },
+                      {
+                        "childId": "a3ad-82c4-ae5c-92a9",
+                        "childName": "Acid",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "lessThan",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "arg": "MODEL",
+                "field": "9b8f-694b-e5e-b573",
+                "type": "replace",
+                "value": "Apex Acid Bristleback",
+                "conditions": [
+                  {
+                    "childId": "a3ad-82c4-ae5c-92a9",
+                    "childName": "Acid",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "arg": "MODEL",
+                "field": "9b8f-694b-e5e-b573",
+                "type": "replace",
+                "value": "Apex Fire Bristleback",
+                "conditions": [
+                  {
+                    "childId": "6850-7b31-f1b8-a125",
+                    "childName": "Fire",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              },
+              {"arg": "X", "field": "9b8f-694b-e5e-b573", "type": "replace", "value": "2"},
+              {"arg": "Y", "field": "9b8f-694b-e5e-b573", "type": "replace", "value": "7"},
+              {"arg": "Z", "field": "9b8f-694b-e5e-b573", "type": "replace", "value": "2"},
+              {"arg": "Q", "field": "9b8f-694b-e5e-b573", "type": "replace", "value": "1"}
+            ]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Apex Bristleback",
+            "id": "574d-90c3-4091-7125",
+            "hidden": false,
+            "typeId": "c547-1836-d8a-ff4f",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "M", "$text": "6\"", "typeId": "e703-ecb6-5ce7-aec1"},
+              {"name": "T", "$text": "6", "typeId": "d29d-cf75-fc2d-34a4"},
+              {"name": "Sv", "$text": "4+", "typeId": "450-a17e-9d5e-29da"},
+              {"name": "W", "$text": "13", "typeId": "750a-a2ec-90d3-21fe"},
+              {"name": "LD", "$text": "-", "typeId": "58d2-b879-49c7-43bc"},
+              {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
+              {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
+              {"name": "Base", "$text": "40mm", "typeId": "nr-base-size"},
+              {"name": "Transport Space", "$text": "-", "typeId": "066b-99aa-fbd6-9a44"}
+            ]
+          },
+          {
+            "name": "Digger",
+            "id": "5b32-1fd1-a003-447d",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Once per turn if there is at least 1 **MODEL** in this unit roll a D6 adding 1 for each turn **in a row** this has not **triggered** on a 6+ you gain 1 **command point**",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ],
+            "modifiers": [
+              {
+                "arg": "MODEL",
+                "field": "9b8f-694b-e5e-b573",
+                "type": "replace",
+                "value": "Apex Bristleback",
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "6850-7b31-f1b8-a125",
+                        "childName": "Fire",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "lessThan",
+                        "value": 1
+                      },
+                      {
+                        "childId": "a3ad-82c4-ae5c-92a9",
+                        "childName": "Acid",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "lessThan",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "arg": "MODEL",
+                "field": "9b8f-694b-e5e-b573",
+                "type": "replace",
+                "value": "Apex Acid Bristleback",
+                "conditions": [
+                  {
+                    "childId": "a3ad-82c4-ae5c-92a9",
+                    "childName": "Acid",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "arg": "MODEL",
+                "field": "9b8f-694b-e5e-b573",
+                "type": "replace",
+                "value": "Apex Fire Bristleback",
+                "conditions": [
+                  {
+                    "childId": "6850-7b31-f1b8-a125",
+                    "childName": "Fire",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Damaged Horns",
+            "id": "d84e-1c72-6824-af4e",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "When this **MODEL** suffers 2 **critical hits** in the same phase both **Horn Slash** and **Horned Ramming** loose 1 **strength** and **AP**",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ],
+            "modifiers": [
+              {
+                "arg": "MODEL",
+                "field": "9b8f-694b-e5e-b573",
+                "type": "replace",
+                "value": "Apex Bristleback",
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "6850-7b31-f1b8-a125",
+                        "childName": "Fire",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "lessThan",
+                        "value": 1
+                      },
+                      {
+                        "childId": "a3ad-82c4-ae5c-92a9",
+                        "childName": "Acid",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "lessThan",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "arg": "MODEL",
+                "field": "9b8f-694b-e5e-b573",
+                "type": "replace",
+                "value": "Apex Acid Bristleback",
+                "conditions": [
+                  {
+                    "childId": "a3ad-82c4-ae5c-92a9",
+                    "childName": "Acid",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "arg": "MODEL",
+                "field": "9b8f-694b-e5e-b573",
+                "type": "replace",
+                "value": "Apex Fire Bristleback",
+                "conditions": [
+                  {
+                    "childId": "6850-7b31-f1b8-a125",
+                    "childName": "Fire",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Horn Slash",
+            "id": "783f-1d87-511f-e12c",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {"id": "a91b-c60b-7346-0aab", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "b984-248d-ade8-fa82", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
+            "profiles": [
+              {
+                "name": "Horn Slash",
+                "id": "0bd9-dd6d-14ad-ae97",
+                "hidden": false,
+                "typeId": "8a40-4aaa-c780-9046",
+                "typeName": "Melee Weapons",
+                "characteristics": [
+                  {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+                  {"name": "A", "$text": "4", "typeId": "2337-daa1-6682-b110"},
+                  {"name": "WS", "$text": "5+", "typeId": "95d1-95f-45b4-11d6"},
+                  {"name": "S", "$text": "5", "typeId": "ab33-d393-96ce-ccba"},
+                  {"name": "AP", "$text": "-1", "typeId": "41a0-1301-112a-e2f2"},
+                  {"name": "D", "$text": "1", "typeId": "3254-9fe6-d824-513e"},
+                  {"name": "Keywords", "$text": "", "typeId": "893f-9000-ccf7-648e"},
+                  {"name": "Weapon Type", "$text": "Slashing", "typeId": "ac37-f66f-253c-2d41"}
+                ]
+              }
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Varient",
+            "id": "c381-574b-0fa7-ec41",
+            "hidden": false,
+            "sortIndex": 2,
+            "constraints": [{"id": "71db-bb64-6c19-8d2b", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+            "selectionEntries": [
+              {
+                "name": "Fire",
+                "id": "6850-7b31-f1b8-a125",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "costs": [
+                  {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 25},
+                  {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+                  {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+                  {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+                  {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+                  {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+                  {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+                  {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+                  {"name": "Chips", "typeId": "3b4a-3a63-e468-91a7", "value": 0}
+                ],
+                "infoLinks": [
+                  {"name": "Blast", "id": "de33-7355-e468-7139", "hidden": false, "targetId": "6c1f-1cf7-ff25-c99e", "type": "rule"},
+                  {"name": "Torrent", "id": "47e5-426a-01cf-d2ec", "hidden": false, "targetId": "5edf-d619-23e0-9b56", "type": "rule"}
+                ],
+                "modifiers": [
+                  {"field": "name", "join": " ", "scope": "parent", "type": "prepend", "value": "Fire"},
+                  {"affects": "profiles.Unit", "field": "name", "join": " ", "scope": "parent", "type": "prepend", "value": "Fire"}
+                ],
+                "profiles": [
+                  {
+                    "name": "Fire",
+                    "id": "ec6a-a0fe-5ea5-5768",
+                    "hidden": false,
+                    "typeId": "f77d-b953-8fa4-b762",
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {"name": "Range", "$text": "9\"", "typeId": "9896-9419-16a1-92fc"},
+                      {"name": "A", "$text": "4", "typeId": "3bb-c35f-f54-fb08"},
+                      {"name": "BS", "$text": "N/A", "typeId": "94d-8a98-cf90-183e"},
+                      {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
+                      {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
+                      {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
+                      {"name": "Keywords", "$text": "Torrent, Blast 2", "typeId": "7f1b-8591-2fcf-d01c"},
+                      {"name": "Weapon Type", "$text": "Fire", "typeId": "d9da-56f2-8362-c7d8"}
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Acid",
+                "id": "a3ad-82c4-ae5c-92a9",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "costs": [
+                  {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 25},
+                  {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+                  {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+                  {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+                  {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+                  {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+                  {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+                  {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+                  {"name": "Chips", "typeId": "3b4a-3a63-e468-91a7", "value": 0}
+                ],
+                "infoLinks": [
+                  {"name": "Blast", "id": "6dd7-cec0-e0b1-d8e6", "hidden": false, "targetId": "6c1f-1cf7-ff25-c99e", "type": "rule"},
+                  {"name": "Torrent", "id": "7a2a-a9a8-091b-b0f8", "hidden": false, "targetId": "5edf-d619-23e0-9b56", "type": "rule"}
+                ],
+                "modifiers": [
+                  {"field": "name", "join": " ", "scope": "parent", "type": "prepend", "value": "Acid"},
+                  {"affects": "profiles.Unit", "field": "name", "join": " ", "scope": "parent", "type": "prepend", "value": "Acid"}
+                ],
+                "profiles": [
+                  {
+                    "name": "Acid Spew",
+                    "id": "222b-451b-f996-88d5",
+                    "hidden": false,
+                    "typeId": "f77d-b953-8fa4-b762",
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {"name": "Range", "$text": "9\"", "typeId": "9896-9419-16a1-92fc"},
+                      {"name": "A", "$text": "5", "typeId": "3bb-c35f-f54-fb08"},
+                      {"name": "BS", "$text": "N/A", "typeId": "94d-8a98-cf90-183e"},
+                      {"name": "S", "$text": "4", "typeId": "2229-f494-25db-c5d3"},
+                      {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
+                      {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
+                      {"name": "Keywords", "$text": "Torrent, Blast 1", "typeId": "7f1b-8591-2fcf-d01c"},
+                      {"name": "Weapon Type", "$text": "Acidic", "typeId": "d9da-56f2-8362-c7d8"}
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "sharedSelectionEntryGroups": [
+      {
+        "name": "Shared Chips",
+        "id": "be01-dccb-45f3-b16d",
+        "hidden": false,
+        "modifiers": [
+          {
+            "affects": "self.entries.recursive",
+            "field": "3b4a-3a63-e468-91a7",
+            "type": "increment",
+            "value": 2,
+            "conditions": [{"childId": "2ee9-a053-7ff5-56ce", "childName": "Heavywight", "field": "selections", "scope": "parent", "shared": true, "type": "instanceOf", "value": 1}]
+          },
+          {
+            "affects": "self.entries.recursive",
+            "field": "3b4a-3a63-e468-91a7",
+            "type": "increment",
+            "value": 1,
+            "conditions": [{"childId": "6a36-fa43-794a-8569", "childName": "Mid Weight", "field": "selections", "scope": "parent", "shared": true, "type": "instanceOf", "value": 1}]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Common Upgrades",
+            "id": "6a72-0b68-52f1-3e3d",
+            "defaultSelectionEntryId": "none",
+            "hidden": false,
+            "selectionEntries": [
+              {
+                "name": "Aggrassive Training",
+                "id": "a9d1-a98d-8e72-a206",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [{"id": "7885-3fd7-458f-88c6", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "costs": [
+                  {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
+                  {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+                  {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+                  {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+                  {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+                  {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+                  {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+                  {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+                  {"name": "Chips", "typeId": "3b4a-3a63-e468-91a7", "value": 1}
+                ],
+                "modifiers": [
+                  {"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "95d1-95f-45b4-11d6", "scope": "parent", "type": "decrement", "value": 1},
+                  {"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "ab33-d393-96ce-ccba", "scope": "parent", "type": "increment", "value": 1},
+                  {"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "95d1-95f-45b4-11d6", "scope": "parent", "type": "floor", "value": "2"}
+                ],
+                "profiles": [
+                  {
+                    "name": "Aggrassive Training",
+                    "id": "da7c-7871-cac7-a78d",
+                    "hidden": false,
+                    "typeId": "1a4b-7126-227a-03eb",
+                    "typeName": "Chip Upgrade",
+                    "characteristics": [{"name": "Desciption", "$text": "This model has +1 to **WS** and **Strength**", "typeId": "6128-976d-0171-2dfe"}]
+                  }
+                ]
+              },
+              {
+                "name": "Mobile Speed",
+                "id": "9c8e-6e03-f412-fc43",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [{"id": "4b18-d5a1-2a5e-01e9", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "costs": [
+                  {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
+                  {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+                  {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+                  {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+                  {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+                  {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+                  {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+                  {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+                  {"name": "Chips", "typeId": "3b4a-3a63-e468-91a7", "value": 1}
+                ],
+                "modifiers": [{"affects": "self.entries.recursive.profiles.Unit", "field": "e703-ecb6-5ce7-aec1", "scope": "parent", "type": "increment", "value": 2}],
+                "profiles": [
+                  {
+                    "name": "Mobile Speed",
+                    "id": "5b70-1b91-eccd-900f",
+                    "hidden": false,
+                    "typeId": "1a4b-7126-227a-03eb",
+                    "typeName": "Chip Upgrade",
+                    "characteristics": [{"name": "Desciption", "$text": "This model gains +2\" of **movement**", "typeId": "6128-976d-0171-2dfe"}]
+                  }
+                ]
+              },
+              {
+                "name": "Reinforced Plating",
+                "id": "c9ca-a58e-7a2b-6b3d",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [{"id": "a65d-90e6-105e-97f6", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "costs": [
+                  {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
+                  {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+                  {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+                  {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+                  {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+                  {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+                  {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+                  {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+                  {"name": "Chips", "typeId": "3b4a-3a63-e468-91a7", "value": 1}
+                ],
+                "modifiers": [{"affects": "self.entries.recursive.profiles.Unit", "field": "d29d-cf75-fc2d-34a4", "scope": "parent", "type": "increment", "value": 1}],
+                "profiles": [
+                  {
+                    "name": "Reinforced Plating",
+                    "id": "042d-3169-ab1d-d7bc",
+                    "hidden": false,
+                    "typeId": "1a4b-7126-227a-03eb",
+                    "typeName": "Chip Upgrade",
+                    "characteristics": [{"name": "Desciption", "$text": "This model gains +1 **Toughness**", "typeId": "6128-976d-0171-2dfe"}]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Rare Upgrades",
+            "id": "0119-1554-ac8e-1af1",
+            "defaultSelectionEntryId": "none",
+            "hidden": false,
+            "selectionEntries": [
+              {
+                "name": "Pack Leader",
+                "id": "5992-b269-6da0-47ea",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [{"id": "6493-c65b-a592-b8b4", "field": "selections", "includeChildSelections": true, "scope": "unit-self", "shared": true, "type": "max", "value": 1}],
+                "costs": [
+                  {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
+                  {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+                  {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+                  {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+                  {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+                  {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+                  {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+                  {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+                  {"name": "Chips", "typeId": "3b4a-3a63-e468-91a7", "value": 3}
+                ],
+                "modifiers": [
+                  {"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "95d1-95f-45b4-11d6", "scope": "parent", "type": "decrement", "value": 1},
+                  {"affects": "self.entries.recursive.profiles.Ranged Weapons", "field": "94d-8a98-cf90-183e", "scope": "parent", "type": "decrement", "value": 1},
+                  {"affects": "self.entries.recursive.profiles.Unit", "field": "d29d-cf75-fc2d-34a4", "scope": "parent", "type": "increment", "value": 1},
+                  {"affects": "self.entries.recursive.profiles.Unit", "field": "750a-a2ec-90d3-21fe", "scope": "parent", "type": "increment", "value": 1},
+                  {"affects": "self.entries.recursive.profiles.Unit", "field": "bef7-942a-1a23-59f8", "scope": "parent", "type": "increment", "value": 1},
+                  {"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "95d1-95f-45b4-11d6", "scope": "parent", "type": "floor", "value": "2"},
+                  {"affects": "self.entries.recursive.profiles.Ranged Weapons", "field": "94d-8a98-cf90-183e", "scope": "parent", "type": "floor", "value": "2"}
+                ],
+                "profiles": [
+                  {
+                    "name": "Pack Leader",
+                    "id": "3fd7-915d-e5bd-6d45",
+                    "hidden": false,
+                    "typeId": "1a4b-7126-227a-03eb",
+                    "typeName": "Chip Upgrade",
+                    "characteristics": [{"name": "Desciption", "$text": "This model gains +1 to **WS**, **BS**, **Toughness**, **Wounds**, and **OC**", "typeId": "6128-976d-0171-2dfe"}]
+                  }
+                ]
+              },
+              {
+                "name": "Silent Hunter",
+                "id": "9d8e-2713-eda0-663a",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [{"id": "13d2-4a25-2e7f-f88b", "field": "selections", "includeChildSelections": true, "scope": "unit-self", "shared": true, "type": "max", "value": 1}],
+                "costs": [
+                  {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
+                  {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+                  {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+                  {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+                  {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+                  {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+                  {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+                  {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+                  {"name": "Chips", "typeId": "3b4a-3a63-e468-91a7", "value": 3}
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Lone Operative",
+                    "id": "054e-2285-75e4-e516",
+                    "hidden": false,
+                    "targetId": "a8a0-8fe7-898-e0f3",
+                    "type": "rule",
+                    "modifiers": [{"field": "name", "join": " ", "type": "append", "value": "9\""}]
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": true,
+                    "conditions": [
+                      {"childId": "639d-5f26-bfca-74f1", "childName": "Combat Class", "field": "selections", "scope": "ancestor", "shared": true, "type": "notInstanceOf", "value": 1}
+                    ]
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Silent Hunter",
+                    "id": "ef10-7056-17ff-8873",
+                    "hidden": false,
+                    "typeId": "1a4b-7126-227a-03eb",
+                    "typeName": "Chip Upgrade",
+                    "characteristics": [{"name": "Desciption", "$text": "This model is no longer part of the unit it was set to and gains **Lone Operative 9\"**", "typeId": "6128-976d-0171-2dfe"}]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

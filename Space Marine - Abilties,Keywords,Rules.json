@@ -32,6 +32,7 @@
         "name": "PRIMARCH",
         "id": "8a4a-6f8f-bf5e-3b2a",
         "hidden": false,
+        "icon": "icons/categories/8a4a-6f8f-bf5e-3b2a.webp",
         "constraints": [
           {"id": "49ce-5efd-a85c-8bf0", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
           {
@@ -46,12 +47,12 @@
           }
         ]
       },
-      {"name": "HQ", "id": "0923-1d5c-17e3-3598", "hidden": false},
-      {"name": "SUPPORT", "id": "26d3-3828-6b9d-607e", "hidden": false},
-      {"name": "RETINUE", "id": "6726-d136-0e5d-75ba", "hidden": false},
-      {"name": "ELITES", "id": "a71a-4e72-fc7b-8ed2", "hidden": false},
-      {"name": "TROOPS", "id": "5a42-7fa6-5d70-ced1", "hidden": false},
-      {"name": "FAST ATTACKERS", "id": "7cde-854a-a8e3-4280", "hidden": false},
+      {"name": "HQ", "id": "0923-1d5c-17e3-3598", "hidden": false, "icon": "icons/categories/hq.webp"},
+      {"name": "SUPPORT", "id": "26d3-3828-6b9d-607e", "hidden": false, "icon": "icons/categories/elites.webp"},
+      {"name": "RETINUE", "id": "6726-d136-0e5d-75ba", "hidden": false, "icon": "icons/categories/elites.webp"},
+      {"name": "ELITES", "id": "a71a-4e72-fc7b-8ed2", "hidden": false, "icon": "icons/categories/elites.webp"},
+      {"name": "TROOPS", "id": "5a42-7fa6-5d70-ced1", "hidden": false, "icon": "icons/categories/troops.webp"},
+      {"name": "FAST ATTACKERS", "id": "7cde-854a-a8e3-4280", "hidden": false, "icon": "icons/categories/fast-attackers.webp"},
       {"name": "DEDICATED TRANSPORT", "id": "c35d-9055-7b44-ef3d", "hidden": false},
       {"name": "HEAVY SUPPORT", "id": "206d-ce5f-7228-edf5", "hidden": false},
       {"name": "LORDS OF WAR", "id": "64a3-7b86-0262-5cb0", "hidden": false},
@@ -141,7 +142,8 @@
       {"name": "Terminator Cataphractii Squad", "id": "488a-df00-2a62-ae8a", "hidden": false},
       {"name": "Terminator Tartaros Squad", "id": "428d-d172-90bb-3c2f", "hidden": false},
       {"name": "Chaplin", "id": "8d60-4803-30e0-d832", "hidden": false},
-      {"name": "Loyalist", "id": "7503-7430-7183-7162", "hidden": false}
+      {"name": "Loyalist", "id": "7503-7430-7183-7162", "hidden": false},
+      {"name": "Corrupted", "id": "f826-4084-4e6f-b1ac", "hidden": false}
     ],
     "entryLinks": [
       {
@@ -434,7 +436,13 @@
       }
     ],
     "profileTypes": [
-      {"name": "Warlord Trait", "id": "06b4-d033-2e7e-29cf", "hidden": false, "characteristicTypes": [{"name": "Description", "id": "2e54-59ab-a675-e413"}]},
+      {
+        "name": "Warlord Trait",
+        "id": "06b4-d033-2e7e-29cf",
+        "hidden": false,
+        "sortIndex": 4,
+        "characteristicTypes": [{"name": "Description", "id": "2e54-59ab-a675-e413"}]
+      },
       {
         "name": "Strategem",
         "id": "5197-a1f9-f4c2-5e8f",
@@ -454,7 +462,7 @@
         "characteristics": [{"name": "Description", "$text": "A model with this has a **[Feel No Pain X+]** against psychic wounds", "typeId": "9b8f-694b-e5e-b573"}]
       },
       {
-        "name": "Hammer of Wraith (X)",
+        "name": "Hammer of Wrath (X)",
         "id": "8d4d-d408-cace-b71e",
         "hidden": false,
         "typeId": "9cc3-6d83-4dd3-9b64",
@@ -530,6 +538,28 @@
             "typeId": "9b8f-694b-e5e-b573"
           }
         ]
+      },
+      {
+        "name": "Fearless",
+        "id": "f83b-a27c-339f-6333",
+        "hidden": false,
+        "typeId": "9cc3-6d83-4dd3-9b64",
+        "typeName": "Abilities",
+        "characteristics": [
+          {
+            "name": "Description",
+            "$text": "This model can ignore modifiers to its **leadership characteristic** and **leadership rolls**",
+            "typeId": "9b8f-694b-e5e-b573"
+          }
+        ]
+      },
+      {
+        "name": "Terminus Consolaris",
+        "id": "49a8-1914-65f9-c52e",
+        "hidden": false,
+        "typeId": "9cc3-6d83-4dd3-9b64",
+        "typeName": "Abilities",
+        "characteristics": [{"name": "Description", "$text": "This model gains a **Invulnerable Save 3+** against **shooting attacks**", "typeId": "9b8f-694b-e5e-b573"}]
       }
     ],
     "sharedRules": [
@@ -648,6 +678,12 @@
         "id": "e856-cd98-fd34-b76a",
         "description": "Models with this rule gain a one of 3 special rules based on its **keyword** being: **Talons**, **Falcons** or **Hawks**",
         "hidden": false
+      },
+      {
+        "name": "True Believer",
+        "id": "2a4b-d1c4-d042-81e3",
+        "description": "Models with this rule can always **succed** a **leadership roll** on at least 9+.",
+        "hidden": false
       }
     ],
     "sharedSelectionEntries": [
@@ -750,6 +786,15 @@
                 "import": true,
                 "sortIndex": 1,
                 "targetId": "cff8-2b8d-df8e-ab80",
+                "type": "selectionEntryGroup"
+              },
+              {
+                "name": "Word Bearers Detachments",
+                "id": "5717-50e2-807b-f1aa",
+                "hidden": false,
+                "import": true,
+                "sortIndex": 17,
+                "targetId": "884a-aef9-ac83-fcd8",
                 "type": "selectionEntryGroup"
               }
             ]
@@ -1053,7 +1098,7 @@
         ]
       },
       {
-        "name": "Ultramarines",
+        "name": "XIII: Ultramarines",
         "id": "4b4a-5593-7f61-671b",
         "hidden": false,
         "import": true,
@@ -1172,6 +1217,31 @@
                 "name": "Description",
                 "$text": "Heavy: Units with this keyword can only advance of **D3** instead of **D6**\nArtillery: Models with this can not **charge** or **advance**\nWalkers: These count as **Vehicles** for the purposes of **Anti** and **Ablities** but do not for things like **detachemtns** that limit **vehciles** etc",
                 "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "XVII: Word Bearers",
+        "id": "5acb-e87f-5806-be8f",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 17,
+        "type": "upgrade",
+        "infoLinks": [{"name": "True Believer", "id": "c3ef-e665-91bb-e532", "hidden": false, "targetId": "2a4b-d1c4-d042-81e3", "type": "rule"}],
+        "profiles": [
+          {
+            "name": "Glorious Martyrdom: [1 Command Point]",
+            "id": "53b3-3155-79c1-507f",
+            "hidden": false,
+            "typeId": "5197-a1f9-f4c2-5e8f",
+            "typeName": "Strategem",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "When a **friendly Word Bearer infantry** unit with more then 2 **models** is targeted by a **shooting attack** you can use this. No **hit rolls** are made and the attack is finished. 1 model selected by the **controlling player** is removed as a **casualty**.",
+                "typeId": "1de3-2ff9-7550-82d4"
               }
             ]
           }
@@ -1450,7 +1520,7 @@
             ]
           },
           {
-            "name": "Ultramarines",
+            "name": "XIII: Ultramarines",
             "id": "2222-afeb-55e2-6bd3",
             "hidden": false,
             "import": true,
@@ -1466,6 +1536,35 @@
                   {
                     "childId": "3dc6-d243-9d6c-34b5",
                     "childName": "Faction: Ultramarines",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "XVII: Word Bearers",
+            "id": "67c7-8c47-aaca-0196",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 17,
+            "targetId": "5acb-e87f-5806-be8f",
+            "type": "selectionEntry",
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "8579-eeb1-7fa8-616c",
+                    "childName": "Faction: Word Bearers",
                     "field": "selections",
                     "includeChildForces": true,
                     "includeChildSelections": true,
@@ -2992,6 +3091,135 @@
                 ]
               }
             ]
+          },
+          {
+            "name": "Word Bearer's Traits",
+            "id": "14f7-bcfc-7a60-a3d6",
+            "hidden": false,
+            "sortIndex": 17,
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "8579-eeb1-7fa8-616c",
+                    "childName": "Faction: Word Bearers",
+                    "field": "selections",
+                    "scope": "ancestor",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Enslaved by Darkness",
+                "id": "1847-cb42-c15b-47c9",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": true,
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "childId": "d4b8-2b6d-8f77-fed4",
+                            "childName": "Traitor",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "scope": "force",
+                            "shared": true,
+                            "type": "lessThan",
+                            "value": 1
+                          },
+                          {
+                            "childId": "f826-4084-4e6f-b1ac",
+                            "childName": "Corrupted",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "notInstanceOf",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Enslaved by Darkness",
+                    "id": "3cb2-b157-8d5e-8969",
+                    "hidden": false,
+                    "typeId": "06b4-d033-2e7e-29cf",
+                    "typeName": "Warlord Trait",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "$text": "This model gains +1 **toughness** and **strength** in **battle round** 1 and 2, it gains no benefits in **battle round** 3 and 4 then -1 in **battle round** 5. This model counts as a **Daemon** for any **Anti-Daemon** weapons or **weapon abilities** that trigger when hitting/wounding/damaging a **daemon**.",
+                        "typeId": "2e54-59ab-a675-e413"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Iconoclast",
+                "id": "a1be-787e-e5ea-facb",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Iconoclast",
+                    "id": "333f-1e98-9ff3-f2dc",
+                    "hidden": false,
+                    "typeId": "06b4-d033-2e7e-29cf",
+                    "typeName": "Warlord Trait",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "$text": "This model gains +1 **attacks** when targeting a unit that has a **leadership benefit** and +2 strength when **attacking** a **fortification**.",
+                        "typeId": "2e54-59ab-a675-e413"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Unswerving Devotion",
+                "id": "16dc-de2c-54e0-9de8",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Unswerving Devotion",
+                    "id": "40d8-42a3-1127-b521",
+                    "hidden": false,
+                    "typeId": "06b4-d033-2e7e-29cf",
+                    "typeName": "Warlord Trait",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "$text": "This model and all **friendly Word Bearers** withing 6\" **automatically pass** the first **leadership test** they take in each **battle round**.",
+                        "typeId": "2e54-59ab-a675-e413"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -4367,6 +4595,156 @@
                   {
                     "name": "Description",
                     "$text": "Benefits\n- All **Legion Destroyer Assault Squads**, **Legion Mortalis Destroyer Squads** and **Dreadwing Interemptor Squads** gain **TROOP**\n- All **Dreadwing** units get +1 to wound against targets in a **terrian area**\n\n\nLimitations\n- Your **Warlord** must be **Dreadwing** or **Lion El'Jhonson**/**Lion El'Jonson: Lord of the First**\n- If there are **enemy units** in the **opponents deployment zone** that are not **battle-shocked** or **pinned** then your opponent gets D3VP\n- You can not bring **fortifications**",
+                    "typeId": "9b8f-694b-e5e-b573"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Word Bearers Detachments",
+        "id": "884a-aef9-ac83-fcd8",
+        "hidden": false,
+        "sortIndex": 17,
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "8579-eeb1-7fa8-616c",
+                "childName": "Faction: Word Bearers",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Dark Breathren",
+            "id": "7ad6-c929-d570-c6d8",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "categoryLinks": [{"name": "Purge the Foe", "id": "856e-08a0-0419-fc4f", "hidden": false, "primary": true, "targetId": "6fe0-3dbe-f7e0-10bb"}],
+            "constraints": [{"id": "7e15-da7b-2b9f-4433", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+            "costs": [
+              {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
+              {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+              {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+              {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+              {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+              {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+              {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 3},
+              {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0}
+            ],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "d4b8-2b6d-8f77-fed4",
+                    "childName": "Traitor",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Dark Breathren",
+                "id": "87d1-14cd-f7a5-b47c",
+                "hidden": false,
+                "typeId": "9cc3-6d83-4dd3-9b64",
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "Benefits\n- At the end of the **deployment phase** after all units have been **deployed**/in **reserves** select 1 **enemy unit**. It is now a **sacrifice**.\n- Every time you **destroy** the **sacrifice** you gain 1 **Favour of the Dark Gods** token\n- As soon as you gain a **Favour of the Dark Gods** select another enemy unit to be a **sacrifice** and give 1 **friendly unit** the **token**\n- For each **FotDG** token a unit has it gains +1 to its **Movement**, **melee attacks and melee strength** but can not have more then 3.\n\n\n Limitations\n- If no unit has dealt at least 1 **damage** to the **sacrificed** unit D3 units in your army suffer D6 **mortal wounds**. Your opponent may pick which units suffer them.",
+                    "typeId": "9b8f-694b-e5e-b573"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Last of the Serated Sun",
+            "id": "4b34-3f10-6c75-4ef2",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "categoryLinks": [{"name": "Disruption", "id": "7712-1ecb-75d7-f4e8", "hidden": false, "primary": true, "targetId": "ecf8-cf72-7d5b-1b5b"}],
+            "constraints": [{"id": "b968-ea19-085c-07a2", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+            "costs": [
+              {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
+              {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+              {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+              {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+              {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+              {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+              {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 1},
+              {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0}
+            ],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "d4b8-2b6d-8f77-fed4",
+                        "childName": "Traitor",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "lessThan",
+                        "value": 1
+                      },
+                      {
+                        "childId": "d77f-676e-c07a-305d",
+                        "childName": "Allied Force",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Last of the Serated Sun",
+                "id": "7fe7-264c-6fd5-3ed0",
+                "hidden": false,
+                "typeId": "9cc3-6d83-4dd3-9b64",
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "Benefits\n- **Gal Vorbak Squads** gain **Troops**\n- You can bring up to 12 **Legion Drop Pods**\n\n\nLimitations\n- You can not bring any **Fortifications** or **Artillery**\n- This can not be and you can not take a **Allied force**",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
