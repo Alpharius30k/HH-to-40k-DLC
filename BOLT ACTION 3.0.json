@@ -1,0 +1,20 @@
+{
+  "gameSystem": {
+    "name": "BOLT ACTION 3.0",
+    "id": "sys-67f7-7e29-8c86-2260",
+    "battleScribeVersion": "2.03",
+    "revision": 2,
+    "type": "gameSystem",
+    "categoryEntries": [{"name": "Default Category", "id": "default-category"}],
+    "selectionEntries": [
+      {
+        "name": "Default Root Entry",
+        "id": "default-entry",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Default Category", "id": "default-category-link", "hidden": false, "primary": true, "targetId": "default-category"}]
+      }
+    ]
+  }
+}
