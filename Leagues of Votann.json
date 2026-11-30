@@ -120,7 +120,29 @@
       {"name": "Brôkhyr Thunderkyn Unit", "id": "b414-09ad-19ce-7726", "hidden": false, "import": true, "targetId": "ea1b-99f6-c398-06b1", "type": "selectionEntry"},
       {"name": "Buri Aegnirssen", "id": "eefd-679a-4524-fc14", "hidden": false, "import": true, "targetId": "b7e1-55fd-9aae-b690", "type": "selectionEntry"},
       {"name": "Cthonian Earthshakers", "id": "8537-e62b-dd0d-a42d", "hidden": false, "import": true, "targetId": "595a-cfac-3b40-710d", "type": "selectionEntry"},
-      {"name": "Einhyr Hearthguard", "id": "34c8-408c-9eab-ac9a", "hidden": false, "import": true, "targetId": "09d3-6357-7888-00d9", "type": "selectionEntry"}
+      {"name": "Einhyr Hearthguard", "id": "34c8-408c-9eab-ac9a", "hidden": false, "import": true, "targetId": "09d3-6357-7888-00d9", "type": "selectionEntry"},
+      {"name": "Hernkyn Yaegirs", "id": "f1d4-d9b1-c3e5-cd4d", "hidden": false, "import": true, "targetId": "5b0b-c18d-1470-44bb", "type": "selectionEntry"},
+      {"name": "Sagitaur", "id": "ee2c-675d-8d21-969d", "hidden": false, "import": true, "targetId": "9655-8367-7467-9e6e", "type": "selectionEntry"},
+      {"name": "Kapricus Carrier", "id": "47a0-ab7b-cc51-3d0a", "hidden": false, "import": true, "targetId": "cfbc-9eeb-badb-b28c", "type": "selectionEntry"},
+      {
+        "name": "Ironkin Steeljacks with Heavy Volkanite Disintegrators",
+        "id": "d4ab-c611-dd80-c671",
+        "hidden": false,
+        "import": true,
+        "targetId": "1e3f-209d-798f-3a42",
+        "type": "selectionEntry"
+      },
+      {
+        "name": "Ironkin Steeljacks with Melee Weapons",
+        "id": "1b57-b86d-2735-8576",
+        "hidden": false,
+        "import": true,
+        "targetId": "2add-0a08-fbef-8f5e",
+        "type": "selectionEntry"
+      },
+      {"name": "Hernkyn Pioneers", "id": "2116-5a2a-04da-0ec5", "hidden": false, "import": true, "targetId": "9086-5272-398b-bbce", "type": "selectionEntry"},
+      {"name": "Hekaton Land Fortress", "id": "4576-32fe-ce82-d3d8", "hidden": false, "import": true, "targetId": "a110-e538-4e85-159b", "type": "selectionEntry"},
+      {"name": "Kapricus Defenders", "id": "4f59-c6ee-54e7-595c", "hidden": false, "import": true, "targetId": "f788-ecf2-9b2e-bc23", "type": "selectionEntry"}
     ],
     "sharedInfoGroups": [
       {
@@ -3975,17 +3997,6 @@
           {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
           {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0}
         ],
-        "entryLinks": [
-          {
-            "name": "Crusade",
-            "id": "157b-604f-3cc1-7820",
-            "hidden": false,
-            "import": true,
-            "sortIndex": 1,
-            "targetId": "a7b4-50c2-e2e3-6bfa",
-            "type": "selectionEntryGroup"
-          }
-        ],
         "infoLinks": [
           {"name": "Prioritised Efficiency", "id": "1d85-675b-599d-1ec8", "hidden": false, "targetId": "351a-a702-9080-7f08", "type": "rule"},
           {"name": "Guerrilla Adepts", "id": "dce1-02e3-bdd5-f37e", "hidden": false, "targetId": "3ec4-7c77-e372-884e", "type": "profile"}
@@ -5264,17 +5275,6 @@
           {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
           {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0}
         ],
-        "entryLinks": [
-          {
-            "name": "Crusade",
-            "id": "f5ef-068e-d659-19bc",
-            "hidden": false,
-            "import": true,
-            "sortIndex": 1,
-            "targetId": "a7b4-50c2-e2e3-6bfa",
-            "type": "selectionEntryGroup"
-          }
-        ],
         "infoLinks": [
           {"name": "Prioritised Efficiency", "id": "8055-698a-2843-814b", "hidden": false, "targetId": "351a-a702-9080-7f08", "type": "rule"},
           {
@@ -5502,754 +5502,168 @@
             ]
           }
         ],
-        "selectionEntryGroups": [
+        "selectionEntries": [
           {
-            "name": "3 - 6 Pioneers",
-            "id": "6016-5c68-b821-0070",
-            "collective": false,
-            "defaultSelectionEntryId": "48b1-2aa0-4098-6661",
+            "name": "Hernkyn Pioneers",
+            "id": "0288-9d40-6954-a9ae",
             "hidden": false,
             "import": true,
-            "sortIndex": 3,
+            "type": "model",
             "constraints": [
-              {
-                "id": "9dcb-bbe6-e689-5752",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": false,
-                "percentValue": false,
-                "scope": "parent",
-                "shared": true,
-                "type": "min",
-                "value": 3
-              },
-              {
-                "id": "888c-0331-4efd-ac2f",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": false,
-                "percentValue": false,
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 6
-              }
+              {"id": "329d-0133-07f5-b6c8", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 3},
+              {"id": "05e0-c4a0-ae7c-ad2f", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6}
             ],
-            "selectionEntries": [
+            "modifiers": [
+              {"affects": "self.entries.recursive.profiles.Ranged Weapons", "field": "94d-8a98-cf90-183e", "type": "increment", "value": 2},
+              {"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "95d1-95f-45b4-11d6", "type": "increment", "value": 2}
+            ],
+            "profiles": [
               {
-                "name": "Hernkyn Pioneer",
-                "id": "48b1-2aa0-4098-6661",
-                "collective": false,
+                "name": "Hernkyn Pioneers",
+                "id": "8adf-f950-d0a6-33f1",
                 "hidden": false,
-                "import": true,
-                "sortIndex": 1,
-                "type": "model",
-                "constraints": [
-                  {
-                    "id": "d4dd-7c36-f40f-6ee3",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": false,
-                    "percentValue": false,
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 6
-                  }
-                ],
-                "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0}],
-                "entryLinks": [
-                  {
-                    "name": "Bolt revolver",
-                    "id": "7c4a-38ae-0142-2895",
-                    "collective": false,
-                    "hidden": false,
-                    "import": true,
-                    "targetId": "4a84-915b-cfe5-a091",
-                    "type": "selectionEntry",
-                    "entryLinks": [
-                      {"name": "Weapon Modifications", "id": "7d8f-4539-d918-a123", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
-                    ]
-                  },
-                  {
-                    "name": "Bolt shotgun",
-                    "id": "690b-c1be-be16-359e",
-                    "collective": false,
-                    "hidden": false,
-                    "import": true,
-                    "targetId": "76f7-42ea-6b10-b6cf",
-                    "type": "selectionEntry",
-                    "entryLinks": [
-                      {"name": "Weapon Modifications", "id": "6c03-0f81-8c5d-e278", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
-                    ]
-                  },
-                  {
-                    "name": "Magna-coil autocannon",
-                    "id": "9d1b-d4fd-40ba-84f2",
-                    "collective": false,
-                    "hidden": false,
-                    "import": true,
-                    "targetId": "cb8c-f3cd-d4a8-de89",
-                    "type": "selectionEntry",
-                    "entryLinks": [
-                      {"name": "Weapon Modifications", "id": "8d29-cb6a-353f-804d", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
-                    ]
-                  },
-                  {
-                    "name": "Plasma knife",
-                    "id": "b303-cafe-61d6-391f",
-                    "collective": false,
-                    "hidden": false,
-                    "import": true,
-                    "targetId": "a3cc-6145-2fad-5f97",
-                    "type": "selectionEntry",
-                    "entryLinks": [
-                      {"name": "Weapon Modifications", "id": "2c3a-29b2-45de-bd0d", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Hernkyn Pioneer w/ comms array",
-                "id": "bd9c-c54e-c236-ade3",
-                "collective": false,
-                "hidden": false,
-                "import": true,
-                "sortIndex": 4,
-                "type": "model",
-                "constraints": [
-                  {
-                    "id": "54fb-adca-7ff9-2a99",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": false,
-                    "percentValue": false,
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0}],
-                "entryLinks": [
-                  {
-                    "name": "Bolt revolver",
-                    "id": "9214-9dbc-6ac4-b252",
-                    "collective": false,
-                    "hidden": false,
-                    "import": true,
-                    "targetId": "4a84-915b-cfe5-a091",
-                    "type": "selectionEntry",
-                    "entryLinks": [
-                      {"name": "Weapon Modifications", "id": "e5ec-b06d-39bf-3338", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
-                    ]
-                  },
-                  {
-                    "name": "Bolt shotgun",
-                    "id": "feba-23f9-9c2d-3f43",
-                    "collective": false,
-                    "hidden": false,
-                    "import": true,
-                    "targetId": "76f7-42ea-6b10-b6cf",
-                    "type": "selectionEntry",
-                    "entryLinks": [
-                      {"name": "Weapon Modifications", "id": "6dd5-09db-f225-06c3", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
-                    ]
-                  },
-                  {
-                    "name": "Magna-coil autocannon",
-                    "id": "0ab7-3da3-6e7d-9145",
-                    "collective": false,
-                    "hidden": false,
-                    "import": true,
-                    "targetId": "cb8c-f3cd-d4a8-de89",
-                    "type": "selectionEntry",
-                    "entryLinks": [
-                      {"name": "Weapon Modifications", "id": "ec35-d502-617d-9f87", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
-                    ]
-                  },
-                  {
-                    "name": "Plasma knife",
-                    "id": "29e6-bf61-aa5d-445b",
-                    "collective": false,
-                    "hidden": false,
-                    "import": true,
-                    "targetId": "a3cc-6145-2fad-5f97",
-                    "type": "selectionEntry",
-                    "entryLinks": [
-                      {"name": "Weapon Modifications", "id": "01c8-17f3-0df1-0610", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
-                    ]
-                  }
-                ],
-                "selectionEntries": [
-                  {
-                    "name": "Multiwave comms array",
-                    "id": "3705-7a44-dbbc-4705",
-                    "collective": false,
-                    "hidden": false,
-                    "import": true,
-                    "type": "upgrade",
-                    "constraints": [
-                      {
-                        "id": "1f6e-2b2d-dfb3-20c9",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "percentValue": false,
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "min",
-                        "value": 1
-                      },
-                      {
-                        "id": "2d26-339e-d30d-84f5",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "percentValue": false,
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
-                    "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0}],
-                    "profiles": [
-                      {
-                        "name": "Multiwave comms array",
-                        "id": "5594-0175-2fab-78d0",
-                        "hidden": false,
-                        "typeId": "9cc3-6d83-4dd3-9b64",
-                        "typeName": "Abilities",
-                        "characteristics": [
-                          {"name": "Description", "$text": "Each time you target the bearer’s unit with a Stratagem, roll one D6: on a 5+, you gain 1CP.", "typeId": "9b8f-694b-e5e-b573"}
-                        ]
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Hernkyn Pioneer w/ pan-spectral scanner",
-                "id": "e7c2-eaab-0dbb-9f36",
-                "collective": false,
-                "hidden": false,
-                "import": true,
-                "sortIndex": 5,
-                "type": "model",
-                "constraints": [
-                  {
-                    "id": "577c-f4e3-de43-63bc",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": false,
-                    "percentValue": false,
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0}],
-                "entryLinks": [
-                  {
-                    "name": "Bolt revolver",
-                    "id": "6047-5aec-38ba-c6a8",
-                    "collective": false,
-                    "hidden": false,
-                    "import": true,
-                    "targetId": "4a84-915b-cfe5-a091",
-                    "type": "selectionEntry",
-                    "entryLinks": [
-                      {"name": "Weapon Modifications", "id": "a496-ed1f-292f-6099", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
-                    ]
-                  },
-                  {
-                    "name": "Bolt shotgun",
-                    "id": "6dba-273a-27b2-a70b",
-                    "collective": false,
-                    "hidden": false,
-                    "import": true,
-                    "targetId": "76f7-42ea-6b10-b6cf",
-                    "type": "selectionEntry",
-                    "entryLinks": [
-                      {"name": "Weapon Modifications", "id": "0328-64e4-3247-c399", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
-                    ]
-                  },
-                  {
-                    "name": "Magna-coil autocannon",
-                    "id": "f3b8-30bb-b422-f877",
-                    "collective": false,
-                    "hidden": false,
-                    "import": true,
-                    "targetId": "cb8c-f3cd-d4a8-de89",
-                    "type": "selectionEntry",
-                    "entryLinks": [
-                      {"name": "Weapon Modifications", "id": "a3db-1f81-cecd-acf2", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
-                    ]
-                  },
-                  {
-                    "name": "Plasma knife",
-                    "id": "da34-7593-10c6-fca7",
-                    "collective": false,
-                    "hidden": false,
-                    "import": true,
-                    "targetId": "a3cc-6145-2fad-5f97",
-                    "type": "selectionEntry",
-                    "entryLinks": [
-                      {"name": "Weapon Modifications", "id": "284f-ced4-a179-7747", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
-                    ]
-                  }
-                ],
-                "selectionEntries": [
-                  {
-                    "name": "Pan-spectral scanner",
-                    "id": "b2b3-2323-42a3-7231",
-                    "collective": false,
-                    "hidden": false,
-                    "import": true,
-                    "type": "upgrade",
-                    "constraints": [
-                      {
-                        "id": "0aa7-aef7-d392-aa0c",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "percentValue": false,
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "min",
-                        "value": 1
-                      },
-                      {
-                        "id": "a356-7bf1-dec3-7b1f",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "percentValue": false,
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
-                    "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0}],
-                    "profiles": [
-                      {
-                        "name": "Pan-spectral scanner",
-                        "id": "2687-9d88-fa31-78e4",
-                        "hidden": false,
-                        "typeId": "9cc3-6d83-4dd3-9b64",
-                        "typeName": "Abilities",
-                        "characteristics": [{"name": "Description", "$text": "Each time a model in the bearer's unit makes a ranged attack, re-roll a Hit roll of 1.", "typeId": "9b8f-694b-e5e-b573"}]
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Hernkyn Pioneer w/ searchlight",
-                "id": "1689-9abb-20cf-5c8b",
-                "collective": false,
-                "hidden": false,
-                "import": true,
-                "sortIndex": 6,
-                "type": "model",
-                "constraints": [
-                  {
-                    "id": "518a-d62b-5541-38aa",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": false,
-                    "percentValue": false,
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0}],
-                "entryLinks": [
-                  {
-                    "name": "Bolt revolver",
-                    "id": "7a4b-9273-1037-ca90",
-                    "collective": false,
-                    "hidden": false,
-                    "import": true,
-                    "targetId": "4a84-915b-cfe5-a091",
-                    "type": "selectionEntry",
-                    "entryLinks": [
-                      {"name": "Weapon Modifications", "id": "414e-dccf-98f4-013b", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
-                    ]
-                  },
-                  {
-                    "name": "Bolt shotgun",
-                    "id": "48af-ab53-218e-76ad",
-                    "collective": false,
-                    "hidden": false,
-                    "import": true,
-                    "targetId": "76f7-42ea-6b10-b6cf",
-                    "type": "selectionEntry",
-                    "entryLinks": [
-                      {"name": "Weapon Modifications", "id": "34ba-218e-3f7c-760c", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
-                    ]
-                  },
-                  {
-                    "name": "Magna-coil autocannon",
-                    "id": "0f92-8ade-cfed-98ec",
-                    "collective": false,
-                    "hidden": false,
-                    "import": true,
-                    "targetId": "cb8c-f3cd-d4a8-de89",
-                    "type": "selectionEntry",
-                    "entryLinks": [
-                      {"name": "Weapon Modifications", "id": "530f-0ef3-9717-bbcc", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
-                    ]
-                  },
-                  {
-                    "name": "Plasma knife",
-                    "id": "2dd2-0b43-cc21-b860",
-                    "collective": false,
-                    "hidden": false,
-                    "import": true,
-                    "targetId": "a3cc-6145-2fad-5f97",
-                    "type": "selectionEntry",
-                    "entryLinks": [
-                      {"name": "Weapon Modifications", "id": "5cd7-150c-8b13-f218", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
-                    ]
-                  }
-                ],
-                "selectionEntries": [
-                  {
-                    "name": "Rollbar searchlight",
-                    "id": "7409-1bae-1f3a-cad7",
-                    "collective": false,
-                    "hidden": false,
-                    "import": true,
-                    "type": "upgrade",
-                    "constraints": [
-                      {
-                        "id": "f52f-db36-fb00-ff37",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "percentValue": false,
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "min",
-                        "value": 1
-                      },
-                      {
-                        "id": "cab3-c488-e1c3-9489",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "percentValue": false,
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
-                    "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0}],
-                    "profiles": [
-                      {
-                        "name": "Rollbar searchlight",
-                        "id": "d4a7-4825-c105-69da",
-                        "hidden": false,
-                        "typeId": "9cc3-6d83-4dd3-9b64",
-                        "typeName": "Abilities",
-                        "characteristics": [
-                          {
-                            "name": "Description",
-                            "$text": "Each time a model in the bearer's unit makes a ranged attack, you can ignore any or all modifiers to the Hit roll.",
-                            "typeId": "9b8f-694b-e5e-b573"
-                          }
-                        ]
-                      }
-                    ]
-                  }
+                "typeId": "c547-1836-d8a-ff4f",
+                "typeName": "Unit",
+                "characteristics": [
+                  {"name": "M", "$text": "12\"", "typeId": "e703-ecb6-5ce7-aec1"},
+                  {"name": "T", "$text": "6", "typeId": "d29d-cf75-fc2d-34a4"},
+                  {"name": "Sv", "$text": "4+", "typeId": "450-a17e-9d5e-29da"},
+                  {"name": "W", "$text": "3", "typeId": "750a-a2ec-90d3-21fe"},
+                  {"name": "LD", "$text": "7+", "typeId": "58d2-b879-49c7-43bc"},
+                  {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
+                  {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
+                  {"name": "Base", "$text": "90x52mm", "typeId": "nr-base-size"},
+                  {"name": "Transport Space", "$text": "-", "typeId": "066b-99aa-fbd6-9a44"}
                 ]
               }
             ],
             "selectionEntryGroups": [
               {
-                "name": "Heavy weapons",
-                "id": "087f-002e-3cc1-7623",
+                "name": "Wargear",
+                "id": "c209-c4e8-0741-3733",
                 "hidden": false,
-                "constraints": [{"id": "c7c8-8467-5a9f-6de6", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2}],
-                "modifiers": [
+                "constraints": [{"id": "0b42-d91b-53ca-1ec0", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "entryLinks": [
                   {
-                    "field": "error",
-                    "type": "add",
-                    "value": "Max 1 heavy weapon per 3 models",
-                    "conditionGroups": [
-                      {
-                        "type": "and",
-                        "conditions": [
-                          {"childId": "087f-002e-3cc1-7623", "field": "selections", "scope": "9086-5272-398b-bbce", "shared": true, "type": "atLeast", "value": 2},
-                          {"childId": "model", "field": "selections", "scope": "9086-5272-398b-bbce", "shared": true, "type": "lessThan", "value": 6}
-                        ]
-                      }
-                    ]
-                  }
-                ],
-                "selectionEntries": [
-                  {
-                    "name": "Hernkyn Pioneer w/ HYLas rotary cannon",
-                    "id": "ce66-1679-9f1d-bbba",
-                    "collective": false,
+                    "name": "Pan spectral scanner",
+                    "id": "a394-ccd4-8982-4b86",
                     "hidden": false,
                     "import": true,
-                    "type": "model",
+                    "targetId": "a6b9-097a-6be1-a1fe",
+                    "type": "selectionEntry",
+                    "constraints": [{"id": "9506-e376-d085-44f1", "field": "selections", "includeChildSelections": true, "scope": "unit-self", "shared": true, "type": "max", "value": 1}]
+                  },
+                  {
+                    "name": "Multiwave Comms Array",
+                    "id": "ac8d-65aa-51f3-cfcb",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "ffe0-879c-f0b5-c5eb",
+                    "type": "selectionEntry",
+                    "constraints": [{"id": "23b7-f43c-ce5e-2fb7", "field": "selections", "includeChildSelections": true, "scope": "unit-self", "shared": true, "type": "max", "value": 1}]
+                  },
+                  {
+                    "name": "Rollbar Searchlight",
+                    "id": "cd5d-a33b-eaf2-4753",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "6eb5-c51c-772e-b03e",
+                    "type": "selectionEntry",
+                    "constraints": [{"id": "0723-9cb7-676b-6824", "field": "selections", "includeChildSelections": true, "scope": "unit-self", "shared": true, "type": "max", "value": 1}]
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": true,
+                    "conditions": [{"childId": "31be-049f-5796-ca12", "childName": "Special Weapon", "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 1}]
+                  }
+                ]
+              },
+              {
+                "name": "Weapons",
+                "id": "072f-1630-2ee8-e28c",
+                "hidden": false,
+                "entryLinks": [
+                  {
+                    "name": "Bolt revolver",
+                    "id": "f6fa-ac24-877a-b010",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "4a84-915b-cfe5-a091",
+                    "type": "selectionEntry",
                     "constraints": [
-                      {
-                        "id": "6a27-b99f-89a3-a566",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "percentValue": false,
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 2
-                      }
-                    ],
-                    "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0}],
-                    "entryLinks": [
-                      {
-                        "name": "Bolt revolver",
-                        "id": "f496-808e-8bf5-2fa9",
-                        "collective": false,
-                        "hidden": false,
-                        "import": true,
-                        "targetId": "4a84-915b-cfe5-a091",
-                        "type": "selectionEntry",
-                        "entryLinks": [
-                          {"name": "Weapon Modifications", "id": "7ed8-a4b9-aa02-9561", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
-                        ]
-                      },
-                      {
-                        "name": "Bolt shotgun",
-                        "id": "51c6-ee42-5208-b445",
-                        "collective": false,
-                        "hidden": false,
-                        "import": true,
-                        "targetId": "76f7-42ea-6b10-b6cf",
-                        "type": "selectionEntry",
-                        "entryLinks": [
-                          {"name": "Weapon Modifications", "id": "1bd4-9a1e-2582-ffe3", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
-                        ]
-                      },
-                      {
-                        "name": "Magna-coil autocannon",
-                        "id": "6919-5433-b0c3-738e",
-                        "collective": false,
-                        "hidden": false,
-                        "import": true,
-                        "targetId": "cb8c-f3cd-d4a8-de89",
-                        "type": "selectionEntry",
-                        "entryLinks": [
-                          {"name": "Weapon Modifications", "id": "ee3d-088e-5f83-1ff5", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
-                        ]
-                      },
-                      {
-                        "name": "Plasma knife",
-                        "id": "b723-c3f9-6516-941b",
-                        "collective": false,
-                        "hidden": false,
-                        "import": true,
-                        "targetId": "a3cc-6145-2fad-5f97",
-                        "type": "selectionEntry",
-                        "entryLinks": [
-                          {"name": "Weapon Modifications", "id": "467d-8a36-49a6-ffcf", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
-                        ]
-                      }
-                    ],
-                    "selectionEntries": [
-                      {
-                        "name": "HYLas rotary cannon",
-                        "id": "8724-c0e8-4374-79b5",
-                        "collective": true,
-                        "hidden": false,
-                        "import": true,
-                        "type": "upgrade",
-                        "constraints": [
-                          {
-                            "id": "100e-d588-e7fb-7074",
-                            "field": "selections",
-                            "includeChildForces": false,
-                            "includeChildSelections": false,
-                            "percentValue": false,
-                            "scope": "parent",
-                            "shared": true,
-                            "type": "min",
-                            "value": 1
-                          },
-                          {
-                            "id": "02f4-c95f-7075-3224",
-                            "field": "selections",
-                            "includeChildForces": false,
-                            "includeChildSelections": false,
-                            "percentValue": false,
-                            "scope": "parent",
-                            "shared": true,
-                            "type": "max",
-                            "value": 1
-                          }
-                        ],
-                        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0}],
-                        "entryLinks": [
-                          {"name": "Weapon Modifications", "id": "4730-f931-6be4-f659", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
-                        ],
-                        "infoLinks": [{"name": "Sustained Hits", "id": "4aa5-89f6-24e8-dc4e", "hidden": false, "targetId": "1897-c22c-9597-12b1", "type": "rule"}],
-                        "profiles": [
-                          {
-                            "name": "HYLas rotary cannon",
-                            "id": "a612-cca6-bcdf-d73a",
-                            "hidden": false,
-                            "typeId": "f77d-b953-8fa4-b762",
-                            "typeName": "Ranged Weapons",
-                            "characteristics": [
-                              {"name": "Range", "$text": "24\"", "typeId": "9896-9419-16a1-92fc"},
-                              {"name": "A", "$text": "6", "typeId": "3bb-c35f-f54-fb08"},
-                              {"name": "BS", "$text": "4+", "typeId": "94d-8a98-cf90-183e"},
-                              {"name": "S", "$text": "6", "typeId": "2229-f494-25db-c5d3"},
-                              {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
-                              {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
-                              {"name": "Keywords", "$text": "Sustained Hits 1", "typeId": "7f1b-8591-2fcf-d01c"},
-                              {"name": "Weapon Type", "$text": "Auto", "typeId": "d9da-56f2-8362-c7d8"}
-                            ]
-                          }
-                        ]
-                      }
+                      {"id": "8b6c-5e0f-4928-aae3", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "7c55-9182-6b28-cb48", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
                     ]
                   },
                   {
-                    "name": "Hernkyn Pioneer w/ ion beamer",
-                    "id": "c8df-4536-bd14-5d05",
-                    "collective": false,
+                    "name": "Bolt shotgun",
+                    "id": "81e0-2c0d-da89-a29a",
                     "hidden": false,
                     "import": true,
-                    "type": "model",
+                    "targetId": "76f7-42ea-6b10-b6cf",
+                    "type": "selectionEntry",
                     "constraints": [
-                      {
-                        "id": "02be-73d2-3829-ec1c",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "percentValue": false,
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 2
-                      }
+                      {"id": "8f70-7832-0e6f-b7b2", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "d005-5f93-dcd5-d02e", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ]
+                  },
+                  {
+                    "name": "Plasma knife",
+                    "id": "a274-a0d9-4ab0-e781",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "a3cc-6145-2fad-5f97",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {"id": "5bac-68b8-ec5e-94e4", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "194c-8410-932a-b1a4", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ]
+                  },
+                  {
+                    "name": "Magna-coil autocannon",
+                    "id": "e6e1-5c9f-dcf3-fdde",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "cb8c-f3cd-d4a8-de89",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {"id": "22bb-fa68-75e5-b6b7", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "c6ae-3db6-83af-92b6", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ]
+                  }
+                ],
+                "selectionEntryGroups": [
+                  {
+                    "name": "Special Weapon",
+                    "id": "31be-049f-5796-ca12",
+                    "hidden": false,
+                    "constraints": [
+                      {"id": "9df5-ca93-7484-4ffb", "field": "selections", "includeChildSelections": true, "scope": "unit-self", "shared": true, "type": "max", "value": 0},
+                      {"id": "36db-3007-4250-8d6e", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
                     ],
-                    "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0}],
                     "entryLinks": [
-                      {
-                        "name": "Bolt revolver",
-                        "id": "7bc9-9f3b-0189-d9e3",
-                        "collective": false,
-                        "hidden": false,
-                        "import": true,
-                        "targetId": "4a84-915b-cfe5-a091",
-                        "type": "selectionEntry",
-                        "entryLinks": [
-                          {"name": "Weapon Modifications", "id": "8543-732b-65eb-6f38", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
-                        ]
-                      },
-                      {
-                        "name": "Bolt shotgun",
-                        "id": "e3cd-3071-7d29-ccce",
-                        "collective": false,
-                        "hidden": false,
-                        "import": true,
-                        "targetId": "76f7-42ea-6b10-b6cf",
-                        "type": "selectionEntry",
-                        "entryLinks": [
-                          {"name": "Weapon Modifications", "id": "5190-a46a-8319-02f7", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
-                        ]
-                      },
-                      {
-                        "name": "Magna-coil autocannon",
-                        "id": "ad15-a9a8-cdc2-bf1a",
-                        "collective": false,
-                        "hidden": false,
-                        "import": true,
-                        "targetId": "cb8c-f3cd-d4a8-de89",
-                        "type": "selectionEntry",
-                        "entryLinks": [
-                          {"name": "Weapon Modifications", "id": "8834-c1d0-223c-932b", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
-                        ]
-                      },
-                      {
-                        "name": "Plasma knife",
-                        "id": "fe74-812f-3b6b-bfdc",
-                        "collective": false,
-                        "hidden": false,
-                        "import": true,
-                        "targetId": "a3cc-6145-2fad-5f97",
-                        "type": "selectionEntry",
-                        "entryLinks": [
-                          {"name": "Weapon Modifications", "id": "c173-0258-a897-3b48", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
-                        ]
-                      }
+                      {"name": "HYLas Rotary cannon", "id": "7879-c940-4784-2eda", "hidden": false, "import": true, "targetId": "0c01-91ca-83f6-1803", "type": "selectionEntry"},
+                      {"name": "Ion Beamer", "id": "a05d-447c-1a8f-f806", "hidden": false, "import": true, "targetId": "2df9-75b2-dc0e-4fc9", "type": "selectionEntry"}
                     ],
-                    "selectionEntries": [
+                    "modifiers": [
                       {
-                        "name": "Ion beamer",
-                        "id": "de68-654e-878b-596f",
-                        "collective": true,
-                        "hidden": false,
-                        "import": true,
-                        "type": "upgrade",
-                        "constraints": [
+                        "field": "9df5-ca93-7484-4ffb",
+                        "type": "increment",
+                        "value": 1,
+                        "repeats": [
                           {
-                            "id": "af9f-b8bb-39a9-dd8e",
+                            "childId": "model",
+                            "childName": "model",
                             "field": "selections",
-                            "includeChildForces": false,
-                            "includeChildSelections": false,
-                            "percentValue": false,
-                            "scope": "parent",
+                            "includeChildSelections": true,
+                            "repeats": 1,
+                            "roundUp": false,
+                            "scope": "unit-self",
                             "shared": true,
-                            "type": "min",
-                            "value": 1
-                          },
-                          {
-                            "id": "a027-ce26-2292-c078",
-                            "field": "selections",
-                            "includeChildForces": false,
-                            "includeChildSelections": false,
-                            "percentValue": false,
-                            "scope": "parent",
-                            "shared": true,
-                            "type": "max",
-                            "value": 1
-                          }
-                        ],
-                        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0}],
-                        "entryLinks": [
-                          {"name": "Weapon Modifications", "id": "13c0-6d5e-7c4b-05b6", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
-                        ],
-                        "infoLinks": [{"name": "Blast", "id": "8e23-4024-ef12-5f17", "hidden": false, "targetId": "6c1f-1cf7-ff25-c99e", "type": "rule"}],
-                        "profiles": [
-                          {
-                            "name": "Ion beamer",
-                            "id": "95f0-954e-ce91-b292",
-                            "hidden": false,
-                            "typeId": "f77d-b953-8fa4-b762",
-                            "typeName": "Ranged Weapons",
-                            "characteristics": [
-                              {"name": "Range", "$text": "18\"", "typeId": "9896-9419-16a1-92fc"},
-                              {"name": "A", "$text": "D3+1", "typeId": "3bb-c35f-f54-fb08"},
-                              {"name": "BS", "$text": "4+", "typeId": "94d-8a98-cf90-183e"},
-                              {"name": "S", "$text": "8", "typeId": "2229-f494-25db-c5d3"},
-                              {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
-                              {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
-                              {"name": "Keywords", "$text": "Blast", "typeId": "7f1b-8591-2fcf-d01c"},
-                              {"name": "Weapon Type", "$text": "", "typeId": "d9da-56f2-8362-c7d8"}
-                            ]
+                            "value": 3
                           }
                         ]
                       }
@@ -6258,7 +5672,9 @@
                 ]
               }
             ]
-          },
+          }
+        ],
+        "selectionEntryGroups": [
           {
             "name": "Enhancements",
             "id": "9e7e-44ac-63de-4f43",
@@ -7022,6 +6438,7 @@
                 ]
               }
             ],
+            "modifiers": [{"affects": "self.entries.recursive.profiles.Ranged Weapons", "field": "94d-8a98-cf90-183e", "type": "increment", "value": 2}],
             "selectionEntries": [
               {
                 "name": "Armoured wheels",
@@ -7080,6 +6497,7 @@
               {
                 "name": "Turret",
                 "id": "ee8c-94e0-d464-9b01",
+                "defaultSelectionEntryId": "c00a-f11d-c3d3-525d",
                 "hidden": false,
                 "constraints": [
                   {"id": "d691-5a63-a487-0aa1", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
@@ -7349,24 +6767,6 @@
         ],
         "profiles": [
           {
-            "name": "Brôkhyr Thunderkyn",
-            "id": "2c5b-6e8a-304c-6c85",
-            "hidden": false,
-            "typeId": "c547-1836-d8a-ff4f",
-            "typeName": "Unit",
-            "characteristics": [
-              {"name": "M", "$text": "5\"", "typeId": "e703-ecb6-5ce7-aec1"},
-              {"name": "T", "$text": "6", "typeId": "d29d-cf75-fc2d-34a4"},
-              {"name": "Sv", "$text": "3+", "typeId": "450-a17e-9d5e-29da"},
-              {"name": "W", "$text": "2", "typeId": "750a-a2ec-90d3-21fe"},
-              {"name": "LD", "$text": "7+", "typeId": "58d2-b879-49c7-43bc"},
-              {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
-              {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
-              {"name": "Base", "$text": "40mm", "typeId": "nr-base-size"},
-              {"name": "Transport Space", "$text": "2", "typeId": "066b-99aa-fbd6-9a44"}
-            ]
-          },
-          {
             "name": "Breaching Fire",
             "id": "a40d-50a1-cd02-32c0",
             "hidden": false,
@@ -7413,11 +6813,30 @@
               }
             ],
             "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0}],
+            "profiles": [
+              {
+                "name": "Brôkhyr Thunderkyn",
+                "id": "2c5b-6e8a-304c-6c85",
+                "hidden": false,
+                "typeId": "c547-1836-d8a-ff4f",
+                "typeName": "Unit",
+                "characteristics": [
+                  {"name": "M", "$text": "5\"", "typeId": "e703-ecb6-5ce7-aec1"},
+                  {"name": "T", "$text": "6", "typeId": "d29d-cf75-fc2d-34a4"},
+                  {"name": "Sv", "$text": "3+", "typeId": "450-a17e-9d5e-29da"},
+                  {"name": "W", "$text": "2", "typeId": "750a-a2ec-90d3-21fe"},
+                  {"name": "LD", "$text": "7+", "typeId": "58d2-b879-49c7-43bc"},
+                  {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
+                  {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
+                  {"name": "Base", "$text": "40mm", "typeId": "nr-base-size"},
+                  {"name": "Transport Space", "$text": "2", "typeId": "066b-99aa-fbd6-9a44"}
+                ]
+              }
+            ],
             "selectionEntries": [
               {
                 "name": "Close combat weapon",
                 "id": "dd84-5f5f-0c1a-9553",
-                "collective": true,
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
@@ -8071,17 +7490,6 @@
           {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
           {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0}
         ],
-        "entryLinks": [
-          {
-            "name": "Crusade",
-            "id": "0c8a-47e7-7c63-0775",
-            "hidden": false,
-            "import": true,
-            "sortIndex": 1,
-            "targetId": "a7b4-50c2-e2e3-6bfa",
-            "type": "selectionEntryGroup"
-          }
-        ],
         "infoLinks": [
           {"name": "Prioritised Efficiency", "id": "bc75-45b7-e379-9a96", "hidden": false, "targetId": "351a-a702-9080-7f08", "type": "rule"},
           {"name": "Infiltrators", "id": "ef4b-2e1f-b1d5-0729", "hidden": false, "targetId": "c05d-f4c3-f091-4938", "type": "rule"},
@@ -8239,647 +7647,339 @@
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Yaegir Theyn",
+            "id": "bbe7-592d-d3d4-9928",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 2,
+            "type": "upgrade",
+            "constraints": [
+              {"id": "37dd-ee05-2426-5d7a", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "39cd-c62a-7461-a22e", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
+            "modifiers": [
+              {"affects": "self.entries.recursive.profiles.Ranged Weapons", "field": "94d-8a98-cf90-183e", "type": "increment", "value": 2},
+              {"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "95d1-95f-45b4-11d6", "type": "increment", "value": 2}
+            ],
+            "profiles": [
+              {
+                "name": "Yaegir Theyn",
+                "id": "8aa0-106b-e6d9-ee6f",
+                "hidden": false,
+                "typeId": "c547-1836-d8a-ff4f",
+                "typeName": "Unit",
+                "characteristics": [
+                  {"name": "M", "$text": "6\"", "typeId": "e703-ecb6-5ce7-aec1"},
+                  {"name": "T", "$text": "5", "typeId": "d29d-cf75-fc2d-34a4"},
+                  {"name": "Sv", "$text": "5+", "typeId": "450-a17e-9d5e-29da"},
+                  {"name": "W", "$text": "1", "typeId": "750a-a2ec-90d3-21fe"},
+                  {"name": "LD", "$text": "7+", "typeId": "58d2-b879-49c7-43bc"},
+                  {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
+                  {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
+                  {"name": "Base", "$text": "28.55mm", "typeId": "nr-base-size"},
+                  {"name": "Transport Space", "$text": "1", "typeId": "066b-99aa-fbd6-9a44"}
+                ]
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Close Combat Weapon",
+                "id": "d668-88b3-3ee3-881f",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "e380-6854-648b-5828", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "6e2e-e6e7-4d7e-9901", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": true,
+                    "conditions": [
+                      {
+                        "childId": "a3cc-6145-2fad-5f97",
+                        "childName": "Plasma knife",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Close Combat Weapon",
+                    "id": "383b-dad4-0e42-01b1",
+                    "hidden": false,
+                    "typeId": "8a40-4aaa-c780-9046",
+                    "typeName": "Melee Weapons",
+                    "characteristics": [
+                      {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+                      {"name": "A", "$text": "1", "typeId": "2337-daa1-6682-b110"},
+                      {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
+                      {"name": "S", "$text": "4", "typeId": "ab33-d393-96ce-ccba"},
+                      {"name": "AP", "$text": "0", "typeId": "41a0-1301-112a-e2f2"},
+                      {"name": "D", "$text": "1", "typeId": "3254-9fe6-d824-513e"},
+                      {"name": "Keywords", "$text": "", "typeId": "893f-9000-ccf7-648e"},
+                      {"name": "Weapon Type", "$text": "Close Combat", "typeId": "ac37-f66f-253c-2d41"}
+                    ]
+                  }
+                ]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "Weapons",
+                "id": "e90c-8073-b28b-a634",
+                "defaultSelectionEntryId": "ae8f-5e15-e3c9-d6b4",
+                "hidden": false,
+                "constraints": [
+                  {"id": "e1ec-0a2c-61ba-dbff", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "1d34-f6d4-176d-50c6", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "entryLinks": [{"name": "Bolt shotgun", "id": "61bb-2876-4465-562c", "hidden": false, "import": true, "targetId": "76f7-42ea-6b10-b6cf", "type": "selectionEntry"}],
+                "selectionEntries": [
+                  {
+                    "name": "Bolt Revolver and Plasma Knife",
+                    "id": "ae8f-5e15-e3c9-d6b4",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "entryLinks": [
+                      {
+                        "name": "Plasma knife",
+                        "id": "8c46-89f7-a91d-bd70",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "a3cc-6145-2fad-5f97",
+                        "type": "selectionEntry",
+                        "constraints": [
+                          {"id": "b1b6-9290-5eb2-2995", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                          {"id": "61c9-21e4-bcfb-d866", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                        ]
+                      },
+                      {
+                        "name": "Bolt revolver",
+                        "id": "f81e-7a8a-c64c-9849",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "4a84-915b-cfe5-a091",
+                        "type": "selectionEntry",
+                        "constraints": [
+                          {"id": "63dc-7167-e2d9-8418", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                          {"id": "ff73-2000-ff05-7ebf", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
           },
           {
             "name": "Hernkyn Yaegirs",
-            "id": "3cb7-824f-70fc-ac53",
+            "id": "d640-a220-3ca4-c6a2",
             "hidden": false,
-            "typeId": "c547-1836-d8a-ff4f",
-            "typeName": "Unit",
-            "characteristics": [
-              {"name": "M", "$text": "6\"", "typeId": "e703-ecb6-5ce7-aec1"},
-              {"name": "T", "$text": "5", "typeId": "d29d-cf75-fc2d-34a4"},
-              {"name": "Sv", "$text": "5+", "typeId": "450-a17e-9d5e-29da"},
-              {"name": "W", "$text": "1", "typeId": "750a-a2ec-90d3-21fe"},
-              {"name": "LD", "$text": "7+", "typeId": "58d2-b879-49c7-43bc"},
-              {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
-              {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
-              {"name": "Base", "$text": "", "typeId": "nr-base-size"},
-              {"name": "Transport Space", "$text": "", "typeId": "066b-99aa-fbd6-9a44"}
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {"id": "0db2-6947-3521-f8f7", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 9},
+              {"id": "c121-0f10-5ba6-f114", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 9}
+            ],
+            "modifiers": [
+              {"affects": "self.entries.recursive.profiles.Ranged Weapons", "field": "94d-8a98-cf90-183e", "type": "increment", "value": 2},
+              {"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "95d1-95f-45b4-11d6", "type": "increment", "value": 2}
+            ],
+            "profiles": [
+              {
+                "name": "Hernkyn Yaegirs",
+                "id": "f678-410b-e12e-6460",
+                "hidden": false,
+                "typeId": "c547-1836-d8a-ff4f",
+                "typeName": "Unit",
+                "characteristics": [
+                  {"name": "M", "$text": "6\"", "typeId": "e703-ecb6-5ce7-aec1"},
+                  {"name": "T", "$text": "5", "typeId": "d29d-cf75-fc2d-34a4"},
+                  {"name": "Sv", "$text": "5+", "typeId": "450-a17e-9d5e-29da"},
+                  {"name": "W", "$text": "1", "typeId": "750a-a2ec-90d3-21fe"},
+                  {"name": "LD", "$text": "7+", "typeId": "58d2-b879-49c7-43bc"},
+                  {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
+                  {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
+                  {"name": "Base", "$text": "28.5mm", "typeId": "nr-base-size"},
+                  {"name": "Transport Space", "$text": "1", "typeId": "066b-99aa-fbd6-9a44"}
+                ]
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Close Combat Weapon",
+                "id": "a17d-4f52-474d-ed12",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "dcbd-549f-e5a6-4180", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "8231-5383-384d-a8ea", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": true,
+                    "conditions": [
+                      {
+                        "childId": "a3cc-6145-2fad-5f97",
+                        "childName": "Plasma knife",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "field": "8231-5383-384d-a8ea",
+                    "type": "set",
+                    "value": 0,
+                    "conditions": [
+                      {
+                        "childId": "a3cc-6145-2fad-5f97",
+                        "childName": "Plasma knife",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "field": "dcbd-549f-e5a6-4180",
+                    "type": "set",
+                    "value": 0,
+                    "conditions": [
+                      {
+                        "childId": "a3cc-6145-2fad-5f97",
+                        "childName": "Plasma knife",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Close Combat Weapon",
+                    "id": "3466-75dc-f637-e3c4",
+                    "hidden": false,
+                    "typeId": "8a40-4aaa-c780-9046",
+                    "typeName": "Melee Weapons",
+                    "characteristics": [
+                      {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+                      {"name": "A", "$text": "1", "typeId": "2337-daa1-6682-b110"},
+                      {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
+                      {"name": "S", "$text": "4", "typeId": "ab33-d393-96ce-ccba"},
+                      {"name": "AP", "$text": "0", "typeId": "41a0-1301-112a-e2f2"},
+                      {"name": "D", "$text": "1", "typeId": "3254-9fe6-d824-513e"},
+                      {"name": "Keywords", "$text": "", "typeId": "893f-9000-ccf7-648e"},
+                      {"name": "Weapon Type", "$text": "Close Combat", "typeId": "ac37-f66f-253c-2d41"}
+                    ]
+                  }
+                ]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "Weapons",
+                "id": "c8e0-38f6-2d14-3c90",
+                "defaultSelectionEntryId": "fe64-f882-b52b-b8f3",
+                "hidden": false,
+                "constraints": [
+                  {"id": "cc19-f366-596a-e474", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "0231-3906-f869-2e89", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "entryLinks": [
+                  {"name": "Bolt shotgun", "id": "252e-696f-304f-190b", "hidden": false, "import": true, "targetId": "76f7-42ea-6b10-b6cf", "type": "selectionEntry"},
+                  {
+                    "name": "Magna-coil rifle",
+                    "id": "2b22-4505-cbf4-b707",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "2478-c1fe-d69b-7182",
+                    "type": "selectionEntry",
+                    "constraints": [{"id": "2eeb-c2bb-bdfd-fa98", "field": "selections", "includeChildSelections": true, "scope": "unit-self", "shared": true, "type": "max", "value": 1}]
+                  },
+                  {
+                    "name": "APM launcher",
+                    "id": "a710-5c3e-9b68-d5d5",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "76d3-75d4-baf1-7af2",
+                    "type": "selectionEntry",
+                    "constraints": [{"id": "5197-c9c5-7cf1-5643", "field": "selections", "includeChildSelections": true, "scope": "unit-self", "shared": true, "type": "max", "value": 1}]
+                  }
+                ],
+                "selectionEntries": [
+                  {
+                    "name": "Bolt Revolver and Plasma Knife",
+                    "id": "fe64-f882-b52b-b8f3",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "entryLinks": [
+                      {
+                        "name": "Plasma knife",
+                        "id": "8399-f1ca-7406-3f61",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "a3cc-6145-2fad-5f97",
+                        "type": "selectionEntry",
+                        "constraints": [
+                          {"id": "74c6-ce0b-2f3c-28f2", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                          {"id": "18e8-f372-869c-7b33", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                        ]
+                      },
+                      {
+                        "name": "Bolt revolver",
+                        "id": "5ae4-05d8-a122-a91b",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "4a84-915b-cfe5-a091",
+                        "type": "selectionEntry",
+                        "constraints": [
+                          {"id": "4f09-4ef7-81a1-3ed8", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                          {"id": "ec3b-439f-a733-10b5", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
             ]
           }
         ],
         "selectionEntryGroups": [
           {
-            "name": "9 Hernkyn Yaegir",
-            "id": "3416-40f4-a25c-0282",
-            "defaultSelectionEntryId": "712c-437b-174b-a4bf",
-            "hidden": false,
-            "sortIndex": 4,
-            "constraints": [
-              {"id": "c121-0f10-5ba6-f114", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 9},
-              {"id": "0db2-6947-3521-f8f7", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 9}
-            ],
-            "selectionEntries": [
-              {
-                "name": "Hernkyn Yaegir w/ bolt shotgun",
-                "id": "712c-437b-174b-a4bf",
-                "collective": false,
-                "hidden": false,
-                "import": true,
-                "sortIndex": 1,
-                "type": "model",
-                "constraints": [
-                  {
-                    "id": "0383-0802-2436-7e7e",
-                    "automatic": false,
-                    "field": "selections",
-                    "includeChildSelections": false,
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 9
-                  }
-                ],
-                "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0}],
-                "entryLinks": [{"name": "Close combat weapon", "id": "46aa-b0c8-0354-9714", "hidden": false, "import": true, "targetId": "ad15-fc45-03eb-59ac", "type": "selectionEntry"}],
-                "modifierGroups": [
-                  {
-                    "type": "and",
-                    "conditions": [
-                      {
-                        "childId": "231c-6a2a-f0aa-aa88",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "5b0b-c18d-1470-44bb",
-                        "shared": true,
-                        "type": "atLeast",
-                        "value": 1
-                      }
-                    ],
-                    "modifiers": [{"field": "b7c4-9e73-8444-5218", "type": "set", "value": 0}]
-                  }
-                ],
-                "modifiers": [
-                  {
-                    "field": "0383-0802-2436-7e7e",
-                    "type": "decrement",
-                    "value": 1,
-                    "repeats": [
-                      {
-                        "childId": "4ba2-a404-9610-744a",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "repeats": 1,
-                        "roundUp": false,
-                        "scope": "5b0b-c18d-1470-44bb",
-                        "shared": true,
-                        "value": 1
-                      },
-                      {
-                        "childId": "6756-0984-a734-939b",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "repeats": 1,
-                        "roundUp": false,
-                        "scope": "5b0b-c18d-1470-44bb",
-                        "shared": true,
-                        "value": 1
-                      }
-                    ]
-                  },
-                  {
-                    "field": "error",
-                    "type": "add",
-                    "value": "All models must be equipped with the same weapon",
-                    "conditionGroups": [
-                      {
-                        "type": "and",
-                        "conditions": [
-                          {
-                            "childId": "712c-437b-174b-a4bf",
-                            "field": "selections",
-                            "includeChildSelections": true,
-                            "scope": "5b0b-c18d-1470-44bb",
-                            "shared": true,
-                            "type": "atLeast",
-                            "value": 1
-                          },
-                          {
-                            "childId": "231c-6a2a-f0aa-aa88",
-                            "field": "selections",
-                            "includeChildSelections": true,
-                            "scope": "5b0b-c18d-1470-44bb",
-                            "shared": true,
-                            "type": "atLeast",
-                            "value": 1
-                          }
-                        ]
-                      }
-                    ]
-                  }
-                ],
-                "selectionEntries": [
-                  {
-                    "name": "Bolt shotgun",
-                    "id": "f30d-1121-86f7-3c87",
-                    "collective": true,
-                    "hidden": false,
-                    "import": true,
-                    "type": "upgrade",
-                    "constraints": [
-                      {"id": "ef39-e12a-160d-b78a-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
-                      {"id": "ef39-e12a-160d-b78a-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
-                    ],
-                    "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0}],
-                    "infoLinks": [{"name": "Assault", "id": "f7a6-c0e7-113d-1e5a", "hidden": false, "targetId": "fc8a-8c24-bae9-cc1c", "type": "rule"}],
-                    "profiles": [
-                      {
-                        "name": "Bolt shotgun",
-                        "id": "323e-6769-3837-7e7f",
-                        "hidden": false,
-                        "typeId": "f77d-b953-8fa4-b762",
-                        "typeName": "Ranged Weapons",
-                        "characteristics": [
-                          {"name": "Range", "$text": "18\"", "typeId": "9896-9419-16a1-92fc"},
-                          {"name": "A", "$text": "2", "typeId": "3bb-c35f-f54-fb08"},
-                          {"name": "BS", "$text": "4+", "typeId": "94d-8a98-cf90-183e"},
-                          {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
-                          {"name": "AP", "$text": "0", "typeId": "9ead-8a10-520-de15"},
-                          {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
-                          {"name": "Keywords", "$text": "Assault", "typeId": "7f1b-8591-2fcf-d01c"},
-                          {"name": "Weapon Type", "$text": "Bolt", "typeId": "d9da-56f2-8362-c7d8"}
-                        ]
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Hernkyn Yaegir w/ APM launcher",
-                "id": "4ba2-a404-9610-744a",
-                "collective": false,
-                "hidden": false,
-                "import": true,
-                "sortIndex": 3,
-                "type": "model",
-                "constraints": [
-                  {
-                    "id": "e17b-cbc6-3e65-90a0",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": false,
-                    "percentValue": false,
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0}],
-                "entryLinks": [{"name": "Close combat weapon", "id": "64c4-9f3e-1def-b0e6", "hidden": false, "import": true, "targetId": "ad15-fc45-03eb-59ac", "type": "selectionEntry"}],
-                "selectionEntries": [
-                  {
-                    "name": "APM launcher",
-                    "id": "2d93-285e-b8d1-4f2a",
-                    "collective": false,
-                    "hidden": false,
-                    "import": true,
-                    "type": "upgrade",
-                    "categoryLinks": [{"name": "Damage Dx Weapon", "id": "0094-2d4f-e6db-1bc4", "hidden": false, "primary": false, "targetId": "4986-bf86-beb4-13ac"}],
-                    "constraints": [
-                      {"id": "a517-22fc-ef6e-8de4", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
-                      {"id": "3b7e-b630-895b-4f52", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
-                    ],
-                    "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0}],
-                    "infoLinks": [{"name": "Anti", "id": "5206-af67-a385-4bbe", "hidden": false, "targetId": "4111-82e3-9444-e942", "type": "rule"}],
-                    "profiles": [
-                      {
-                        "name": "APM launcher",
-                        "id": "6191-b79e-cc1e-1836",
-                        "hidden": false,
-                        "typeId": "f77d-b953-8fa4-b762",
-                        "typeName": "Ranged Weapons",
-                        "characteristics": [
-                          {"name": "Range", "$text": "24\"", "typeId": "9896-9419-16a1-92fc"},
-                          {"name": "A", "$text": "1", "typeId": "3bb-c35f-f54-fb08"},
-                          {"name": "BS", "$text": "4+", "typeId": "94d-8a98-cf90-183e"},
-                          {"name": "S", "$text": "6", "typeId": "2229-f494-25db-c5d3"},
-                          {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
-                          {"name": "D", "$text": "D6", "typeId": "a354-c1c8-a745-f9e3"},
-                          {"name": "Keywords", "$text": "Anti-Vehicle 3+, Anti-Monster 3+", "typeId": "7f1b-8591-2fcf-d01c"},
-                          {"name": "Weapon Type", "$text": "Electrical", "typeId": "d9da-56f2-8362-c7d8"}
-                        ]
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Hernkyn Yaegir w/ magna-coil rifle",
-                "id": "6756-0984-a734-939b",
-                "collective": false,
-                "hidden": false,
-                "import": true,
-                "sortIndex": 4,
-                "type": "model",
-                "constraints": [
-                  {
-                    "id": "4761-7c84-570a-bce2",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": false,
-                    "percentValue": false,
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0}],
-                "entryLinks": [{"name": "Close combat weapon", "id": "ad50-eb23-29dc-ae95", "hidden": false, "import": true, "targetId": "ad15-fc45-03eb-59ac", "type": "selectionEntry"}],
-                "selectionEntries": [
-                  {
-                    "name": "Magna-coil rifle",
-                    "id": "359b-a32a-686c-34da",
-                    "collective": false,
-                    "hidden": false,
-                    "import": true,
-                    "type": "upgrade",
-                    "constraints": [
-                      {"id": "8c4d-a3e9-ed56-3426", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
-                      {"id": "5888-eb9a-544b-72dd", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
-                    ],
-                    "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0}],
-                    "infoLinks": [
-                      {"name": "Ignores Cover", "id": "8457-1a09-db3d-fd02", "hidden": false, "targetId": "4640-43e7-30b-215a", "type": "rule"},
-                      {"name": "Precision", "id": "cf48-718d-4734-9caa", "hidden": false, "targetId": "9143-31ae-e0a6-6007", "type": "rule"}
-                    ],
-                    "profiles": [
-                      {
-                        "name": "Magna-coil rifle",
-                        "id": "e127-02a5-ce0d-f48e",
-                        "hidden": false,
-                        "typeId": "f77d-b953-8fa4-b762",
-                        "typeName": "Ranged Weapons",
-                        "characteristics": [
-                          {"name": "Range", "$text": "24\"", "typeId": "9896-9419-16a1-92fc"},
-                          {"name": "A", "$text": "1", "typeId": "3bb-c35f-f54-fb08"},
-                          {"name": "BS", "$text": "4+", "typeId": "94d-8a98-cf90-183e"},
-                          {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
-                          {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
-                          {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
-                          {"name": "Keywords", "$text": "Precision, Ignores Cover", "typeId": "7f1b-8591-2fcf-d01c"},
-                          {"name": "Weapon Type", "$text": "Bolt", "typeId": "d9da-56f2-8362-c7d8"}
-                        ]
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Hernkyn Yaegir w/ revolver and knife",
-                "id": "231c-6a2a-f0aa-aa88",
-                "collective": false,
-                "hidden": false,
-                "import": true,
-                "sortIndex": 2,
-                "type": "model",
-                "constraints": [
-                  {
-                    "id": "ee2b-820c-f47a-6e90",
-                    "automatic": true,
-                    "field": "selections",
-                    "includeChildSelections": false,
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 9
-                  }
-                ],
-                "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0}],
-                "entryLinks": [{"name": "Close combat weapon", "id": "a3e3-de91-7e42-3ddd", "hidden": false, "import": true, "targetId": "ad15-fc45-03eb-59ac", "type": "selectionEntry"}],
-                "modifierGroups": [
-                  {
-                    "type": "and",
-                    "conditions": [
-                      {
-                        "childId": "712c-437b-174b-a4bf",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "5b0b-c18d-1470-44bb",
-                        "shared": true,
-                        "type": "atLeast",
-                        "value": 1
-                      }
-                    ],
-                    "modifiers": [{"field": "0c7a-1242-0ee2-cf3a", "type": "set", "value": 0}]
-                  }
-                ],
-                "modifiers": [
-                  {
-                    "field": "ee2b-820c-f47a-6e90",
-                    "type": "decrement",
-                    "value": 1,
-                    "repeats": [
-                      {
-                        "childId": "4ba2-a404-9610-744a",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "repeats": 1,
-                        "roundUp": false,
-                        "scope": "5b0b-c18d-1470-44bb",
-                        "shared": true,
-                        "value": 1
-                      },
-                      {
-                        "childId": "6756-0984-a734-939b",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "repeats": 1,
-                        "roundUp": false,
-                        "scope": "5b0b-c18d-1470-44bb",
-                        "shared": true,
-                        "value": 1
-                      }
-                    ]
-                  },
-                  {
-                    "field": "error",
-                    "type": "add",
-                    "value": "All models must be equipped with the same weapon",
-                    "conditionGroups": [
-                      {
-                        "type": "and",
-                        "conditions": [
-                          {
-                            "childId": "712c-437b-174b-a4bf",
-                            "field": "selections",
-                            "includeChildSelections": true,
-                            "scope": "5b0b-c18d-1470-44bb",
-                            "shared": true,
-                            "type": "atLeast",
-                            "value": 1
-                          },
-                          {
-                            "childId": "231c-6a2a-f0aa-aa88",
-                            "field": "selections",
-                            "includeChildSelections": true,
-                            "scope": "5b0b-c18d-1470-44bb",
-                            "shared": true,
-                            "type": "atLeast",
-                            "value": 1
-                          }
-                        ]
-                      }
-                    ]
-                  }
-                ],
-                "selectionEntries": [
-                  {
-                    "name": "Bolt revolver and plasma knife",
-                    "id": "79ca-da61-8484-7c97",
-                    "collective": true,
-                    "hidden": false,
-                    "import": true,
-                    "type": "upgrade",
-                    "constraints": [
-                      {"id": "6ce7-b3cc-07b2-e989-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
-                      {"id": "6ce7-b3cc-07b2-e989-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
-                    ],
-                    "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0}],
-                    "entryLinks": [
-                      {
-                        "name": "Bolt revolver",
-                        "id": "4cd0-8f6c-e953-f08a",
-                        "collective": false,
-                        "hidden": false,
-                        "import": true,
-                        "targetId": "4a84-915b-cfe5-a091",
-                        "type": "selectionEntry"
-                      },
-                      {"name": "Plasma knife", "id": "3207-85e9-3956-7055", "hidden": false, "import": true, "targetId": "a3cc-6145-2fad-5f97", "type": "selectionEntry"}
-                    ]
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "name": "Yaegir Theyn",
-            "id": "fa70-1397-a2c5-879a",
-            "hidden": false,
-            "sortIndex": 3,
-            "selectionEntries": [
-              {
-                "name": "Yaegir Theyn",
-                "id": "60d1-61cd-f3f8-f67d",
-                "collective": false,
-                "hidden": false,
-                "import": true,
-                "type": "model",
-                "constraints": [
-                  {
-                    "id": "8f3f-b449-dfee-8c49",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": false,
-                    "percentValue": false,
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "min",
-                    "value": 1
-                  },
-                  {
-                    "id": "931d-12df-e01e-717e",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": false,
-                    "percentValue": false,
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0}],
-                "entryLinks": [{"name": "Close combat weapon", "id": "a207-b875-e952-840e", "hidden": false, "import": true, "targetId": "ad15-fc45-03eb-59ac", "type": "selectionEntry"}],
-                "selectionEntryGroups": [
-                  {
-                    "name": "Weapon",
-                    "id": "3045-c937-84ba-82f6",
-                    "collective": false,
-                    "defaultSelectionEntryId": "fafc-7d5c-f6b6-214b",
-                    "hidden": false,
-                    "import": true,
-                    "constraints": [
-                      {"id": "770e-140c-dea5-c090-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
-                      {"id": "770e-140c-dea5-c090-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
-                    ],
-                    "selectionEntries": [
-                      {
-                        "name": "Bolt revolver and plasma knife",
-                        "id": "5457-5087-9e8a-7c4c",
-                        "collective": true,
-                        "hidden": false,
-                        "import": true,
-                        "type": "upgrade",
-                        "constraints": [
-                          {
-                            "id": "afb0-4f74-43e9-8c11",
-                            "field": "selections",
-                            "includeChildForces": false,
-                            "includeChildSelections": false,
-                            "percentValue": false,
-                            "scope": "parent",
-                            "shared": true,
-                            "type": "max",
-                            "value": 1
-                          },
-                          {"id": "ddb8-2136-c225-73e5", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 0}
-                        ],
-                        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0}],
-                        "entryLinks": [
-                          {
-                            "name": "Bolt revolver",
-                            "id": "a70b-74d9-f525-d628",
-                            "collective": false,
-                            "hidden": false,
-                            "import": true,
-                            "targetId": "4a84-915b-cfe5-a091",
-                            "type": "selectionEntry",
-                            "entryLinks": [
-                              {"name": "Weapon Modifications", "id": "0f3a-550a-7c0d-647d", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
-                            ]
-                          },
-                          {
-                            "name": "Plasma knife",
-                            "id": "99f7-2d3a-5223-05ac",
-                            "hidden": false,
-                            "import": true,
-                            "targetId": "a3cc-6145-2fad-5f97",
-                            "type": "selectionEntry",
-                            "entryLinks": [
-                              {"name": "Weapon Modifications", "id": "e2de-66c0-60c2-71a1", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
-                            ]
-                          }
-                        ],
-                        "modifiers": [
-                          {
-                            "field": "ddb8-2136-c225-73e5",
-                            "type": "set",
-                            "value": 1,
-                            "conditions": [
-                              {
-                                "childId": "231c-6a2a-f0aa-aa88",
-                                "field": "selections",
-                                "includeChildSelections": true,
-                                "scope": "5b0b-c18d-1470-44bb",
-                                "shared": true,
-                                "type": "atLeast",
-                                "value": 1
-                              }
-                            ]
-                          },
-                          {
-                            "field": "hidden",
-                            "type": "set",
-                            "value": true,
-                            "conditions": [
-                              {
-                                "childId": "712c-437b-174b-a4bf",
-                                "field": "selections",
-                                "includeChildSelections": true,
-                                "scope": "5b0b-c18d-1470-44bb",
-                                "shared": true,
-                                "type": "atLeast",
-                                "value": 1
-                              }
-                            ]
-                          }
-                        ]
-                      },
-                      {
-                        "name": "Bolt shotgun",
-                        "id": "fafc-7d5c-f6b6-214b",
-                        "collective": true,
-                        "hidden": false,
-                        "import": true,
-                        "type": "upgrade",
-                        "constraints": [
-                          {
-                            "id": "d772-7b10-5397-be4c",
-                            "field": "selections",
-                            "includeChildForces": false,
-                            "includeChildSelections": false,
-                            "percentValue": false,
-                            "scope": "parent",
-                            "shared": true,
-                            "type": "max",
-                            "value": 1
-                          },
-                          {"id": "3fa2-063c-8adc-beb4", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 0}
-                        ],
-                        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0}],
-                        "entryLinks": [
-                          {"name": "Weapon Modifications", "id": "ab7c-1985-d462-78aa", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
-                        ],
-                        "infoLinks": [{"name": "Assault", "id": "c040-8a10-c949-c3e5", "hidden": false, "targetId": "fc8a-8c24-bae9-cc1c", "type": "rule"}],
-                        "modifiers": [
-                          {
-                            "field": "3fa2-063c-8adc-beb4",
-                            "type": "set",
-                            "value": 1,
-                            "conditions": [
-                              {
-                                "childId": "712c-437b-174b-a4bf",
-                                "field": "selections",
-                                "includeChildSelections": true,
-                                "scope": "5b0b-c18d-1470-44bb",
-                                "shared": true,
-                                "type": "atLeast",
-                                "value": 1
-                              }
-                            ]
-                          },
-                          {
-                            "field": "hidden",
-                            "type": "set",
-                            "value": true,
-                            "conditions": [
-                              {
-                                "childId": "231c-6a2a-f0aa-aa88",
-                                "field": "selections",
-                                "includeChildSelections": true,
-                                "scope": "5b0b-c18d-1470-44bb",
-                                "shared": true,
-                                "type": "atLeast",
-                                "value": 1
-                              }
-                            ]
-                          }
-                        ],
-                        "profiles": [
-                          {
-                            "name": "Bolt shotgun",
-                            "id": "ad1a-9767-b979-b7b2",
-                            "hidden": false,
-                            "typeId": "f77d-b953-8fa4-b762",
-                            "typeName": "Ranged Weapons",
-                            "characteristics": [
-                              {"name": "Range", "$text": "18\"", "typeId": "9896-9419-16a1-92fc"},
-                              {"name": "A", "$text": "2", "typeId": "3bb-c35f-f54-fb08"},
-                              {"name": "BS", "$text": "4+", "typeId": "94d-8a98-cf90-183e"},
-                              {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
-                              {"name": "AP", "$text": "0", "typeId": "9ead-8a10-520-de15"},
-                              {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
-                              {"name": "Keywords", "$text": "Assault", "typeId": "7f1b-8591-2fcf-d01c"},
-                              {"name": "Weapon Type", "$text": "Bolt", "typeId": "d9da-56f2-8362-c7d8"}
-                            ]
-                          }
-                        ]
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
-          },
-          {
             "name": "Enhancements",
             "id": "814a-ca5b-8705-b27b",
             "hidden": false,
-            "sortIndex": 2,
+            "sortIndex": 1,
             "selectionEntries": [
               {
                 "name": "Shroudwërke Talismans",
@@ -9791,17 +8891,6 @@
           {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
           {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0}
         ],
-        "entryLinks": [
-          {
-            "name": "Crusade",
-            "id": "256c-9135-bd11-3840",
-            "hidden": false,
-            "import": true,
-            "sortIndex": 1,
-            "targetId": "a7b4-50c2-e2e3-6bfa",
-            "type": "selectionEntryGroup"
-          }
-        ],
         "infoLinks": [
           {"name": "Prioritised Efficiency", "id": "c5d0-7afd-ca79-a763", "hidden": false, "targetId": "351a-a702-9080-7f08", "type": "rule"},
           {
@@ -10065,25 +9154,28 @@
                   {"name": "LD", "$text": "7+", "typeId": "58d2-b879-49c7-43bc"},
                   {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
                   {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
-                  {"name": "Base", "$text": "", "typeId": "nr-base-size"},
-                  {"name": "Transport Space", "$text": "", "typeId": "066b-99aa-fbd6-9a44"}
+                  {"name": "Base", "$text": "105x70mm", "typeId": "nr-base-size"},
+                  {"name": "Transport Space", "$text": "-", "typeId": "066b-99aa-fbd6-9a44"}
                 ]
               }
             ],
             "selectionEntryGroups": [
               {
-                "name": "Wargear",
+                "name": "Weapons",
                 "id": "f740-c9ea-75cf-d1d8",
                 "hidden": false,
-                "sortIndex": 2,
                 "entryLinks": [
                   {
                     "name": "Twin magna-coil autocannon",
-                    "id": "ce29-5c9b-6c26-f0aa",
+                    "id": "c912-b706-b58a-b6d8",
                     "hidden": false,
                     "import": true,
                     "targetId": "9767-47cb-3455-140e",
-                    "type": "selectionEntry"
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {"id": "6cb5-ee14-a890-b4a4", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "bbbd-9adf-a15b-7a58", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ]
                   }
                 ],
                 "selectionEntries": [
@@ -10119,103 +9211,38 @@
                         ]
                       }
                     ]
-                  },
-                  {
-                    "name": "Smoke launcher",
-                    "id": "9818-9340-1d43-99e8",
-                    "defaultAmount": 1,
-                    "hidden": false,
-                    "import": true,
-                    "type": "upgrade",
-                    "categoryLinks": [{"name": "Smoke", "id": "dd8e-88a7-4cc5-a5a3", "hidden": false, "primary": false, "targetId": "6df-937-16bc-8c1a"}],
-                    "constraints": [{"id": "eb28-4000-2d53-15f1", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
-                    "profiles": [
-                      {
-                        "name": "Smoke Launcher",
-                        "id": "5923-f46a-2fa1-2f44",
-                        "hidden": false,
-                        "typeId": "9cc3-6d83-4dd3-9b64",
-                        "typeName": "Abilities",
-                        "characteristics": [{"name": "Description", "$text": "The bearer has the ^^**Smoke**^^ keyword.", "typeId": "9b8f-694b-e5e-b573"}]
-                      }
-                    ]
                   }
                 ],
                 "selectionEntryGroups": [
                   {
-                    "name": "Weapon",
-                    "id": "56bd-02fb-932d-236b",
-                    "defaultSelectionEntryId": "c96f-9f3d-8a0b-7bda",
+                    "name": "Main Weapon",
+                    "id": "56ea-1ad3-8630-3b5b",
+                    "defaultSelectionEntryId": "1a6b-3538-2f81-8087",
                     "hidden": false,
                     "constraints": [
-                      {"id": "4cbf-f032-7a74-f0b2-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
-                      {"id": "4cbf-f032-7a74-f0b2-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                      {"id": "46ce-8f88-9cae-6912", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "47ba-4d8d-e218-e79c", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
                     ],
-                    "selectionEntries": [
-                      {
-                        "name": "Magna-rail cannon ",
-                        "id": "c96f-9f3d-8a0b-7bda",
-                        "hidden": false,
-                        "import": true,
-                        "type": "upgrade",
-                        "entryLinks": [
-                          {"name": "Weapon Modifications", "id": "0087-0897-0fe6-e7db", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
-                        ],
-                        "infoLinks": [
-                          {"name": "Devastating Wounds", "id": "41a1-b425-f96d-6ff3", "hidden": false, "targetId": "be1e-ac8e-1e2c-3528", "type": "rule"},
-                          {"name": "Heavy", "id": "e05a-d9cd-4138-c0a2", "hidden": false, "targetId": "1202-10a8-78e9-4c67", "type": "rule"}
-                        ],
-                        "profiles": [
-                          {
-                            "name": "Magna-rail cannon ",
-                            "id": "9fdc-f2bb-5cfc-41fc",
-                            "hidden": false,
-                            "typeId": "f77d-b953-8fa4-b762",
-                            "typeName": "Ranged Weapons",
-                            "characteristics": [
-                              {"name": "Range", "$text": "24\"", "typeId": "9896-9419-16a1-92fc"},
-                              {"name": "A", "$text": "1", "typeId": "3bb-c35f-f54-fb08"},
-                              {"name": "BS", "$text": "4+", "typeId": "94d-8a98-cf90-183e"},
-                              {"name": "S", "$text": "14", "typeId": "2229-f494-25db-c5d3"},
-                              {"name": "AP", "$text": "-4", "typeId": "9ead-8a10-520-de15"},
-                              {"name": "D", "$text": "D3+3", "typeId": "a354-c1c8-a745-f9e3"},
-                              {"name": "Keywords", "$text": "Devastating Wounds, Heavy", "typeId": "7f1b-8591-2fcf-d01c"},
-                              {"name": "Weapon Type", "$text": "Bolt", "typeId": "d9da-56f2-8362-c7d8"}
-                            ]
-                          }
-                        ]
-                      },
-                      {
-                        "name": "HYLas rotary cannon",
-                        "id": "0a28-6bcb-a0bc-b869",
-                        "hidden": false,
-                        "import": true,
-                        "type": "upgrade",
-                        "entryLinks": [
-                          {"name": "Weapon Modifications", "id": "1edf-722c-083e-fd7d", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
-                        ],
-                        "infoLinks": [{"name": "Sustained Hits", "id": "4921-8c7b-d19b-5b0e", "hidden": false, "targetId": "1897-c22c-9597-12b1", "type": "rule"}],
-                        "profiles": [
-                          {
-                            "name": "HYLas rotary cannon",
-                            "id": "5c9e-fda1-cf8f-17a3",
-                            "hidden": false,
-                            "typeId": "f77d-b953-8fa4-b762",
-                            "typeName": "Ranged Weapons",
-                            "characteristics": [
-                              {"name": "Range", "$text": "24\"", "typeId": "9896-9419-16a1-92fc"},
-                              {"name": "A", "$text": "6", "typeId": "3bb-c35f-f54-fb08"},
-                              {"name": "BS", "$text": "4+", "typeId": "94d-8a98-cf90-183e"},
-                              {"name": "S", "$text": "6", "typeId": "2229-f494-25db-c5d3"},
-                              {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
-                              {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
-                              {"name": "Keywords", "$text": "Sustained Hits 1", "typeId": "7f1b-8591-2fcf-d01c"},
-                              {"name": "Weapon Type", "$text": "Auto", "typeId": "d9da-56f2-8362-c7d8"}
-                            ]
-                          }
-                        ]
-                      }
+                    "entryLinks": [
+                      {"name": "HYLas Rotary cannon", "id": "1a6b-3538-2f81-8087", "hidden": false, "import": true, "targetId": "0c01-91ca-83f6-1803", "type": "selectionEntry"},
+                      {"name": "Magna-rail cannon", "id": "faeb-d197-1932-e2af", "hidden": false, "import": true, "targetId": "ee70-b5c8-72ae-62f7", "type": "selectionEntry"}
                     ]
+                  }
+                ]
+              },
+              {
+                "name": "Wargear",
+                "id": "be31-1569-e998-c3a3",
+                "hidden": false,
+                "entryLinks": [
+                  {
+                    "name": "Smoke launcher",
+                    "id": "1888-5ae8-c31c-0d81",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "92ec-267f-5939-172c",
+                    "type": "selectionEntry",
+                    "constraints": [{"id": "0eca-1149-1b33-9267", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}]
                   }
                 ]
               }
@@ -10555,16 +9582,32 @@
             "id": "8fb0-513b-a514-9908",
             "hidden": false,
             "entryLinks": [
-              {"name": "Magna-coil autocannon", "id": "7a78-d8b6-57f3-d7b9", "hidden": false, "import": true, "targetId": "cb8c-f3cd-d4a8-de89", "type": "selectionEntry"},
+              {
+                "name": "Magna-coil autocannon",
+                "id": "7a78-d8b6-57f3-d7b9",
+                "hidden": false,
+                "import": true,
+                "targetId": "cb8c-f3cd-d4a8-de89",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "88fd-6df4-fbf1-074b", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "42a7-a0b3-8bca-1010", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              },
               {
                 "name": "Twin magna-coil autocannon",
                 "id": "b7d1-e192-08ae-c866",
                 "hidden": false,
                 "import": true,
                 "targetId": "9767-47cb-3455-140e",
-                "type": "selectionEntry"
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "0fdf-05d4-0210-51dd", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "27cd-36f4-ee20-178e", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
               }
             ],
+            "modifiers": [{"affects": "self.entries.recursive.profiles.Ranged Weapons", "field": "94d-8a98-cf90-183e", "type": "increment", "value": 2}],
             "selectionEntries": [
               {
                 "name": "Armoured hull",
@@ -10669,17 +9712,6 @@
           {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
           {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
           {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0}
-        ],
-        "entryLinks": [
-          {
-            "name": "Crusade",
-            "id": "4e35-0d9c-23f9-43b1",
-            "hidden": false,
-            "import": true,
-            "sortIndex": 1,
-            "targetId": "a7b4-50c2-e2e3-6bfa",
-            "type": "selectionEntryGroup"
-          }
         ],
         "infoLinks": [
           {"name": "Guerrilla Adepts", "id": "40dc-84d8-b5f6-74ed", "hidden": false, "targetId": "3ec4-7c77-e372-884e", "type": "profile"},
@@ -10864,24 +9896,6 @@
         ],
         "profiles": [
           {
-            "name": "Ironkin Steeljacks with Heavy Volkanite Disintegrators",
-            "id": "247b-9dd5-0066-f844",
-            "hidden": false,
-            "typeId": "c547-1836-d8a-ff4f",
-            "typeName": "Unit",
-            "characteristics": [
-              {"name": "M", "$text": "5\"", "typeId": "e703-ecb6-5ce7-aec1"},
-              {"name": "T", "$text": "6", "typeId": "d29d-cf75-fc2d-34a4"},
-              {"name": "Sv", "$text": "2+", "typeId": "450-a17e-9d5e-29da"},
-              {"name": "W", "$text": "3", "typeId": "750a-a2ec-90d3-21fe"},
-              {"name": "LD", "$text": "7+", "typeId": "58d2-b879-49c7-43bc"},
-              {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
-              {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
-              {"name": "Base", "$text": "", "typeId": "nr-base-size"},
-              {"name": "Transport Space", "$text": "", "typeId": "066b-99aa-fbd6-9a44"}
-            ]
-          },
-          {
             "name": "Purge Response",
             "id": "e33f-e148-ccf4-d41a",
             "hidden": false,
@@ -10908,75 +9922,120 @@
               {"id": "9f65-e735-0ece-4b01-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
               {"id": "9f65-e735-0ece-4b01-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
             ],
-            "entryLinks": [{"name": "Preymark crest", "id": "af13-1423-a04b-021b", "hidden": false, "import": true, "targetId": "2ced-2cf6-7ef8-5430", "type": "selectionEntry"}],
+            "entryLinks": [
+              {
+                "name": "Preymark crest",
+                "id": "af13-1423-a04b-021b",
+                "hidden": false,
+                "import": true,
+                "targetId": "2ced-2cf6-7ef8-5430",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "6588-0e61-e876-8b44", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "0d1d-7290-d12d-d305", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Steeljack Theyn",
+                "id": "7d81-b68e-f857-34bf",
+                "hidden": false,
+                "typeId": "c547-1836-d8a-ff4f",
+                "typeName": "Unit",
+                "characteristics": [
+                  {"name": "M", "$text": "5\"", "typeId": "e703-ecb6-5ce7-aec1"},
+                  {"name": "T", "$text": "6", "typeId": "d29d-cf75-fc2d-34a4"},
+                  {"name": "Sv", "$text": "2+", "typeId": "450-a17e-9d5e-29da"},
+                  {"name": "W", "$text": "3", "typeId": "750a-a2ec-90d3-21fe"},
+                  {"name": "LD", "$text": "7+", "typeId": "58d2-b879-49c7-43bc"},
+                  {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
+                  {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
+                  {"name": "Base", "$text": "40mm", "typeId": "nr-base-size"},
+                  {"name": "Transport Space", "$text": "2", "typeId": "066b-99aa-fbd6-9a44"}
+                ]
+              }
+            ],
             "selectionEntryGroups": [
               {
                 "name": "Weapons",
                 "id": "e530-41fa-d5b5-86f5",
-                "defaultSelectionEntryId": "4d4b-86d6-d7f8-ddaf",
+                "defaultSelectionEntryId": "415b-fc3d-30f7-8dbe",
                 "hidden": false,
                 "constraints": [
                   {"id": "e118-3971-96a5-3754-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
                   {"id": "e118-3971-96a5-3754-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
                 ],
+                "modifiers": [
+                  {"affects": "self.entries.recursive.profiles.Ranged Weapons", "field": "94d-8a98-cf90-183e", "type": "increment", "value": 2},
+                  {"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "95d1-95f-45b4-11d6", "type": "increment", "value": 1}
+                ],
                 "selectionEntries": [
                   {
-                    "name": "Disintegrator and knife",
-                    "id": "4d4b-86d6-d7f8-ddaf",
+                    "name": "Heavy Volkanite Disintegrator and Plasma Knife",
+                    "id": "415b-fc3d-30f7-8dbe",
                     "hidden": false,
                     "import": true,
-                    "sortIndex": 1,
                     "type": "upgrade",
                     "entryLinks": [
                       {
                         "name": "Heavy volkanite disintegrator",
-                        "id": "5a90-889a-5c97-9529",
+                        "id": "8f25-5a24-4ff9-9978",
                         "hidden": false,
                         "import": true,
                         "targetId": "3909-7f26-8361-4746",
                         "type": "selectionEntry",
-                        "entryLinks": [
-                          {"name": "Weapon Modifications", "id": "8f85-eff2-d516-08ff", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
+                        "constraints": [
+                          {"id": "ab9d-8820-8391-85ab", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                          {"id": "afa0-6b12-a8d0-57aa", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
                         ]
+                      },
+                      {
+                        "name": "Plasma knife",
+                        "id": "1af4-583f-517b-99ca",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "a3cc-6145-2fad-5f97",
+                        "type": "selectionEntry",
+                        "constraints": [
+                          {"id": "2cf0-fea3-c0a1-997b", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                          {"id": "f57b-a321-30e0-7b63", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                        ],
+                        "modifiers": [{"affects": "profiles.Melee Weapons", "field": "ab33-d393-96ce-ccba", "type": "increment", "value": 2}]
                       }
                     ]
                   },
                   {
-                    "name": "Bolter and sword",
-                    "id": "c1b1-e7ce-f6ed-892b",
+                    "name": "Autoch-pattern bolter and plasma sword",
+                    "id": "1826-4358-7369-b18d",
                     "hidden": false,
                     "import": true,
-                    "sortIndex": 2,
                     "type": "upgrade",
                     "entryLinks": [
                       {
                         "name": "Autoch-pattern bolter",
-                        "id": "227e-cf88-f75e-b76a",
+                        "id": "5fed-a840-c0cb-5898",
                         "hidden": false,
                         "import": true,
                         "targetId": "3bb3-2054-8746-01ca",
                         "type": "selectionEntry",
                         "constraints": [
-                          {"id": "afe1-035e-0c44-0346-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
-                          {"id": "afe1-035e-0c44-0346-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                          {"id": "862b-ae1f-b717-1018", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                          {"id": "7c30-504f-74ab-f740", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
                         ],
-                        "entryLinks": [
-                          {"name": "Weapon Modifications", "id": "3e3f-66de-4014-dfb5", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
-                        ]
+                        "infoLinks": [{"name": "Close-quarters", "id": "901c-2007-da07-2109", "hidden": false, "targetId": "5238-5ad4-52f7-6eb4", "type": "rule"}],
+                        "modifiers": [{"affects": "profiles.Ranged Weapons", "field": "7f1b-8591-2fcf-d01c", "type": "append", "value": "Close-Quarters"}]
                       },
                       {
                         "name": "Plasma sword",
-                        "id": "7dea-4d8d-677f-9e9b",
+                        "id": "88e5-514c-cde7-1ee5",
                         "hidden": false,
                         "import": true,
                         "targetId": "c867-1c31-b019-febb",
                         "type": "selectionEntry",
                         "constraints": [
-                          {"id": "e92d-8539-9559-d6ba-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
-                          {"id": "e92d-8539-9559-d6ba-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
-                        ],
-                        "entryLinks": [
-                          {"name": "Weapon Modifications", "id": "3b26-94de-ef9e-beb1", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
+                          {"id": "893a-2a1c-faf3-6639", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                          {"id": "61a9-9d21-2f2f-cab7", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
                         ]
                       }
                     ]
@@ -10984,34 +10043,78 @@
                 ]
               }
             ]
-          }
-        ],
-        "selectionEntryGroups": [
+          },
           {
-            "name": "2-5 Ironkin Steeljacks",
-            "id": "303c-055c-2134-f6f0",
+            "name": "Ironkin Steeljack",
+            "id": "7ee8-9281-fe2f-856e",
             "hidden": false,
-            "sortIndex": 3,
-            "selectionEntries": [
+            "import": true,
+            "type": "model",
+            "constraints": [
+              {"id": "705d-9a3d-2b3f-33db", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 5},
+              {"id": "4ab3-8002-4690-18e3", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 2}
+            ],
+            "profiles": [
               {
                 "name": "Ironkin Steeljack",
-                "id": "4b88-1086-bcd0-27a5",
+                "id": "2545-bca0-4969-5f17",
+                "hidden": false,
+                "typeId": "c547-1836-d8a-ff4f",
+                "typeName": "Unit",
+                "characteristics": [
+                  {"name": "M", "$text": "5\"", "typeId": "e703-ecb6-5ce7-aec1"},
+                  {"name": "T", "$text": "6", "typeId": "d29d-cf75-fc2d-34a4"},
+                  {"name": "Sv", "$text": "2+", "typeId": "450-a17e-9d5e-29da"},
+                  {"name": "W", "$text": "3", "typeId": "750a-a2ec-90d3-21fe"},
+                  {"name": "LD", "$text": "7+", "typeId": "58d2-b879-49c7-43bc"},
+                  {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
+                  {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
+                  {"name": "Base", "$text": "40mm", "typeId": "nr-base-size"},
+                  {"name": "Transport Space", "$text": "2", "typeId": "066b-99aa-fbd6-9a44"}
+                ]
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Heavy Volkanite Disintegrator and Plasma Knife",
+                "id": "a07c-2835-7183-c5ee",
                 "hidden": false,
                 "import": true,
-                "type": "model",
+                "type": "upgrade",
                 "constraints": [
-                  {"id": "5a66-a9f3-53c7-808c", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 2},
-                  {"id": "4e52-e0da-636f-ad64", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 5}
+                  {"id": "f666-7715-1665-ba49", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "06db-f807-b2fb-af66", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
                 ],
                 "entryLinks": [
                   {
                     "name": "Heavy volkanite disintegrator",
-                    "id": "f4b7-e276-2340-6d02",
+                    "id": "0ab7-bc51-c84d-58fb",
                     "hidden": false,
                     "import": true,
                     "targetId": "3909-7f26-8361-4746",
-                    "type": "selectionEntry"
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {"id": "5ca1-e792-a518-f764", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "94f1-c193-9d1d-bedb", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ]
+                  },
+                  {
+                    "name": "Plasma knife",
+                    "id": "3108-d8f6-be95-66e2",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "a3cc-6145-2fad-5f97",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {"id": "a996-ac9e-a457-a89e", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "2fac-2aaf-b1f3-51de", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ],
+                    "modifiers": [{"affects": "profiles.Melee Weapons", "field": "ab33-d393-96ce-ccba", "type": "increment", "value": 2}]
                   }
+                ],
+                "modifiers": [
+                  {"affects": "self.entries.recursive.profiles.Ranged Weapons", "field": "94d-8a98-cf90-183e", "type": "increment", "value": 2},
+                  {"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "95d1-95f-45b4-11d6", "type": "increment", "value": 1}
                 ]
               }
             ]
@@ -11105,17 +10208,6 @@
           {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
           {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
           {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0}
-        ],
-        "entryLinks": [
-          {
-            "name": "Crusade",
-            "id": "4369-3c14-4bc6-4391",
-            "hidden": false,
-            "import": true,
-            "sortIndex": 1,
-            "targetId": "a7b4-50c2-e2e3-6bfa",
-            "type": "selectionEntryGroup"
-          }
         ],
         "infoLinks": [
           {"name": "Guerrilla Adepts", "id": "9ddf-aa0a-a810-7f1b", "hidden": false, "targetId": "3ec4-7c77-e372-884e", "type": "profile"},
@@ -11345,20 +10437,33 @@
               {"id": "197d-3714-0373-8136-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
             ],
             "entryLinks": [
-              {"name": "Preymark crest", "id": "b542-c6cc-49b7-19a4", "hidden": false, "import": true, "targetId": "2ced-2cf6-7ef8-5430", "type": "selectionEntry"},
+              {
+                "name": "Preymark crest",
+                "id": "b542-c6cc-49b7-19a4",
+                "hidden": false,
+                "import": true,
+                "targetId": "2ced-2cf6-7ef8-5430",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "4b41-1d60-4668-dc95", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "bc83-e424-475d-8def", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              },
               {
                 "name": "Autoch-pattern bolter",
-                "id": "04af-c59d-0ad7-c5ca",
+                "id": "16fc-ddce-9dbe-9a88",
                 "hidden": false,
                 "import": true,
                 "targetId": "3bb3-2054-8746-01ca",
                 "type": "selectionEntry",
                 "constraints": [
-                  {"id": "c41b-6695-e487-5681-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
-                  {"id": "c41b-6695-e487-5681-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                  {"id": "460e-8a76-f1eb-4102", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "d189-e4fe-b566-78fd", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
                 ],
-                "entryLinks": [
-                  {"name": "Weapon Modifications", "id": "432e-ec34-8d3f-3a6d", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
+                "infoLinks": [{"name": "Close-quarters", "id": "7245-8a9b-325b-1c68", "hidden": false, "targetId": "5238-5ad4-52f7-6eb4", "type": "rule"}],
+                "modifiers": [
+                  {"affects": "profiles.Ranged Weapons", "field": "7f1b-8591-2fcf-d01c", "type": "append", "value": "Close-Quarters"},
+                  {"affects": "self.entries.recursive.profiles.Ranged Weapons", "field": "94d-8a98-cf90-183e", "type": "increment", "value": 2}
                 ]
               }
             ],
@@ -11380,10 +10485,7 @@
                     "import": true,
                     "sortIndex": 1,
                     "targetId": "c867-1c31-b019-febb",
-                    "type": "selectionEntry",
-                    "entryLinks": [
-                      {"name": "Weapon Modifications", "id": "330c-1b25-f2c1-179c", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
-                    ]
+                    "type": "selectionEntry"
                   },
                   {
                     "name": "Concussion gauntlet",
@@ -11393,96 +10495,94 @@
                     "sortIndex": 2,
                     "targetId": "1625-bb6a-9990-094c",
                     "type": "selectionEntry",
-                    "entryLinks": [
-                      {"name": "Weapon Modifications", "id": "b854-e1df-424b-8dbd", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
-                    ]
+                    "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "95d1-95f-45b4-11d6", "type": "increment", "value": 1}]
                   }
-                ]
+                ],
+                "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "95d1-95f-45b4-11d6", "type": "increment", "value": 1}]
               }
             ]
-          }
-        ],
-        "selectionEntryGroups": [
+          },
           {
-            "name": "2-5 Ironkin Steeljacks",
-            "id": "1e4a-c7b6-74c1-9afd",
-            "defaultSelectionEntryId": "79d8-6081-2fae-ff86",
+            "name": "Ironkin Steeljack",
+            "id": "2018-7d0f-a640-487f",
             "hidden": false,
-            "sortIndex": 3,
+            "import": true,
+            "type": "upgrade",
             "constraints": [
-              {"id": "3be0-6057-26c5-8124", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 2},
-              {"id": "3725-12f0-d0a7-ebfc", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 5}
+              {"id": "d493-04bb-916e-dc84", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 5},
+              {"id": "9b1c-8ff4-f138-3b8c", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 2}
             ],
-            "selectionEntries": [
+            "entryLinks": [
               {
-                "name": "Ironkin Steeljack w/ concussion gauntlet",
-                "id": "0242-6438-3327-ec21",
+                "name": "Autoch-pattern bolter",
+                "id": "4ff0-99de-a249-d97a",
                 "hidden": false,
                 "import": true,
-                "sortIndex": 2,
-                "type": "model",
-                "constraints": [{"id": "2b36-76ec-654d-0164", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 5}],
+                "targetId": "3bb3-2054-8746-01ca",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "6f82-1a0b-b32d-d488", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "f85b-e375-ef75-c7a4", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "infoLinks": [{"name": "Close-quarters", "id": "10b7-5b22-522b-a5ef", "hidden": false, "targetId": "5238-5ad4-52f7-6eb4", "type": "rule"}],
+                "modifiers": [
+                  {"affects": "profiles.Ranged Weapons", "field": "7f1b-8591-2fcf-d01c", "type": "append", "value": "Close-Quarters"},
+                  {"affects": "self.entries.recursive.profiles.Ranged Weapons", "field": "94d-8a98-cf90-183e", "type": "increment", "value": 2}
+                ]
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Ironkin Steeljack",
+                "id": "8886-3173-009e-9c20",
+                "hidden": false,
+                "typeId": "c547-1836-d8a-ff4f",
+                "typeName": "Unit",
+                "characteristics": [
+                  {"name": "M", "$text": "5\"", "typeId": "e703-ecb6-5ce7-aec1"},
+                  {"name": "T", "$text": "6", "typeId": "d29d-cf75-fc2d-34a4"},
+                  {"name": "Sv", "$text": "2+", "typeId": "450-a17e-9d5e-29da"},
+                  {"name": "W", "$text": "3", "typeId": "750a-a2ec-90d3-21fe"},
+                  {"name": "LD", "$text": "7+", "typeId": "58d2-b879-49c7-43bc"},
+                  {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
+                  {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
+                  {"name": "Base", "$text": "40mm", "typeId": "nr-base-size"},
+                  {"name": "Transport Space", "$text": "2", "typeId": "066b-99aa-fbd6-9a44"}
+                ]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "Melee Weapon",
+                "id": "64a9-b78d-84dd-d5a9",
+                "defaultSelectionEntryId": "77e6-489e-de73-c07d",
+                "hidden": false,
+                "constraints": [
+                  {"id": "e8a0-b6ce-3e34-298f", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "641a-fd85-74cd-00ce", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
                 "entryLinks": [
                   {
-                    "name": "Autoch-pattern bolter",
-                    "id": "42b2-500a-741c-8dd2",
+                    "name": "Plasma sword",
+                    "id": "77e6-489e-de73-c07d",
                     "hidden": false,
                     "import": true,
-                    "targetId": "3bb3-2054-8746-01ca",
-                    "type": "selectionEntry",
-                    "constraints": [
-                      {"id": "1507-08bf-062c-350d-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
-                      {"id": "1507-08bf-062c-350d-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
-                    ]
+                    "sortIndex": 1,
+                    "targetId": "c867-1c31-b019-febb",
+                    "type": "selectionEntry"
                   },
                   {
                     "name": "Concussion gauntlet",
-                    "id": "bb42-ed83-c654-abea",
+                    "id": "e408-c155-0d79-4a90",
                     "hidden": false,
                     "import": true,
+                    "sortIndex": 2,
                     "targetId": "1625-bb6a-9990-094c",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {"id": "1bbb-386e-3b54-be30-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
-                      {"id": "1bbb-386e-3b54-be30-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
-                    ]
+                    "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "95d1-95f-45b4-11d6", "type": "increment", "value": 1}]
                   }
-                ]
-              },
-              {
-                "name": "Ironkin Steeljack w/ plasma sword",
-                "id": "79d8-6081-2fae-ff86",
-                "hidden": false,
-                "import": true,
-                "sortIndex": 1,
-                "type": "model",
-                "constraints": [{"id": "416f-e60b-afed-f8b7", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 5}],
-                "entryLinks": [
-                  {
-                    "name": "Autoch-pattern bolter",
-                    "id": "5651-cb2d-b95f-d419",
-                    "hidden": false,
-                    "import": true,
-                    "targetId": "3bb3-2054-8746-01ca",
-                    "type": "selectionEntry",
-                    "constraints": [
-                      {"id": "8de0-6728-6d3d-2765-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
-                      {"id": "8de0-6728-6d3d-2765-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
-                    ]
-                  },
-                  {
-                    "name": "Plasma sword",
-                    "id": "fe7f-7c25-1c0b-6dba",
-                    "hidden": false,
-                    "import": true,
-                    "targetId": "c867-1c31-b019-febb",
-                    "type": "selectionEntry",
-                    "constraints": [
-                      {"id": "bdcd-7581-222e-71a1-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
-                      {"id": "bdcd-7581-222e-71a1-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
-                    ]
-                  }
-                ]
+                ],
+                "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "95d1-95f-45b4-11d6", "type": "increment", "value": 1}]
               }
             ]
           }
@@ -15171,7 +14271,7 @@
               {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
               {"name": "D", "$text": "D3+3", "typeId": "a354-c1c8-a745-f9e3"},
               {"name": "Keywords", "$text": "Devastating Wounds, Heavy", "typeId": "7f1b-8591-2fcf-d01c"},
-              {"name": "Weapon Type", "$text": "", "typeId": "d9da-56f2-8362-c7d8"}
+              {"name": "Weapon Type", "$text": "Auto", "typeId": "d9da-56f2-8362-c7d8"}
             ]
           }
         ]
@@ -15252,6 +14352,166 @@
               {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
               {"name": "Keywords", "$text": "Blast", "typeId": "7f1b-8591-2fcf-d01c"},
               {"name": "Weapon Type", "$text": "Missile", "typeId": "d9da-56f2-8362-c7d8"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "APM launcher",
+        "id": "76d3-75d4-baf1-7af2",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [{"name": "Anti", "id": "29fa-f905-0ad4-a7ac", "hidden": false, "targetId": "4111-82e3-9444-e942", "type": "rule"}],
+        "profiles": [
+          {
+            "name": "APM launcher",
+            "id": "af1a-4764-cb29-181c",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "24\"", "typeId": "9896-9419-16a1-92fc"},
+              {"name": "A", "$text": "1", "typeId": "3bb-c35f-f54-fb08"},
+              {"name": "BS", "$text": "2+", "typeId": "94d-8a98-cf90-183e"},
+              {"name": "S", "$text": "6", "typeId": "2229-f494-25db-c5d3"},
+              {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
+              {"name": "D", "$text": "D6", "typeId": "a354-c1c8-a745-f9e3"},
+              {"name": "Keywords", "$text": "Anti-Monster 3+, Anti-Vehicle 3+", "typeId": "7f1b-8591-2fcf-d01c"},
+              {"name": "Weapon Type", "$text": "Electrical", "typeId": "d9da-56f2-8362-c7d8"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Magna-coil rifle",
+        "id": "2478-c1fe-d69b-7182",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {"name": "Precision", "id": "8950-51de-287e-bd85", "hidden": false, "targetId": "9143-31ae-e0a6-6007", "type": "rule"},
+          {"name": "Ignores Cover", "id": "75b9-6d93-7185-f434", "hidden": false, "targetId": "4640-43e7-30b-215a", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Magna-coil rifle",
+            "id": "412c-0f11-7803-a7df",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "24\"", "typeId": "9896-9419-16a1-92fc"},
+              {"name": "A", "$text": "1", "typeId": "3bb-c35f-f54-fb08"},
+              {"name": "BS", "$text": "2+", "typeId": "94d-8a98-cf90-183e"},
+              {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
+              {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
+              {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
+              {"name": "Keywords", "$text": "Ignores Cover, Precision", "typeId": "7f1b-8591-2fcf-d01c"},
+              {"name": "Weapon Type", "$text": "Auto", "typeId": "d9da-56f2-8362-c7d8"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ion Beamer",
+        "id": "2df9-75b2-dc0e-4fc9",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [{"name": "Blast", "id": "77bb-023c-7a90-7a85", "hidden": false, "targetId": "6c1f-1cf7-ff25-c99e", "type": "rule"}],
+        "profiles": [
+          {
+            "name": "Ion Beamer",
+            "id": "5b8c-5540-75d7-fc68",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "18\"", "typeId": "9896-9419-16a1-92fc"},
+              {"name": "A", "$text": "D3+1", "typeId": "3bb-c35f-f54-fb08"},
+              {"name": "BS", "$text": "2+", "typeId": "94d-8a98-cf90-183e"},
+              {"name": "S", "$text": "8", "typeId": "2229-f494-25db-c5d3"},
+              {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
+              {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
+              {"name": "Keywords", "$text": "Blast", "typeId": "7f1b-8591-2fcf-d01c"},
+              {"name": "Weapon Type", "$text": "Ion", "typeId": "d9da-56f2-8362-c7d8"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Multiwave Comms Array",
+        "id": "ffe0-879c-f0b5-c5eb",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Multiwave Comms Array",
+            "id": "807b-0b9f-08a4-e31e",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Each time you target the bearer's unit with a *8Stratagem**, roll one D6: on a **5+**, you gain **1CP**",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Rollbar Searchlight",
+        "id": "6eb5-c51c-772e-b03e",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Rollbar Searchlight",
+            "id": "be5c-00cb-418d-17ee",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Each time a model in the **bearer's unit** makes a **ranged attack**, you can ignore any or all **modifiers** to the **Hit Roll**",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Magna-rail cannon",
+        "id": "ee70-b5c8-72ae-62f7",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {"name": "Heavy", "id": "b2a7-8e9b-15c1-b724", "hidden": false, "targetId": "1202-10a8-78e9-4c67", "type": "rule"},
+          {"name": "Devastating Wounds", "id": "d511-841d-5c1e-cfc0", "hidden": false, "targetId": "be1e-ac8e-1e2c-3528", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Magna-rail cannon",
+            "id": "b4aa-7d15-545c-63c5",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "24\"", "typeId": "9896-9419-16a1-92fc"},
+              {"name": "A", "$text": "1", "typeId": "3bb-c35f-f54-fb08"},
+              {"name": "BS", "$text": "4+", "typeId": "94d-8a98-cf90-183e"},
+              {"name": "S", "$text": "14", "typeId": "2229-f494-25db-c5d3"},
+              {"name": "AP", "$text": "-4", "typeId": "9ead-8a10-520-de15"},
+              {"name": "D", "$text": "D3+3", "typeId": "a354-c1c8-a745-f9e3"},
+              {"name": "Keywords", "$text": "Devastating Wounds, Heavy", "typeId": "7f1b-8591-2fcf-d01c"},
+              {"name": "Weapon Type", "$text": "Auto", "typeId": "d9da-56f2-8362-c7d8"}
             ]
           }
         ]

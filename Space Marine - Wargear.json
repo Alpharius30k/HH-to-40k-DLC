@@ -360,10 +360,10 @@
           }
         ],
         "modifiers": [
-          {"affects": "profiles.Unit", "field": "e703-ecb6-5ce7-aec1", "scope": "parent", "type": "set", "value": "12\""},
-          {"field": "category", "scope": "parent", "type": "add", "value": "c619-2086-bbcf-69c9"},
-          {"field": "category", "scope": "parent", "type": "add", "value": "dda2-bb0a-215e-ad9c"},
-          {"affects": "profiles.Unit", "field": "066b-99aa-fbd6-9a44", "scope": "parent", "type": "increment", "value": 1},
+          {"affects": "self.entries.profiles.Unit", "field": "e703-ecb6-5ce7-aec1", "scope": "parent", "type": "set", "value": "12\""},
+          {"affects": "self.entries", "field": "category", "scope": "parent", "type": "add", "value": "c619-2086-bbcf-69c9"},
+          {"affects": "self.entries", "field": "category", "scope": "parent", "type": "add", "value": "dda2-bb0a-215e-ad9c"},
+          {"affects": "self.entries.profiles.Unit", "field": "066b-99aa-fbd6-9a44", "scope": "parent", "type": "increment", "value": 1},
           {
             "field": "hidden",
             "type": "set",
@@ -2567,7 +2567,7 @@
             "name": "Salamander Wargear",
             "id": "df01-c22c-5ef3-a0e2",
             "hidden": false,
-            "sortIndex": 8,
+            "sortIndex": 18,
             "entryLinks": [
               {
                 "name": "Mantle of the elder Drake",

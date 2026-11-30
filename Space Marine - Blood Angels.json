@@ -9,6 +9,19 @@
     "revision": 1,
     "type": "catalogue",
     "catalogueLinks": [{"name": "Space Marine - Standard", "id": "5a18-580f-57bd-d7f0", "targetId": "ee94-5436-b6ea-2c77", "type": "catalogue"}],
+    "categoryEntries": [
+      {"name": "Blood Angels Captain", "id": "57ed-7fce-99c3-f736", "hidden": false},
+      {"name": "Astorath", "id": "b6d4-8ec7-c03e-6947", "hidden": false},
+      {"name": "Chief Librarian Mephiston", "id": "3105-af05-8cc4-5fb0", "hidden": false},
+      {"name": "Commander Dante", "id": "4e76-c8d5-169e-20e1", "hidden": false},
+      {"name": "Death Company Captain", "id": "0dd7-b449-77cb-9c73", "hidden": false},
+      {"name": "Death Company Intercessors", "id": "c17e-2fac-7209-435d", "hidden": false},
+      {"name": "Death Company Dreadnought", "id": "d64b-6388-c5bc-bdfd", "hidden": false},
+      {"name": "Lemartes", "id": "89b0-b7d1-f456-ef59", "hidden": false},
+      {"name": "Sanguinary Priest", "id": "2b76-bda3-5a1f-2899", "hidden": false},
+      {"name": "The Sanguinor", "id": "ee55-b7a4-2228-1bd6", "hidden": false},
+      {"name": "Sanguinary Guard", "id": "4b45-8a2a-c025-6eb8", "hidden": false}
+    ],
     "entryLinks": [
       {
         "name": "Legion Cataphractii Centurion",
@@ -32,8 +45,3383 @@
         "type": "selectionEntry",
         "infoLinks": [{"name": "Encarmine Fury", "id": "a5a4-8c48-163d-29d3", "hidden": false, "targetId": "a0d8-07a8-a2da-d9c2", "type": "rule"}],
         "modifiers": [{"field": "category", "type": "add", "value": "1e05-108a-dac8-f771"}]
+      },
+      {
+        "name": "Astorath",
+        "id": "0f58-aea1-603a-f586",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 1,
+        "targetId": "5c3c-fd4f-bcc1-0ada",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "Encarmine Fury", "id": "61f4-cb6a-8623-74c2", "hidden": false, "targetId": "a0d8-07a8-a2da-d9c2", "type": "rule"}],
+        "modifiers": [{"field": "category", "type": "add", "value": "1e05-108a-dac8-f771"}]
+      },
+      {
+        "name": "Blood Angels Captain",
+        "id": "e335-26de-5eb8-876a",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 1,
+        "targetId": "4b29-5029-7f23-f83c",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "Encarmine Fury", "id": "ccfc-2c1b-7609-d779", "hidden": false, "targetId": "a0d8-07a8-a2da-d9c2", "type": "rule"}],
+        "modifiers": [{"field": "category", "type": "add", "value": "1e05-108a-dac8-f771"}]
+      },
+      {
+        "name": "Baal Predator",
+        "id": "6a5b-11f5-502c-f445",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 1,
+        "targetId": "c1c8-208a-7b08-2d9a",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "Encarmine Fury", "id": "a751-6240-bbad-959f", "hidden": false, "targetId": "a0d8-07a8-a2da-d9c2", "type": "rule"}],
+        "modifiers": [{"field": "category", "type": "add", "value": "1e05-108a-dac8-f771"}]
+      },
+      {
+        "name": "Chief Librarian Mephiston",
+        "id": "a456-6268-d8c0-5c91",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 1,
+        "targetId": "b169-c1a4-7286-5de6",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "Encarmine Fury", "id": "f75a-c210-cfbc-e905", "hidden": false, "targetId": "a0d8-07a8-a2da-d9c2", "type": "rule"}],
+        "modifiers": [{"field": "category", "type": "add", "value": "1e05-108a-dac8-f771"}]
+      },
+      {
+        "name": "Commander Dante",
+        "id": "f187-a3bf-1dbb-3a7b",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 1,
+        "targetId": "6f42-2abe-8efe-95f9",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "Encarmine Fury", "id": "8e11-f2fc-cf31-7c64", "hidden": false, "targetId": "a0d8-07a8-a2da-d9c2", "type": "rule"}],
+        "modifiers": [{"field": "category", "type": "add", "value": "1e05-108a-dac8-f771"}]
+      },
+      {
+        "name": "Death Company Captain",
+        "id": "5105-dbf5-8a8c-83fc",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 1,
+        "targetId": "93b1-afe1-e518-58fe",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "Encarmine Fury", "id": "6b4e-126e-e67c-1498", "hidden": false, "targetId": "a0d8-07a8-a2da-d9c2", "type": "rule"}],
+        "modifiers": [{"field": "category", "type": "add", "value": "1e05-108a-dac8-f771"}]
+      },
+      {
+        "name": "Death Company Dreadnought",
+        "id": "62c4-f0ce-cff5-038e",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 1,
+        "targetId": "cc20-f050-c265-ffb3",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "Encarmine Fury", "id": "7252-6125-f9db-245c", "hidden": false, "targetId": "a0d8-07a8-a2da-d9c2", "type": "rule"}],
+        "modifiers": [{"field": "category", "type": "add", "value": "1e05-108a-dac8-f771"}]
+      },
+      {
+        "name": "Death Company Intercessors",
+        "id": "419a-26b1-3324-8766",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 1,
+        "targetId": "a862-eac2-689b-c340",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "Encarmine Fury", "id": "3165-8a57-724d-f099", "hidden": false, "targetId": "a0d8-07a8-a2da-d9c2", "type": "rule"}],
+        "modifiers": [{"field": "category", "type": "add", "value": "1e05-108a-dac8-f771"}]
+      },
+      {
+        "name": "Sanguinary Guard",
+        "id": "99eb-dfa5-aefe-1856",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 1,
+        "targetId": "9518-277d-9de9-e898",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "Encarmine Fury", "id": "42c0-731f-1622-64ca", "hidden": false, "targetId": "a0d8-07a8-a2da-d9c2", "type": "rule"}],
+        "modifiers": [{"field": "category", "type": "add", "value": "1e05-108a-dac8-f771"}]
+      },
+      {
+        "name": "Lemartes",
+        "id": "d028-adeb-7ab8-b695",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 1,
+        "targetId": "2a43-b674-a817-f4a0",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "Encarmine Fury", "id": "53b9-065d-4b82-ac39", "hidden": false, "targetId": "a0d8-07a8-a2da-d9c2", "type": "rule"}],
+        "modifiers": [{"field": "category", "type": "add", "value": "1e05-108a-dac8-f771"}]
+      },
+      {
+        "name": "Sanguinary Priest",
+        "id": "c08f-6229-2e12-6cd4",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 1,
+        "targetId": "203c-e38d-7755-edc6",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "Encarmine Fury", "id": "f3ae-5404-5f9f-85d4", "hidden": false, "targetId": "a0d8-07a8-a2da-d9c2", "type": "rule"}],
+        "modifiers": [{"field": "category", "type": "add", "value": "1e05-108a-dac8-f771"}]
+      },
+      {
+        "name": "The Sanguinor",
+        "id": "be6b-0268-2edd-f919",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 1,
+        "targetId": "c7ad-0cb3-d747-c44a",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "Encarmine Fury", "id": "dcca-3a1a-ee18-175a", "hidden": false, "targetId": "a0d8-07a8-a2da-d9c2", "type": "rule"}],
+        "modifiers": [{"field": "category", "type": "add", "value": "1e05-108a-dac8-f771"}]
+      },
+      {
+        "name": "Legion Destroyer Assault Squad",
+        "id": "fed0-c425-4153-14c4",
+        "hidden": false,
+        "import": true,
+        "targetId": "2424-7054-7c49-d1bf",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "Encarmine Fury", "id": "3a8e-b172-7da7-382d", "hidden": false, "targetId": "a0d8-07a8-a2da-d9c2", "type": "rule"}],
+        "modifiers": [{"field": "category", "type": "add", "value": "1e05-108a-dac8-f771"}]
+      },
+      {
+        "name": "Legion Mortalis Destroyer Squad",
+        "id": "16b1-bd55-047a-c8bc",
+        "hidden": false,
+        "import": true,
+        "targetId": "cc74-ab89-b43b-1545",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "Encarmine Fury", "id": "50e0-126f-c710-8796", "hidden": false, "targetId": "a0d8-07a8-a2da-d9c2", "type": "rule"}],
+        "modifiers": [{"field": "category", "type": "add", "value": "1e05-108a-dac8-f771"}]
+      },
+      {
+        "name": "Legion Tactical Squad",
+        "id": "cd7e-5ad8-ef95-fb9b",
+        "hidden": false,
+        "import": true,
+        "targetId": "4e82-b9c9-3689-9036",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "Encarmine Fury", "id": "7357-48ac-6708-c833", "hidden": false, "targetId": "a0d8-07a8-a2da-d9c2", "type": "rule"}],
+        "modifiers": [{"field": "category", "type": "add", "value": "1e05-108a-dac8-f771"}]
+      },
+      {
+        "name": "Legion Veteran Squad",
+        "id": "2cf1-58fe-0cc0-9039",
+        "hidden": false,
+        "import": true,
+        "targetId": "5786-6ff1-924c-3185",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "Encarmine Fury", "id": "c34d-3bdd-b474-7177", "hidden": false, "targetId": "a0d8-07a8-a2da-d9c2", "type": "rule"}],
+        "modifiers": [{"field": "category", "type": "add", "value": "1e05-108a-dac8-f771"}]
       }
     ],
-    "infoLinks": [{"name": "Encarmine Fury", "id": "556a-25d8-afb4-23f9", "hidden": false, "targetId": "a0d8-07a8-a2da-d9c2", "type": "rule"}]
+    "infoLinks": [{"name": "Encarmine Fury", "id": "556a-25d8-afb4-23f9", "hidden": false, "targetId": "a0d8-07a8-a2da-d9c2", "type": "rule"}],
+    "sharedAssociations": [
+      {
+        "name": "Leading",
+        "id": "b0d1-8cef-2f62-dd27",
+        "action": "group",
+        "childId": "unit",
+        "childName": "unit",
+        "comment": "BA Infantry",
+        "includeChildSelections": true,
+        "max": 1,
+        "min": 0,
+        "scope": "force",
+        "conditionGroups": [
+          {
+            "type": "or",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditionGroups": [
+                      {
+                        "type": "and",
+                        "conditions": [
+                          {
+                            "childId": "d6a9-1be6-c8a3-e9b6",
+                            "childName": "Legion Veteran Squad",
+                            "field": "selections",
+                            "scope": "self",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "any",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "queryFromSelf": false,
+                            "scope": "dda2-bb0a-215e-ad9c",
+                            "shared": true,
+                            "type": "lessThan",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ],
+                    "conditions": [
+                      {
+                        "childId": "28f3-f59a-e75f-510c",
+                        "childName": "Command Squad",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "5133-251f-b042-6d44",
+                        "childName": "Despoiler Squad",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "5f4c-d1f8-6bb3-1f27",
+                        "childName": "Rapier Squad",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "b4a7-5083-fe94-4d24",
+                        "childName": "Reconnaissance",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "c680-e891-e1f7-4732",
+                        "childName": "Tactical Squad",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "conditions": [
+                  {
+                    "childId": "dda2-bb0a-215e-ad9c",
+                    "childName": "Jump Pack",
+                    "field": "selections",
+                    "queryFromSelf": true,
+                    "scope": "self",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "2a50-a99f-35d3-d8de",
+                    "childName": "Heavy",
+                    "field": "selections",
+                    "queryFromSelf": true,
+                    "scope": "self",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "type": "and",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditionGroups": [
+                      {
+                        "type": "and",
+                        "conditions": [
+                          {
+                            "childId": "d6a9-1be6-c8a3-e9b6",
+                            "childName": "Legion Veteran Squad",
+                            "field": "selections",
+                            "scope": "self",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "any",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "queryFromSelf": false,
+                            "scope": "dda2-bb0a-215e-ad9c",
+                            "shared": true,
+                            "type": "atLeast",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ],
+                    "conditions": [{"childId": "be0c-b314-cf10-1d92", "childName": "Assault Squad", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1}]
+                  }
+                ],
+                "conditions": [
+                  {
+                    "childId": "dda2-bb0a-215e-ad9c",
+                    "childName": "Jump Pack",
+                    "field": "selections",
+                    "queryFromSelf": true,
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "f097-668f-495a-4a89",
+                    "childName": "Breacher Squad",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "dda2-bb0a-215e-ad9c",
+                    "childName": "Jump Pack",
+                    "field": "selections",
+                    "queryFromSelf": true,
+                    "scope": "self",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "2a50-a99f-35d3-d8de",
+                    "childName": "Heavy",
+                    "field": "selections",
+                    "queryFromSelf": true,
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Leading",
+        "id": "2271-0a00-a470-ead4",
+        "action": "group",
+        "childId": "unit",
+        "childName": "unit",
+        "comment": "BA Cat. Terminator",
+        "includeChildSelections": true,
+        "max": 1,
+        "min": 0,
+        "scope": "force",
+        "conditionGroups": [
+          {
+            "type": "or",
+            "conditions": [
+              {
+                "childId": "488a-df00-2a62-ae8a",
+                "childName": "Terminator Cataphractii Squad",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "self",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
+              },
+              {
+                "childId": "dec0-dde8-3e28-d021",
+                "childName": "Cataphractii Command Squad",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "self",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Leading",
+        "id": "d2ae-1cc3-fa2e-1fbb",
+        "action": "group",
+        "childId": "unit",
+        "childName": "unit",
+        "comment": "BA Tart. Terminator",
+        "includeChildSelections": true,
+        "max": 1,
+        "min": 0,
+        "scope": "force",
+        "conditionGroups": [
+          {
+            "type": "or",
+            "conditions": [
+              {
+                "childId": "428d-d172-90bb-3c2f",
+                "childName": "Terminator Tartaros Squad",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "self",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
+              },
+              {
+                "childId": "6768-5209-9819-0d2e",
+                "childName": "Tartaros Command Squad",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "self",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Support",
+        "id": "c5d1-ed3a-4463-bdc2",
+        "action": "group",
+        "childId": "unit",
+        "childName": "unit",
+        "comment": "BA Infantry",
+        "includeChildSelections": true,
+        "max": 1,
+        "min": 0,
+        "scope": "force",
+        "conditionGroups": [
+          {
+            "type": "or",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditionGroups": [
+                      {
+                        "type": "and",
+                        "conditions": [
+                          {
+                            "childId": "d6a9-1be6-c8a3-e9b6",
+                            "childName": "Legion Veteran Squad",
+                            "field": "selections",
+                            "scope": "self",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "any",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "queryFromSelf": false,
+                            "scope": "dda2-bb0a-215e-ad9c",
+                            "shared": true,
+                            "type": "lessThan",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ],
+                    "conditions": [
+                      {
+                        "childId": "28f3-f59a-e75f-510c",
+                        "childName": "Command Squad",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "5133-251f-b042-6d44",
+                        "childName": "Despoiler Squad",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "5f4c-d1f8-6bb3-1f27",
+                        "childName": "Rapier Squad",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "b4a7-5083-fe94-4d24",
+                        "childName": "Reconnaissance",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "c680-e891-e1f7-4732",
+                        "childName": "Tactical Squad",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "conditions": [
+                  {
+                    "childId": "dda2-bb0a-215e-ad9c",
+                    "childName": "Jump Pack",
+                    "field": "selections",
+                    "queryFromSelf": true,
+                    "scope": "self",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "2a50-a99f-35d3-d8de",
+                    "childName": "Heavy",
+                    "field": "selections",
+                    "queryFromSelf": true,
+                    "scope": "self",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "type": "and",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditionGroups": [
+                      {
+                        "type": "and",
+                        "conditions": [
+                          {
+                            "childId": "d6a9-1be6-c8a3-e9b6",
+                            "childName": "Legion Veteran Squad",
+                            "field": "selections",
+                            "scope": "self",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "any",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "queryFromSelf": false,
+                            "scope": "dda2-bb0a-215e-ad9c",
+                            "shared": true,
+                            "type": "atLeast",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ],
+                    "conditions": [{"childId": "be0c-b314-cf10-1d92", "childName": "Assault Squad", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1}]
+                  }
+                ],
+                "conditions": [
+                  {
+                    "childId": "dda2-bb0a-215e-ad9c",
+                    "childName": "Jump Pack",
+                    "field": "selections",
+                    "queryFromSelf": true,
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "f097-668f-495a-4a89",
+                    "childName": "Breacher Squad",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "dda2-bb0a-215e-ad9c",
+                    "childName": "Jump Pack",
+                    "field": "selections",
+                    "queryFromSelf": true,
+                    "scope": "self",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "2a50-a99f-35d3-d8de",
+                    "childName": "Heavy",
+                    "field": "selections",
+                    "queryFromSelf": true,
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Leading",
+        "id": "5cd4-7ffc-35e1-35d7",
+        "action": "group",
+        "childId": "unit",
+        "childName": "unit",
+        "comment": "BA Bitter Duty",
+        "includeChildSelections": true,
+        "max": 1,
+        "min": 0,
+        "scope": "force",
+        "conditionGroups": [
+          {
+            "type": "or",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditionGroups": [
+                      {
+                        "type": "and",
+                        "conditions": [
+                          {
+                            "childId": "c17e-2fac-7209-435d",
+                            "childName": "Death Company Intercessors",
+                            "field": "selections",
+                            "scope": "self",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "dda2-bb0a-215e-ad9c",
+                            "childName": "Jump Pack",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "queryFromSelf": false,
+                            "scope": "self",
+                            "shared": true,
+                            "type": "lessThan",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ],
+                    "conditions": [
+                      {
+                        "childId": "eb07-9677-d143-75fc",
+                        "childName": "Mortalis Destroyer Squad",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "conditions": [
+                  {
+                    "childId": "dda2-bb0a-215e-ad9c",
+                    "childName": "Jump Pack",
+                    "field": "selections",
+                    "queryFromSelf": true,
+                    "scope": "self",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "2a50-a99f-35d3-d8de",
+                    "childName": "Heavy",
+                    "field": "selections",
+                    "queryFromSelf": true,
+                    "scope": "self",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "type": "and",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditionGroups": [
+                      {
+                        "type": "and",
+                        "conditions": [
+                          {
+                            "childId": "c17e-2fac-7209-435d",
+                            "childName": "Death Company Intercessors",
+                            "field": "selections",
+                            "scope": "self",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "dda2-bb0a-215e-ad9c",
+                            "childName": "Jump Pack",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "queryFromSelf": false,
+                            "scope": "self",
+                            "shared": true,
+                            "type": "atLeast",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ],
+                    "conditions": [
+                      {
+                        "childId": "c84b-11f9-503e-3a04",
+                        "childName": "Destroyer Assault Squad",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "conditions": [
+                  {
+                    "childId": "dda2-bb0a-215e-ad9c",
+                    "childName": "Jump Pack",
+                    "field": "selections",
+                    "queryFromSelf": true,
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Leading",
+        "id": "dc78-d723-df1f-0e54",
+        "action": "group",
+        "childId": "unit",
+        "childName": "unit",
+        "comment": "Dante",
+        "includeChildSelections": true,
+        "max": 1,
+        "min": 0,
+        "scope": "force",
+        "conditionGroups": [
+          {
+            "type": "or",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "d6a9-1be6-c8a3-e9b6",
+                    "childName": "Legion Veteran Squad",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "dda2-bb0a-215e-ad9c",
+                    "childName": "Jump Pack",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ],
+            "conditions": [
+              {"childId": "be0c-b314-cf10-1d92", "childName": "Assault Squad", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1},
+              {"childId": "4b45-8a2a-c025-6eb8", "childName": "Sanguinary Guard", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1}
+            ]
+          }
+        ]
+      }
+    ],
+    "sharedSelectionEntries": [
+      {
+        "name": "Astorath",
+        "id": "5c3c-fd4f-bcc1-0ada",
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "associationLinks": [{"name": "Leading", "id": "b785-86af-3155-9da8", "hidden": false, "import": true, "targetId": "5cd4-7ffc-35e1-35d7", "type": "association"}],
+        "categoryLinks": [
+          {"name": "Epic Hero", "id": "d5c2-1317-1679-129c", "hidden": false, "primary": true, "targetId": "4f3a-f0f7-6647-348d"},
+          {"name": "Character", "id": "1d58-8fb8-bd3c-1308", "hidden": false, "primary": false, "targetId": "9cfd-1c32-585f-7d5c"},
+          {"name": "Infantry", "id": "1431-36ef-e2fb-835f", "hidden": false, "primary": false, "targetId": "cf47-a0d7-7207-29dc"},
+          {"name": "Fly", "id": "8dfc-65cb-943d-208c", "hidden": false, "primary": false, "targetId": "c619-2086-bbcf-69c9"},
+          {"name": "Explosives", "id": "c456-191c-efd1-30bb", "hidden": false, "primary": false, "targetId": "e33d-891d-33aa-e9bf"},
+          {"name": "Bitter Duty", "id": "ffd4-8d2c-9bb3-f585", "hidden": false, "primary": false, "targetId": "c9fe-cde9-4e5e-8f17"},
+          {"name": "Faction: Blood Angels", "id": "5d77-a83f-f95c-6a8f", "hidden": false, "primary": false, "targetId": "1e05-108a-dac8-f771"},
+          {"name": "Astorath", "id": "9084-c1a5-df9f-676c", "hidden": false, "primary": false, "targetId": "b6d4-8ec7-c03e-6947"},
+          {"name": "Loyalist", "id": "d3c9-9430-2f4c-8350", "hidden": false, "primary": false, "targetId": "7503-7430-7183-7162"},
+          {"name": "Jump Pack", "id": "7f0f-c648-cbea-c16a", "hidden": false, "primary": false, "targetId": "dda2-bb0a-215e-ad9c"}
+        ],
+        "constraints": [{"id": "67d9-2cfd-e672-0654", "field": "selections", "scope": "roster", "shared": true, "type": "max", "value": 1}],
+        "costs": [
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 90},
+          {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+          {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+          {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+          {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+          {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+          {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+          {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+          {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
+          {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
+        ],
+        "entryLinks": [{"name": "Warlord", "id": "1bb2-404f-3dda-21b3", "hidden": false, "import": true, "sortIndex": 1, "targetId": "5d38-e929-b805-882f", "type": "selectionEntry"}],
+        "infoLinks": [
+          {"name": "Leader", "id": "1af5-5d34-b2fd-2165", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
+          {"name": "Deep Strike", "id": "c5bf-ac1e-21c6-b4d6", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
+          {"name": "Encarmine Fury", "id": "3783-c537-a0bb-495b", "hidden": false, "targetId": "a0d8-07a8-a2da-d9c2", "type": "rule"},
+          {
+            "name": "Hammer of Wrath (X)",
+            "id": "c3d1-ab95-e4ea-bae6",
+            "hidden": false,
+            "targetId": "8d4d-d408-cace-b71e",
+            "type": "profile",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "2"}, {"arg": "X", "field": "9b8f-694b-e5e-b573", "type": "replace", "value": "2"}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Astorath",
+            "id": "47f1-06d4-7b88-9149",
+            "hidden": false,
+            "typeId": "c547-1836-d8a-ff4f",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "M", "$text": "12\"", "typeId": "e703-ecb6-5ce7-aec1"},
+              {"name": "T", "$text": "5", "typeId": "d29d-cf75-fc2d-34a4"},
+              {"name": "Sv", "$text": "2+", "typeId": "450-a17e-9d5e-29da"},
+              {"name": "W", "$text": "5", "typeId": "750a-a2ec-90d3-21fe"},
+              {"name": "LD", "$text": "5+", "typeId": "58d2-b879-49c7-43bc"},
+              {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
+              {"name": "InSv", "$text": "4+", "typeId": "55a7-5b54-c60d-11dc"},
+              {"name": "Base", "$text": "40mm", "typeId": "nr-base-size"},
+              {"name": "Transport Space", "$text": "3", "typeId": "066b-99aa-fbd6-9a44"}
+            ]
+          },
+          {
+            "name": "Redeemer of the Lost",
+            "id": "ea17-55a9-135b-357d",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "In the Fight phase, when a model in this unit is destroyed, if this unit has not been selected to fight this phase, roll one D6, with +1 to that roll if that model was engaged with an enemy unit with a T greater than or equal to this unit's T:\n\n- On a 4+, do not remove that model from the battlefield. When this unit has fought, or at the end of the phase (whichever comes first), that model is removed from the battlefield.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Mass of Doom",
+            "id": "e6f4-1f4b-a843-b6d9",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "If this unit made a charge move this turn, this unit's melee attacks have [DEVASTATING WOUNDS:non-MONSTER/VEHICLE]",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Leader",
+            "id": "ce20-aa5e-6d48-e201",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "This model can be attached to the following unit: \n■ **Death Company marines [with Warhawk Jumpacks]** \n■ **Legion Mortalis Destroyer Squads**\n",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapons",
+            "id": "fbbf-a600-4e47-de6e",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Executioner's Axe",
+                "id": "b81c-5709-ecf0-9dd2",
+                "hidden": false,
+                "import": true,
+                "targetId": "b060-d55c-171b-c81c",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "7f3d-3827-9a97-4463", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "3e93-450b-bb8b-0429", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Baal Predator",
+        "id": "c1c8-208a-7b08-2d9a",
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "categoryLinks": [{"name": "HEAVY SUPPORT", "id": "181d-ae0a-7a58-2f06", "hidden": false, "primary": true, "targetId": "206d-ce5f-7228-edf5"}],
+        "constraints": [{"id": "499c-a7b0-537d-cdb3", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
+        "costs": [
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 135},
+          {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+          {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+          {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+          {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+          {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+          {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+          {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+          {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
+          {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
+        ],
+        "entryLinks": [
+          {
+            "name": "Legion Wargear",
+            "id": "36fa-7230-2dc6-487e",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "c9cb-1373-c8b7-96a1",
+            "type": "selectionEntryGroup"
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Deadly Demise",
+            "id": "376c-6532-7cc4-3a38",
+            "hidden": false,
+            "targetId": "b68a-5ded-65ac-98c",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "append", "value": "D3"}]
+          },
+          {
+            "name": "Damaged",
+            "id": "467a-dbe3-2200-5d78",
+            "hidden": false,
+            "targetId": "c68c-a968-354f-bb99",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "append", "value": "4"}]
+          },
+          {"name": "Encarmine Fury", "id": "62e6-90ae-143f-c9d9", "hidden": false, "targetId": "a0d8-07a8-a2da-d9c2", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Baal Predator",
+            "id": "1069-6b68-b58b-0874",
+            "hidden": false,
+            "typeId": "c547-1836-d8a-ff4f",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "M", "$text": "12\"", "typeId": "e703-ecb6-5ce7-aec1"},
+              {"name": "T", "$text": "10", "typeId": "d29d-cf75-fc2d-34a4"},
+              {"name": "Sv", "$text": "3+", "typeId": "450-a17e-9d5e-29da"},
+              {"name": "W", "$text": "11", "typeId": "750a-a2ec-90d3-21fe"},
+              {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
+              {"name": "OC", "$text": "3", "typeId": "bef7-942a-1a23-59f8"},
+              {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
+              {"name": "Base", "$text": "Frame", "typeId": "nr-base-size"},
+              {"name": "Transport Space", "$text": "-", "typeId": "066b-99aa-fbd6-9a44"}
+            ]
+          },
+          {
+            "name": "Overcharged Engines",
+            "id": "2f9d-ff7f-be3f-1639",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [{"name": "Description", "$text": "This unit can **re-roll advance** rolls.", "typeId": "9b8f-694b-e5e-b573"}]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapons",
+            "id": "4595-7c60-4cc6-812c",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Hunter-killer missile",
+                "id": "e5eb-ff04-7fa1-04bf",
+                "hidden": false,
+                "import": true,
+                "targetId": "3d70-e3a2-00b3-e128",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "2318-6460-8a40-be65", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "cc0b-f9ec-017e-8805", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              },
+              {
+                "name": "Combi-Bolter and Varients",
+                "id": "48bc-f52a-abd1-4b5e",
+                "hidden": false,
+                "import": true,
+                "targetId": "330d-3d98-7a61-c9db",
+                "type": "selectionEntryGroup",
+                "constraints": [
+                  {"id": "7c3d-9615-56c5-e75d", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "b49c-df21-bb6d-ae82", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "modifiers": [{"affects": "self.entries.recursive.profiles.Ranged Weapons", "field": "94d-8a98-cf90-183e", "type": "increment", "value": 1}]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "Sponson",
+                "id": "17f7-3b3a-86c8-c3cd",
+                "hidden": false,
+                "constraints": [
+                  {"id": "d5e4-c593-221e-e50f", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "7767-2962-0824-f9c7", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "entryLinks": [
+                  {
+                    "name": "Heavy Bolter and Varients",
+                    "id": "5839-a258-f288-ec33",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "572b-4242-17aa-7fd5",
+                    "type": "selectionEntryGroup"
+                  },
+                  {
+                    "name": "Heavy Flamer and Varients",
+                    "id": "8639-06eb-358d-4566",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "593a-3255-07bd-ee1d",
+                    "type": "selectionEntryGroup"
+                  }
+                ],
+                "modifiers": [{"affects": "self.entries.recursive.profiles.Ranged Weapons", "field": "94d-8a98-cf90-183e", "type": "increment", "value": 1}]
+              },
+              {
+                "name": "Turret",
+                "id": "0474-aa2a-551a-79f8",
+                "defaultSelectionEntryId": "0c89-3385-5e45-9031",
+                "hidden": false,
+                "constraints": [
+                  {"id": "fe0b-c79d-6049-bbec", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "0e02-c9ae-69e3-1c26", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "entryLinks": [
+                  {
+                    "name": "Flamerstorm Cannon and Varients",
+                    "id": "cfc3-f3fd-7356-52b4",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "3f95-c947-6a6b-89f2",
+                    "type": "selectionEntryGroup"
+                  },
+                  {
+                    "name": "Twin-Linked Iliastus Assault Cannon",
+                    "id": "0c89-3385-5e45-9031",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "1a5b-e063-6e80-8d57",
+                    "type": "selectionEntry"
+                  }
+                ],
+                "modifiers": [{"affects": "self.entries.recursive.profiles.Ranged Weapons", "field": "94d-8a98-cf90-183e", "type": "increment", "value": 1}]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Blood Angels Captain",
+        "id": "4b29-5029-7f23-f83c",
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "associationLinks": [{"name": "Leading", "id": "3acc-0b1c-8df0-adc0", "hidden": false, "import": true, "targetId": "b0d1-8cef-2f62-dd27", "type": "association"}],
+        "categoryLinks": [
+          {"name": "HQ", "id": "b740-faf2-22d3-9447", "hidden": false, "primary": true, "targetId": "0923-1d5c-17e3-3598"},
+          {"name": "Character", "id": "421b-1459-59b0-19fb", "hidden": false, "primary": false, "targetId": "9cfd-1c32-585f-7d5c"},
+          {"name": "Infantry", "id": "cebe-0822-1f3f-fb50", "hidden": false, "primary": false, "targetId": "cf47-a0d7-7207-29dc"},
+          {"name": "Explosives", "id": "73ef-9ffb-ca8f-bd34", "hidden": false, "primary": false, "targetId": "e33d-891d-33aa-e9bf"},
+          {"name": "Faction: Blood Angels", "id": "53ad-0dcc-9b97-e49e", "hidden": false, "primary": false, "targetId": "1e05-108a-dac8-f771"},
+          {"name": "Blood Angels Captain", "id": "d663-9748-2534-7346", "hidden": false, "primary": false, "targetId": "57ed-7fce-99c3-f736"}
+        ],
+        "constraints": [{"id": "9ac2-d752-4176-d0ba", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
+        "costs": [
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 90},
+          {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+          {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+          {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+          {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+          {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+          {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+          {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+          {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
+          {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
+        ],
+        "entryLinks": [
+          {"name": "Warlord", "id": "98fd-0f87-a76b-7f60", "hidden": false, "import": true, "sortIndex": 2, "targetId": "5d38-e929-b805-882f", "type": "selectionEntry"},
+          {
+            "name": "Legion Wargear",
+            "id": "09c9-b6f3-04cb-c5ab",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 3,
+            "targetId": "c9cb-1373-c8b7-96a1",
+            "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Warlord Traits",
+            "id": "ffe6-4f8f-248f-e587",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 2,
+            "targetId": "398f-b726-b5ef-c73e",
+            "type": "selectionEntryGroup"
+          }
+        ],
+        "infoLinks": [
+          {"name": "Leader", "id": "9cd6-8ac3-94ee-ee74", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
+          {"name": "Encarmine Fury", "id": "1673-f4da-5756-c87e", "hidden": false, "targetId": "a0d8-07a8-a2da-d9c2", "type": "rule"}
+        ],
+        "modifiers": [
+          {
+            "field": "9ac2-d752-4176-d0ba",
+            "type": "set",
+            "value": 2,
+            "conditions": [
+              {
+                "childId": "d62d-db22-4893-4bc0",
+                "childName": "1. Incursion (1000 Point limit)",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Blood Angels Captain",
+            "id": "9f39-ab12-bcdb-9136",
+            "hidden": false,
+            "typeId": "c547-1836-d8a-ff4f",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "M", "$text": "6\"", "typeId": "e703-ecb6-5ce7-aec1"},
+              {"name": "T", "$text": "5", "typeId": "d29d-cf75-fc2d-34a4"},
+              {"name": "Sv", "$text": "3+", "typeId": "450-a17e-9d5e-29da"},
+              {"name": "W", "$text": "5", "typeId": "750a-a2ec-90d3-21fe"},
+              {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
+              {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
+              {"name": "InSv", "$text": "4+", "typeId": "55a7-5b54-c60d-11dc"},
+              {"name": "Base", "$text": "40mm", "typeId": "nr-base-size"},
+              {"name": "Transport Space", "$text": "1", "typeId": "066b-99aa-fbd6-9a44"}
+            ]
+          },
+          {
+            "name": "Leader",
+            "id": "dadb-8ff0-5cf5-59c3",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "This model can be attached to the following units:\n\n■ **Legion Command Squads**\n■ **Legion Veteran Squads**\n■ **Legion Rapier Squads**\n■ **Legion Despoiler Squads**\n■ **Legion Reconissance Squad**\n■ **Legion Tactical Squad**\n",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapons",
+            "id": "08a5-62f3-2a0a-55c7",
+            "hidden": false,
+            "selectionEntryGroups": [
+              {
+                "name": "Pistol",
+                "id": "ba34-ff78-f746-f1a8",
+                "hidden": false,
+                "constraints": [
+                  {"id": "9529-cc26-11a5-0cef", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "2058-c192-9fda-8570", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "entryLinks": [
+                  {
+                    "name": "Bolt Pistol and Varients",
+                    "id": "7c44-9690-5643-c640",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "1b33-80a7-5b26-d74d",
+                    "type": "selectionEntryGroup"
+                  },
+                  {"name": "Inferno Pistol", "id": "f526-1888-533a-a790", "hidden": false, "import": true, "targetId": "3aae-4079-e9af-1688", "type": "selectionEntry"}
+                ]
+              },
+              {
+                "name": "Melee",
+                "id": "eecc-f8a2-776b-bc1e",
+                "hidden": false,
+                "constraints": [
+                  {"id": "b5ec-81b1-fcfa-603b", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "b8c1-2339-e26b-7cf4", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "entryLinks": [
+                  {
+                    "name": "Chainsword and Varients",
+                    "id": "47c2-62b4-8480-06e8",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "8192-b0fa-da73-a9f3",
+                    "type": "selectionEntryGroup"
+                  },
+                  {
+                    "name": "Power Weapons and Varients",
+                    "id": "9736-8f10-df23-9c54",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "1c03-4e66-0dfa-e670",
+                    "type": "selectionEntryGroup"
+                  },
+                  {
+                    "name": "Power Fists and Varients",
+                    "id": "f032-859d-8777-8c6f",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "daed-dbd8-dc82-b169",
+                    "type": "selectionEntryGroup"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Chief Librarian Mephiston",
+        "id": "b169-c1a4-7286-5de6",
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "categoryLinks": [
+          {"name": "Epic Hero", "id": "5aaf-8855-463a-d4e5", "hidden": false, "primary": true, "targetId": "4f3a-f0f7-6647-348d"},
+          {"name": "HQ", "id": "08d3-f589-4589-b697", "hidden": false, "primary": false, "targetId": "0923-1d5c-17e3-3598"},
+          {"name": "Character", "id": "6907-34e2-e97a-ed31", "hidden": false, "primary": false, "targetId": "9cfd-1c32-585f-7d5c"},
+          {"name": "Infantry", "id": "3459-51a2-b650-49ba", "hidden": false, "primary": false, "targetId": "cf47-a0d7-7207-29dc"},
+          {"name": "Explosives", "id": "b8dc-6d97-55c7-02cf", "hidden": false, "primary": false, "targetId": "e33d-891d-33aa-e9bf"},
+          {"name": "Psyker", "id": "f6e1-7b0d-a65d-d1c1", "hidden": false, "primary": false, "targetId": "13bf-2bee-3ae0-b414"},
+          {"name": "Faction: Blood Angels", "id": "6bf7-e36e-bccf-ab66", "hidden": false, "primary": false, "targetId": "1e05-108a-dac8-f771"},
+          {"name": "Chief Librarian Mephiston", "id": "47c7-3b74-0601-eab0", "hidden": false, "primary": false, "targetId": "3105-af05-8cc4-5fb0"},
+          {"name": "Loyalist", "id": "e399-7ce0-3fa4-1362", "hidden": false, "primary": false, "targetId": "7503-7430-7183-7162"}
+        ],
+        "constraints": [{"id": "65ef-20cf-6180-59d3", "field": "selections", "scope": "roster", "shared": true, "type": "max", "value": 1}],
+        "costs": [
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 175},
+          {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+          {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+          {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+          {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+          {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+          {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+          {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+          {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
+          {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
+        ],
+        "entryLinks": [
+          {"name": "Warlord", "id": "c041-ebfa-012f-4fca", "hidden": false, "import": true, "sortIndex": 1, "targetId": "5d38-e929-b805-882f", "type": "selectionEntry"},
+          {
+            "name": "Blood Lord",
+            "id": "a23a-9cbc-64be-c1e9",
+            "hidden": false,
+            "import": true,
+            "targetId": "7fe9-4b5e-5709-f883",
+            "type": "selectionEntry",
+            "constraints": [
+              {"id": "9ec9-2a41-d141-6d44", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "27f7-105c-52eb-ecf7", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ]
+          }
+        ],
+        "infoLinks": [
+          {"name": "Lone Operative", "id": "8e51-2d65-49f4-89b6", "hidden": false, "targetId": "a8a0-8fe7-898-e0f3", "type": "rule"},
+          {"name": "Fights First", "id": "2bb3-17cf-60ce-a56c", "hidden": false, "targetId": "24-c886-e8ba-5a89", "type": "rule"},
+          {
+            "name": "Feel No Pain",
+            "id": "4591-65dd-e199-980f",
+            "hidden": false,
+            "targetId": "9bf4-280f-bbe2-6fbb",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "append", "value": "5+"}]
+          },
+          {"name": "Exalted Librarian (Psyker Level 3)", "id": "ae88-4e06-3d10-7b2b", "hidden": false, "targetId": "d60c-c80d-2c57-6b27", "type": "profile"},
+          {"name": "Encarmine Fury", "id": "0f35-1600-3dff-2a8e", "hidden": false, "targetId": "a0d8-07a8-a2da-d9c2", "type": "rule"},
+          {"name": "Psyker", "id": "aa45-f228-fadb-1275", "hidden": false, "targetId": "f6a5-0223-cd27-f1f4", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Chief Librarian Mephiston",
+            "id": "93f7-633f-9852-7f62",
+            "hidden": false,
+            "typeId": "c547-1836-d8a-ff4f",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "M", "$text": "8\"", "typeId": "e703-ecb6-5ce7-aec1"},
+              {"name": "T", "$text": "6", "typeId": "d29d-cf75-fc2d-34a4"},
+              {"name": "Sv", "$text": "2+", "typeId": "450-a17e-9d5e-29da"},
+              {"name": "W", "$text": "6", "typeId": "750a-a2ec-90d3-21fe"},
+              {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
+              {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
+              {"name": "InSv", "$text": "4+", "typeId": "55a7-5b54-c60d-11dc"},
+              {"name": "Base", "$text": "", "typeId": "nr-base-size"},
+              {"name": "Transport Space", "$text": "", "typeId": "066b-99aa-fbd6-9a44"}
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapons",
+            "id": "bbbe-236a-2f76-c4b0",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Plasma Pistol and Varient",
+                "id": "1fb1-6665-f2e5-78ea",
+                "hidden": false,
+                "import": true,
+                "targetId": "2b1e-785e-e04f-18a1",
+                "type": "selectionEntryGroup",
+                "constraints": [
+                  {"id": "93b0-3588-3abf-c925", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "bfb6-a70d-6e8d-4aee", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              },
+              {
+                "name": "Vitarus",
+                "id": "f146-2a05-f789-02ba",
+                "hidden": false,
+                "import": true,
+                "targetId": "a058-417a-9e87-b0f9",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "0ed3-7cbd-450e-60fd", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "3ece-1cb2-22b2-5737", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Commander Dante",
+        "id": "6f42-2abe-8efe-95f9",
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "associationLinks": [{"name": "Leading", "id": "27cf-a814-a3cf-255d", "hidden": false, "import": true, "targetId": "dc78-d723-df1f-0e54", "type": "association"}],
+        "categoryLinks": [
+          {"name": "Epic Hero", "id": "001e-abbf-02e2-5b9e", "hidden": false, "primary": true, "targetId": "4f3a-f0f7-6647-348d"},
+          {"name": "HQ", "id": "e663-34cb-8f90-0cd9", "hidden": false, "primary": false, "targetId": "0923-1d5c-17e3-3598"},
+          {"name": "Character", "id": "a4f5-e5ba-4d8b-c8a9", "hidden": false, "primary": false, "targetId": "9cfd-1c32-585f-7d5c"},
+          {"name": "Infantry", "id": "c024-b4c6-4c29-0986", "hidden": false, "primary": false, "targetId": "cf47-a0d7-7207-29dc"},
+          {"name": "Fly", "id": "185c-f2b4-45e6-507f", "hidden": false, "primary": false, "targetId": "c619-2086-bbcf-69c9"},
+          {"name": "Jump Pack", "id": "40b8-157d-0f16-d826", "hidden": false, "primary": false, "targetId": "dda2-bb0a-215e-ad9c"},
+          {"name": "Explosives", "id": "2604-46cc-5d0c-0354", "hidden": false, "primary": false, "targetId": "e33d-891d-33aa-e9bf"},
+          {"name": "Faction: Blood Angels", "id": "7f85-257d-794c-562c", "hidden": false, "primary": false, "targetId": "1e05-108a-dac8-f771"},
+          {"name": "Commander Dante", "id": "a459-84f2-8f7e-0efc", "hidden": false, "primary": false, "targetId": "4e76-c8d5-169e-20e1"},
+          {"name": "Loyalist", "id": "fda7-ffc7-3779-1d25", "hidden": false, "primary": false, "targetId": "7503-7430-7183-7162"}
+        ],
+        "constraints": [{"id": "2077-522a-ed40-f0cb", "field": "selections", "scope": "roster", "shared": true, "type": "max", "value": 1}],
+        "costs": [
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 140},
+          {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+          {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+          {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+          {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+          {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+          {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+          {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+          {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
+          {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
+        ],
+        "entryLinks": [{"name": "Warlord", "id": "5262-b681-7a8c-a63b", "hidden": false, "import": true, "sortIndex": 1, "targetId": "5d38-e929-b805-882f", "type": "selectionEntry"}],
+        "infoLinks": [
+          {"name": "Leader", "id": "3db1-5eea-b8af-8926", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
+          {"name": "Deep Strike", "id": "35f7-2e60-2849-53d4", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
+          {"name": "Encarmine Fury", "id": "23cf-89ad-27fa-afa7", "hidden": false, "targetId": "a0d8-07a8-a2da-d9c2", "type": "rule"},
+          {
+            "name": "Hammer of Wrath (X)",
+            "id": "9514-986b-a69c-1a3b",
+            "hidden": false,
+            "targetId": "8d4d-d408-cace-b71e",
+            "type": "profile",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "2"}, {"arg": "X", "field": "9b8f-694b-e5e-b573", "type": "replace", "value": "2"}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Commander Dante",
+            "id": "aa71-01a7-a8ea-d62c",
+            "hidden": false,
+            "typeId": "c547-1836-d8a-ff4f",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "M", "$text": "12\"", "typeId": "e703-ecb6-5ce7-aec1"},
+              {"name": "T", "$text": "5", "typeId": "d29d-cf75-fc2d-34a4"},
+              {"name": "Sv", "$text": "2+", "typeId": "450-a17e-9d5e-29da"},
+              {"name": "W", "$text": "6", "typeId": "750a-a2ec-90d3-21fe"},
+              {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
+              {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
+              {"name": "InSv", "$text": "4+", "typeId": "55a7-5b54-c60d-11dc"},
+              {"name": "Base", "$text": "", "typeId": "nr-base-size"},
+              {"name": "Transport Space", "$text": "", "typeId": "066b-99aa-fbd6-9a44"}
+            ]
+          },
+          {
+            "name": "Death Mask of Sanguinius",
+            "id": "fa08-5cd1-f035-f624",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "At the start of the Fight phase, each enemy unit within 6\" of this model makes a battle-shock roll, with -1 to that battle-shock roll.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Lord Regent of the Imperium Nihilus",
+            "id": "babd-693f-f0cc-a17b",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Models in the same unit as this model can **advance** and charge in the same turn and **Encarmine Fury** is always active for the unit.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Leader",
+            "id": "053c-71e0-70ff-e050",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "This model can be attached to the following units:\n\n■ **Legion Assault Squads**\n■ **Sanguinary Guard**\n■ **Legion Veteran Squad [with Jump pack]**\n",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapons",
+            "id": "939e-4bd9-7b25-e0f0",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Perdition Pistol",
+                "id": "baa5-3e12-6722-e064",
+                "hidden": false,
+                "import": true,
+                "targetId": "2954-f0c1-ce8f-b797",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "8b0f-9d25-8e63-597f", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "6aad-1619-1076-50fa", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              },
+              {
+                "name": "Axe Mortalis",
+                "id": "7361-8e2c-23c4-7c0f",
+                "hidden": false,
+                "import": true,
+                "targetId": "b98c-13c2-97b4-535b",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "a471-9185-d25b-9c40", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "62e9-c15b-9ce5-25c9", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Death Company Captain",
+        "id": "93b1-afe1-e518-58fe",
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "associationLinks": [{"name": "Leading", "id": "1238-17a3-3ce7-9fe0", "hidden": false, "import": true, "targetId": "5cd4-7ffc-35e1-35d7", "type": "association"}],
+        "categoryLinks": [
+          {"name": "HQ", "id": "ec30-eac3-38ae-b1e5", "hidden": false, "primary": true, "targetId": "0923-1d5c-17e3-3598"},
+          {"name": "Character", "id": "1e32-bb4b-f3db-e227", "hidden": false, "primary": false, "targetId": "9cfd-1c32-585f-7d5c"},
+          {"name": "Infantry", "id": "027f-b3ce-59dc-aa00", "hidden": false, "primary": false, "targetId": "cf47-a0d7-7207-29dc"},
+          {"name": "Explosives", "id": "9e50-3bb3-0223-58b2", "hidden": false, "primary": false, "targetId": "e33d-891d-33aa-e9bf"},
+          {"name": "Bitter Duty", "id": "5ca2-77f2-2e85-b262", "hidden": false, "primary": false, "targetId": "c9fe-cde9-4e5e-8f17"},
+          {"name": "Faction: Blood Angels", "id": "f26b-20b6-4988-cf7e", "hidden": false, "primary": false, "targetId": "1e05-108a-dac8-f771"},
+          {"name": "Death Company Captain", "id": "774c-8705-27f9-c11c", "hidden": false, "primary": false, "targetId": "0dd7-b449-77cb-9c73"}
+        ],
+        "constraints": [{"id": "2276-2c65-a81c-8b2b", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
+        "costs": [
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 80},
+          {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+          {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+          {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+          {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+          {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+          {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+          {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+          {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
+          {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
+        ],
+        "entryLinks": [
+          {"name": "Warlord", "id": "357f-6bda-d751-8a41", "hidden": false, "import": true, "sortIndex": 1, "targetId": "5d38-e929-b805-882f", "type": "selectionEntry"},
+          {
+            "name": "Legion Wargear",
+            "id": "cfd0-f9fd-84a9-094e",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 3,
+            "targetId": "c9cb-1373-c8b7-96a1",
+            "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Warlord Traits",
+            "id": "227b-5b22-0ff7-967d",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 2,
+            "targetId": "398f-b726-b5ef-c73e",
+            "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Jump Pack",
+            "id": "cfb4-ea52-2b70-c841",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "6078-c360-71dd-9376",
+            "type": "selectionEntryGroup",
+            "constraints": [{"id": "5048-5e6e-aa7f-5955", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Feel No Pain",
+            "id": "4a22-882e-a46b-c0fd",
+            "hidden": false,
+            "targetId": "9bf4-280f-bbe2-6fbb",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "append", "value": "6+"}]
+          },
+          {"name": "Encarmine Fury", "id": "62ad-6564-4c70-5eae", "hidden": false, "targetId": "a0d8-07a8-a2da-d9c2", "type": "rule"}
+        ],
+        "modifiers": [{"affects": "group", "field": "add-info", "type": "add", "value": "08fb-4cb5-36fb-d638"}],
+        "profiles": [
+          {
+            "name": "Death Company Captain",
+            "id": "b141-568d-8a9b-8b5d",
+            "hidden": false,
+            "typeId": "c547-1836-d8a-ff4f",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "M", "$text": "6\"", "typeId": "e703-ecb6-5ce7-aec1"},
+              {"name": "T", "$text": "5", "typeId": "d29d-cf75-fc2d-34a4"},
+              {"name": "Sv", "$text": "3+", "typeId": "450-a17e-9d5e-29da"},
+              {"name": "W", "$text": "5", "typeId": "750a-a2ec-90d3-21fe"},
+              {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
+              {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
+              {"name": "InSv", "$text": "4+", "typeId": "55a7-5b54-c60d-11dc"},
+              {"name": "Base", "$text": "40mm", "typeId": "nr-base-size"},
+              {"name": "Transport Space", "$text": "1", "typeId": "066b-99aa-fbd6-9a44"}
+            ]
+          },
+          {
+            "name": "Leader",
+            "id": "5c57-655a-6dad-7cfc",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "This model can be attached to the following units:\n■ **Death Company Marines**\n\n■ **Legion Mortalis Destroyer Squad** [No Jump pack]\n■ **Legion Destroyer Assault Squad** [Jump Pack]",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Forlorn Hero",
+            "id": "693e-1bcb-1052-06d1",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [{"name": "Description", "$text": "This unit has Scouts 6\".", "typeId": "9b8f-694b-e5e-b573"}]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapons",
+            "id": "c05f-9c9b-7f01-0baf",
+            "hidden": false,
+            "selectionEntryGroups": [
+              {
+                "name": "Melee",
+                "id": "5c09-c087-fd69-e023",
+                "defaultSelectionEntryId": "none",
+                "hidden": false,
+                "constraints": [
+                  {"id": "4711-c07c-e8fb-9e37", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "287d-f170-fb3d-d24d", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "entryLinks": [
+                  {
+                    "name": "Chainsword and Varients",
+                    "id": "8a18-eebe-0511-1acf",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "8192-b0fa-da73-a9f3",
+                    "type": "selectionEntryGroup"
+                  },
+                  {
+                    "name": "Power Weapons and Varients",
+                    "id": "9cf5-8b9f-a386-6263",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "1c03-4e66-0dfa-e670",
+                    "type": "selectionEntryGroup"
+                  },
+                  {
+                    "name": "Power Fists and Varients",
+                    "id": "9c5a-335e-9411-5a0c",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "daed-dbd8-dc82-b169",
+                    "type": "selectionEntryGroup"
+                  }
+                ]
+              },
+              {
+                "name": "Pistol",
+                "id": "3327-950e-8e3f-3572",
+                "defaultSelectionEntryId": "none",
+                "hidden": false,
+                "constraints": [
+                  {"id": "3f99-4824-3606-bbae", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "909b-1f02-06ac-8c51", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "entryLinks": [
+                  {
+                    "name": "Bolt Pistol and Varients",
+                    "id": "36fe-c615-aaf3-0f55",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "1b33-80a7-5b26-d74d",
+                    "type": "selectionEntryGroup"
+                  },
+                  {"name": "Inferno Pistol", "id": "96a7-49de-5962-302d", "hidden": false, "import": true, "targetId": "3aae-4079-e9af-1688", "type": "selectionEntry"}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Death Company Dreadnought",
+        "id": "cc20-f050-c265-ffb3",
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "categoryLinks": [
+          {"name": "FAST ATTACKERS", "id": "a5fe-c959-c249-6fef", "hidden": false, "primary": true, "targetId": "7cde-854a-a8e3-4280"},
+          {"name": "Vehicle", "id": "90b3-5f49-d899-8e4d", "hidden": false, "primary": false, "targetId": "dbd4-63-af05-998"},
+          {"name": "Walker", "id": "f873-37fe-ae3a-6288", "hidden": false, "primary": false, "targetId": "6dda-e157-334d-e93a"},
+          {"name": "Dreadnought", "id": "9e12-2fba-da74-88b8", "hidden": false, "primary": false, "targetId": "32e1-b6b3-fa0e-806c"},
+          {"name": "Bitter Duty", "id": "fc89-52d7-985e-68dd", "hidden": false, "primary": false, "targetId": "c9fe-cde9-4e5e-8f17"},
+          {"name": "Faction: Blood Angels", "id": "f5da-3f17-17c1-e1b1", "hidden": false, "primary": false, "targetId": "1e05-108a-dac8-f771"},
+          {"name": "Death Company Dreadnought", "id": "18a3-aa09-a8b0-4ace", "hidden": false, "primary": false, "targetId": "d64b-6388-c5bc-bdfd"}
+        ],
+        "constraints": [{"id": "119f-c3e5-063b-f5c3", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
+        "costs": [
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 165},
+          {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+          {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+          {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+          {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+          {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+          {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+          {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+          {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
+          {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
+        ],
+        "entryLinks": [
+          {
+            "name": "Legion Wargear",
+            "id": "5c12-785f-d9af-ff16",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "c9cb-1373-c8b7-96a1",
+            "type": "selectionEntryGroup"
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Deadly Demise",
+            "id": "c15f-d659-e581-165b",
+            "hidden": false,
+            "targetId": "b68a-5ded-65ac-98c",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "append", "value": "D3"}]
+          },
+          {
+            "name": "Feel No Pain",
+            "id": "19a0-29a1-d3b9-c603",
+            "hidden": false,
+            "targetId": "9bf4-280f-bbe2-6fbb",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "append", "value": "6+"}]
+          },
+          {
+            "name": "Damaged",
+            "id": "30df-95a5-0044-5649",
+            "hidden": false,
+            "targetId": "c68c-a968-354f-bb99",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "append", "value": "4"}]
+          },
+          {"name": "Encarmine Fury", "id": "aab5-db0d-9c26-ee94", "hidden": false, "targetId": "a0d8-07a8-a2da-d9c2", "type": "rule"}
+        ],
+        "modifiers": [
+          {"affects": "self.entries.recursive.profiles.Ranged Weapons", "field": "94d-8a98-cf90-183e", "type": "increment", "value": 1},
+          {"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "95d1-95f-45b4-11d6", "type": "increment", "value": 1}
+        ],
+        "profiles": [
+          {
+            "name": "Death Company Dreadnought",
+            "id": "b65d-b50a-c0bf-cfdc",
+            "hidden": false,
+            "typeId": "c547-1836-d8a-ff4f",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "M", "$text": "10\"", "typeId": "e703-ecb6-5ce7-aec1"},
+              {"name": "T", "$text": "10", "typeId": "d29d-cf75-fc2d-34a4"},
+              {"name": "Sv", "$text": "2+", "typeId": "450-a17e-9d5e-29da"},
+              {"name": "W", "$text": "12", "typeId": "750a-a2ec-90d3-21fe"},
+              {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
+              {"name": "OC", "$text": "4", "typeId": "bef7-942a-1a23-59f8"},
+              {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
+              {"name": "Base", "$text": "", "typeId": "nr-base-size"},
+              {"name": "Transport Space", "$text": "", "typeId": "066b-99aa-fbd6-9a44"}
+            ]
+          },
+          {
+            "name": "Driven by Fury",
+            "id": "f750-2187-8c2d-3a42",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "In your opponent's Shooting phase, when an enemy unit has shot, if this unit was hit by those attacks, it can make a surge move of up to D6+1\".",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapons",
+            "id": "8114-2e8e-09ec-4554",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Icarus Ironhail Heavy Stubber",
+                "id": "00b0-437d-a28d-2925",
+                "hidden": false,
+                "import": true,
+                "targetId": "9f05-237b-d876-4903",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "83fb-f3ea-fb0d-df43", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "9397-2648-ef06-53d3", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "Melee",
+                "id": "dc72-e159-a6aa-13d3",
+                "hidden": false,
+                "constraints": [
+                  {"id": "3a41-b9cc-17c7-8817", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "b416-1006-de51-8504", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "entryLinks": [
+                  {"name": "Blood Fists", "id": "b40e-25bc-b0b9-beaa", "hidden": false, "import": true, "targetId": "bb12-420e-4974-0c13", "type": "selectionEntry"},
+                  {"name": "Blood Talons", "id": "9866-5254-ad97-7627", "hidden": false, "import": true, "targetId": "af31-1fd3-caeb-8a58", "type": "selectionEntry"}
+                ]
+              },
+              {
+                "name": "Ranged",
+                "id": "95b1-9e1c-6e6c-b59b",
+                "hidden": false,
+                "constraints": [
+                  {"id": "5fe5-014b-db96-a662", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "5161-f693-e78f-9bb3", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "entryLinks": [
+                  {
+                    "name": "Heavy Flamer and Varients",
+                    "id": "5774-27bf-6086-fc30",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "593a-3255-07bd-ee1d",
+                    "type": "selectionEntryGroup"
+                  },
+                  {
+                    "name": "Heavy Bolter and Varients",
+                    "id": "2981-5a22-0ca3-ebcb",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "572b-4242-17aa-7fd5",
+                    "type": "selectionEntryGroup"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Lemartes",
+        "id": "2a43-b674-a817-f4a0",
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "associationLinks": [{"name": "Leading", "id": "346f-5824-77bd-31b9", "hidden": false, "import": true, "targetId": "5cd4-7ffc-35e1-35d7", "type": "association"}],
+        "categoryLinks": [
+          {"name": "Epic Hero", "id": "53a1-5279-a080-a26c", "hidden": false, "primary": true, "targetId": "4f3a-f0f7-6647-348d"},
+          {"name": "HQ", "id": "5c2a-a162-7b80-7c6c", "hidden": false, "primary": false, "targetId": "0923-1d5c-17e3-3598"},
+          {"name": "Character", "id": "b847-f77b-2441-7832", "hidden": false, "primary": false, "targetId": "9cfd-1c32-585f-7d5c"},
+          {"name": "Infantry", "id": "68d6-721a-8ab4-a62e", "hidden": false, "primary": false, "targetId": "cf47-a0d7-7207-29dc"},
+          {"name": "Fly", "id": "ab96-e2ff-e62c-b701", "hidden": false, "primary": false, "targetId": "c619-2086-bbcf-69c9"},
+          {"name": "Jump Pack", "id": "aee7-cc25-879e-0088", "hidden": false, "primary": false, "targetId": "dda2-bb0a-215e-ad9c"},
+          {"name": "Explosives", "id": "f7a6-652a-a953-a0da", "hidden": false, "primary": false, "targetId": "e33d-891d-33aa-e9bf"},
+          {"name": "Bitter Duty", "id": "b759-1b45-b46e-98ef", "hidden": false, "primary": false, "targetId": "c9fe-cde9-4e5e-8f17"},
+          {"name": "Faction: Blood Angels", "id": "1a9f-70aa-00a5-1bfb", "hidden": false, "primary": false, "targetId": "1e05-108a-dac8-f771"},
+          {"name": "Lemartes", "id": "3e79-08b0-4e75-e5ec", "hidden": false, "primary": false, "targetId": "89b0-b7d1-f456-ef59"},
+          {"name": "Loyalist", "id": "e282-8bb7-06ba-4e39", "hidden": false, "primary": false, "targetId": "7503-7430-7183-7162"}
+        ],
+        "constraints": [{"id": "9cf3-fcaf-4744-5bdd", "field": "selections", "scope": "roster", "shared": true, "type": "max", "value": 1}],
+        "costs": [
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 110},
+          {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+          {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+          {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+          {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+          {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+          {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+          {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+          {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
+          {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
+        ],
+        "entryLinks": [{"name": "Warlord", "id": "882b-fac4-afcc-1e6e", "hidden": false, "import": true, "sortIndex": 1, "targetId": "5d38-e929-b805-882f", "type": "selectionEntry"}],
+        "infoLinks": [
+          {"name": "Leader", "id": "fcf7-b9c8-f64a-7f7e", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
+          {"name": "Deep Strike", "id": "7d4b-a6af-d124-f294", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
+          {
+            "name": "Feel No Pain",
+            "id": "e7e2-5fa7-b8ea-ebe1",
+            "hidden": false,
+            "targetId": "9bf4-280f-bbe2-6fbb",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "append",
+                "value": "6+",
+                "conditions": [{"childId": "any", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "atLeast", "value": 1}]
+              }
+            ]
+          },
+          {"name": "Encarmine Fury", "id": "0c9d-215d-3be2-5a91", "hidden": false, "targetId": "a0d8-07a8-a2da-d9c2", "type": "rule"},
+          {
+            "name": "Hammer of Wrath (X)",
+            "id": "3c43-b606-470d-3a16",
+            "hidden": false,
+            "targetId": "8d4d-d408-cace-b71e",
+            "type": "profile",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "2"}, {"arg": "X", "field": "9b8f-694b-e5e-b573", "type": "replace", "value": "2"}]
+          }
+        ],
+        "modifiers": [
+          {
+            "affects": "self.entries.group.recursive.profiles.Melee Weapons",
+            "field": "893f-9000-ccf7-648e",
+            "join": ", ",
+            "skipIfPresent": "Lethal Hits",
+            "type": "append",
+            "value": "Lethal Hits"
+          },
+          {
+            "affects": "self.entries.group.recursive.profiles.Melee Weapons",
+            "field": "893f-9000-ccf7-648e",
+            "join": ", ",
+            "skipIfPresent": "Lethal Hits",
+            "type": "append",
+            "value": "Lethal Hits",
+            "conditions": [{"childId": "any", "field": "associations", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Lemartes",
+            "id": "73ad-9374-3dad-c44a",
+            "hidden": false,
+            "typeId": "c547-1836-d8a-ff4f",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "M", "$text": "12\"", "typeId": "e703-ecb6-5ce7-aec1"},
+              {"name": "T", "$text": "5", "typeId": "d29d-cf75-fc2d-34a4"},
+              {"name": "Sv", "$text": "3+", "typeId": "450-a17e-9d5e-29da"},
+              {"name": "W", "$text": "5", "typeId": "750a-a2ec-90d3-21fe"},
+              {"name": "LD", "$text": "5+", "typeId": "58d2-b879-49c7-43bc"},
+              {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
+              {"name": "InSv", "$text": "4+", "typeId": "55a7-5b54-c60d-11dc"},
+              {"name": "Base", "$text": "", "typeId": "nr-base-size"},
+              {"name": "Transport Space", "$text": "2", "typeId": "066b-99aa-fbd6-9a44"}
+            ]
+          },
+          {
+            "name": "Guardian of the Lost",
+            "id": "3314-efd0-7bf5-6e55",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [{"name": "Description", "$text": "Attacks that target this unit have -1 D.", "typeId": "9b8f-694b-e5e-b573"}]
+          },
+          {
+            "name": "Fury Unbound",
+            "id": "394e-f2ca-9041-017a",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [{"name": "Description", "$text": "This unit's melee attacks have [LETHAL HITS].", "typeId": "9b8f-694b-e5e-b573"}]
+          },
+          {
+            "name": "Leader",
+            "id": "cfb5-a6e2-60ec-91a9",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "This model can be attached to the following unit:\n\n■ **Death Company Marines** [with Jump Packs]\n■ **Legion Destroyer Assault Squad**",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapons",
+            "id": "39bb-8b35-6ac0-230d",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Absolvor Bolt Pistol",
+                "id": "7d26-49a8-7508-8749",
+                "hidden": false,
+                "import": true,
+                "targetId": "ad64-22ea-60b3-5894",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "97b0-e593-f7f1-9834", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "da15-9bce-23b6-9a8a", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              },
+              {
+                "name": "Blood Crozius",
+                "id": "176f-731f-e926-e379",
+                "hidden": false,
+                "import": true,
+                "targetId": "021f-f387-827c-abfb",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "001e-cfe4-2c62-3231", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "dd23-5349-704a-462c", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Sanguinary Priest",
+        "id": "203c-e38d-7755-edc6",
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "associationLinks": [{"name": "Support", "id": "d4d0-8edf-e627-51da", "hidden": false, "import": true, "targetId": "23ee-f46c-f5b4-ef00", "type": "association"}],
+        "categoryLinks": [
+          {"name": "SUPPORT", "id": "d01b-cafd-ab23-f8df", "hidden": false, "primary": true, "targetId": "26d3-3828-6b9d-607e"},
+          {"name": "HQ", "id": "d91d-b956-fcb9-c6af", "hidden": false, "primary": false, "targetId": "0923-1d5c-17e3-3598"},
+          {"name": "Infantry", "id": "02b8-f87d-802a-ae36", "hidden": false, "primary": false, "targetId": "cf47-a0d7-7207-29dc"},
+          {"name": "Character", "id": "3ceb-f972-fa2f-03aa", "hidden": false, "primary": false, "targetId": "9cfd-1c32-585f-7d5c"},
+          {"name": "Explosives", "id": "cc2f-5cfa-1c17-367e", "hidden": false, "primary": false, "targetId": "e33d-891d-33aa-e9bf"},
+          {"name": "Faction: Blood Angels", "id": "4abb-0105-a0f3-6914", "hidden": false, "primary": false, "targetId": "1e05-108a-dac8-f771"},
+          {"name": "Sanguinary Priest", "id": "6508-bcee-668b-aa56", "hidden": false, "primary": false, "targetId": "2b76-bda3-5a1f-2899"},
+          {"name": "Loyalist", "id": "1e55-76dd-70c3-c210", "hidden": false, "primary": false, "targetId": "7503-7430-7183-7162"}
+        ],
+        "constraints": [{"id": "44d1-d0f1-4ce1-ffe9", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
+        "costs": [
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 60},
+          {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+          {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+          {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+          {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+          {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+          {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+          {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+          {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
+          {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
+        ],
+        "entryLinks": [
+          {"name": "Warlord", "id": "017d-6b3f-ed9e-4605", "hidden": false, "import": true, "sortIndex": 1, "targetId": "5d38-e929-b805-882f", "type": "selectionEntry"},
+          {
+            "name": "Warlord Traits",
+            "id": "45da-b60c-66cc-953e",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "398f-b726-b5ef-c73e",
+            "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Legion Wargear",
+            "id": "498f-2765-987e-a927",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 2,
+            "targetId": "c9cb-1373-c8b7-96a1",
+            "type": "selectionEntryGroup"
+          }
+        ],
+        "infoLinks": [
+          {"name": "Support", "id": "49a7-9143-dbeb-48ca", "hidden": false, "targetId": "3342-2180-9c5d-925f", "type": "rule"},
+          {"name": "Encarmine Fury", "id": "8be5-63c6-452c-3a81", "hidden": false, "targetId": "a0d8-07a8-a2da-d9c2", "type": "rule"}
+        ],
+        "modifiers": [{"affects": "self.entries.group.recursive.profiles.Unit", "field": "d29d-cf75-fc2d-34a4", "type": "increment", "value": 1}],
+        "profiles": [
+          {
+            "name": "Sanguinary Priest",
+            "id": "089c-3604-06bf-3839",
+            "hidden": false,
+            "typeId": "c547-1836-d8a-ff4f",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "M", "$text": "6\"", "typeId": "e703-ecb6-5ce7-aec1"},
+              {"name": "T", "$text": "5", "typeId": "d29d-cf75-fc2d-34a4"},
+              {"name": "Sv", "$text": "3+", "typeId": "450-a17e-9d5e-29da"},
+              {"name": "W", "$text": "4", "typeId": "750a-a2ec-90d3-21fe"},
+              {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
+              {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
+              {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
+              {"name": "Base", "$text": "40mm", "typeId": "nr-base-size"},
+              {"name": "Transport Space", "$text": "1", "typeId": "066b-99aa-fbd6-9a44"}
+            ]
+          },
+          {
+            "name": "Narthecium",
+            "id": "ef47-107b-7863-361b",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [{"name": "Description", "$text": "(Once per turn, per unit) In your Command phase, this unit heals D3+1 wounds.", "typeId": "9b8f-694b-e5e-b573"}]
+          },
+          {
+            "name": "Blood Chalice",
+            "id": "802e-ab29-1e76-6d44",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [{"name": "Description", "$text": "This unit has +1 T.", "typeId": "9b8f-694b-e5e-b573"}]
+          },
+          {
+            "name": "Support",
+            "id": "efe1-57c3-56c1-dccd",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "This model can be attached to the following units: \nASSAULT INTERCESSOR SQUAD, BLADEGUARD VETERAN SQUAD, COMPANY HEROES, DESOLATION SQUAD, HELLBLASTER SQUAD, INFERNUS SQUAD, INTERCESSOR SQUAD, STERNGUARD VETERAN SQUAD\n",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapons",
+            "id": "7b33-be15-7fae-0b5c",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Chainsword and Varients",
+                "id": "322c-aa83-3333-8c56",
+                "hidden": false,
+                "import": true,
+                "targetId": "8192-b0fa-da73-a9f3",
+                "type": "selectionEntryGroup",
+                "constraints": [
+                  {"id": "4572-c056-69b1-2542", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "0611-fb76-df98-db88", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              },
+              {
+                "name": "Absolvor Bolt Pistol",
+                "id": "3089-74a7-225d-37a1",
+                "hidden": false,
+                "import": true,
+                "targetId": "ad64-22ea-60b3-5894",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "2b28-6030-ec0a-a9ec", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "1b02-0899-4917-b0cf", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "The Sanguinor",
+        "id": "c7ad-0cb3-d747-c44a",
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "categoryLinks": [
+          {"name": "Epic Hero", "id": "1310-19c0-5ec7-4b46", "hidden": false, "primary": true, "targetId": "4f3a-f0f7-6647-348d"},
+          {"name": "Infantry", "id": "5c7a-90f2-f844-48e5", "hidden": false, "primary": false, "targetId": "cf47-a0d7-7207-29dc"},
+          {"name": "Character", "id": "74ed-37da-1129-3ecc", "hidden": false, "primary": false, "targetId": "9cfd-1c32-585f-7d5c"},
+          {"name": "Fly", "id": "6cf5-d4cc-7035-e3dc", "hidden": false, "primary": false, "targetId": "c619-2086-bbcf-69c9"},
+          {"name": "Jump Pack", "id": "a165-4f7c-8b57-002f", "hidden": false, "primary": false, "targetId": "dda2-bb0a-215e-ad9c"},
+          {"name": "HQ", "id": "55d8-dcca-c155-292b", "hidden": false, "primary": false, "targetId": "0923-1d5c-17e3-3598"},
+          {"name": "Faction: Blood Angels", "id": "0c70-a1fd-53ba-a159", "hidden": false, "primary": false, "targetId": "1e05-108a-dac8-f771"},
+          {"name": "The Sanguinor", "id": "2755-1302-47ed-c6b2", "hidden": false, "primary": false, "targetId": "ee55-b7a4-2228-1bd6"},
+          {"name": "Loyalist", "id": "0ab7-149b-08db-8efa", "hidden": false, "primary": false, "targetId": "7503-7430-7183-7162"}
+        ],
+        "constraints": [{"id": "00f7-ced2-e02b-bd50", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+        "costs": [
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 120},
+          {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+          {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+          {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+          {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+          {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+          {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+          {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+          {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
+          {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
+        ],
+        "entryLinks": [
+          {"name": "Warlord", "id": "1e9e-47f6-6b20-c627", "hidden": false, "import": true, "sortIndex": 1, "targetId": "5d38-e929-b805-882f", "type": "selectionEntry"},
+          {
+            "name": "Warlord Traits",
+            "id": "0ec4-4071-d159-ebbc",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "398f-b726-b5ef-c73e",
+            "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Legion Wargear",
+            "id": "6be5-d7df-0849-b3ff",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 2,
+            "targetId": "c9cb-1373-c8b7-96a1",
+            "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Encarmine Broadsword",
+            "id": "7d01-15a8-ed40-11e4",
+            "hidden": false,
+            "import": true,
+            "targetId": "a781-bbaf-e6fe-b637",
+            "type": "selectionEntry",
+            "constraints": [
+              {"id": "9c3a-2fcb-53a0-026e", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "0304-96ce-a90c-3966", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ]
+          }
+        ],
+        "infoLinks": [
+          {"name": "Lone Operative", "id": "1f20-6d1b-495a-cdc7", "hidden": false, "targetId": "a8a0-8fe7-898-e0f3", "type": "rule"},
+          {"name": "Deep Strike", "id": "23bc-ca9a-8ef0-7c5b", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
+          {"name": "Fights First", "id": "f8c3-4592-73ed-313e", "hidden": false, "targetId": "24-c886-e8ba-5a89", "type": "rule"},
+          {"name": "Encarmine Fury", "id": "c5ff-68a9-b601-52f6", "hidden": false, "targetId": "a0d8-07a8-a2da-d9c2", "type": "rule"},
+          {
+            "name": "Hammer of Wrath (X)",
+            "id": "4a96-39bd-91af-afcc",
+            "hidden": false,
+            "targetId": "8d4d-d408-cace-b71e",
+            "type": "profile",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "2"}, {"arg": "X", "field": "9b8f-694b-e5e-b573", "type": "replace", "value": "2"}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "The Sanguinor",
+            "id": "fd6f-cbfe-aa99-2aeb",
+            "hidden": false,
+            "typeId": "c547-1836-d8a-ff4f",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "M", "$text": "12\"", "typeId": "e703-ecb6-5ce7-aec1"},
+              {"name": "T", "$text": "5", "typeId": "d29d-cf75-fc2d-34a4"},
+              {"name": "Sv", "$text": "2+", "typeId": "450-a17e-9d5e-29da"},
+              {"name": "W", "$text": "7", "typeId": "750a-a2ec-90d3-21fe"},
+              {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
+              {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
+              {"name": "InSv", "$text": "4+", "typeId": "55a7-5b54-c60d-11dc"},
+              {"name": "Base", "$text": "", "typeId": "nr-base-size"},
+              {"name": "Transport Space", "$text": "", "typeId": "066b-99aa-fbd6-9a44"}
+            ]
+          },
+          {
+            "name": "Aura of Fervour",
+            "id": "e813-10d6-dd53-a35e",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [{"name": "Description", "$text": "Friendly ADEPTUS ASTARTES units within 12\" of this model can re-roll leadership rolls.", "typeId": "9b8f-694b-e5e-b573"}]
+          },
+          {
+            "name": "Miraculous Savior",
+            "id": "fccf-c2d9-dd0a-c8b5",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "(Once per battle, per army) At the end of your opponent's Charge phase (excluding the first battle round), you can select one enemy unit that made a charge move this phase. This unit can make an ingress move and must be set up engaged with that enemy unit. That move does not prevent this unit from being eligible to move",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Death Company Intercessors",
+        "id": "a862-eac2-689b-c340",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "TROOPS", "id": "9433-a2e8-70ea-6867", "hidden": false, "primary": true, "targetId": "5a42-7fa6-5d70-ced1"},
+          {"name": "Infantry", "id": "088b-7a54-0215-834d", "hidden": false, "primary": false, "targetId": "cf47-a0d7-7207-29dc"},
+          {"name": "Explosives", "id": "978a-3810-e2b5-fa70", "hidden": false, "primary": false, "targetId": "e33d-891d-33aa-e9bf"},
+          {"name": "Bitter Duty", "id": "3bf4-e46f-df51-3eee", "hidden": false, "primary": false, "targetId": "c9fe-cde9-4e5e-8f17"},
+          {"name": "Faction: Blood Angels", "id": "f41b-11d8-9c35-52f9", "hidden": false, "primary": false, "targetId": "1e05-108a-dac8-f771"},
+          {"name": "Death Company Intercessors", "id": "d674-5047-8bb6-0ab9", "hidden": false, "primary": false, "targetId": "c17e-2fac-7209-435d"}
+        ],
+        "constraints": [
+          {"id": "e7aa-ff61-b3fb-07b6", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3},
+          {
+            "id": "3e1c-4732-9166-0abb",
+            "childId": "0923-1d5c-17e3-3598",
+            "childName": "HQ",
+            "field": "associations",
+            "scope": "self",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "deaf-12f0-8103-6335",
+            "childId": "26d3-3828-6b9d-607e",
+            "childName": "SUPPORT",
+            "field": "associations",
+            "scope": "self",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 75}],
+        "entryLinks": [
+          {
+            "name": "Jump Pack",
+            "id": "231b-ba9a-c893-8334",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "6078-c360-71dd-9376",
+            "type": "selectionEntryGroup",
+            "constraints": [{"id": "f279-3b95-5824-63fe", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Feel No Pain",
+            "id": "804a-9717-640d-05e5",
+            "hidden": false,
+            "targetId": "9bf4-280f-bbe2-6fbb",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "append", "value": "6+"}]
+          },
+          {"name": "Encarmine Fury", "id": "aa27-ed82-b0ba-6f15", "hidden": false, "targetId": "a0d8-07a8-a2da-d9c2", "type": "rule"}
+        ],
+        "modifiers": [
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "increment",
+            "value": 75,
+            "conditions": [
+              {
+                "id": "cda4-229a-c22a-31ab",
+                "childId": "model",
+                "childName": "model",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "self",
+                "shared": true,
+                "type": "atLeast",
+                "value": 6
+              }
+            ]
+          },
+          {"affects": "self.entries.recursive.profiles.Ranged Weapons", "field": "94d-8a98-cf90-183e", "type": "increment", "value": 1},
+          {"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "95d1-95f-45b4-11d6", "type": "increment", "value": 1}
+        ],
+        "selectionEntries": [
+          {
+            "name": "Death Company Intercessor Sergeant",
+            "id": "8ad0-95f6-ca90-3577",
+            "hidden": false,
+            "import": true,
+            "type": "model",
+            "categoryLinks": [{"name": "Sergeant", "id": "255a-97cf-fa2e-60c4", "hidden": false, "primary": false, "targetId": "1b89-2a11-284b-ccaa"}],
+            "constraints": [
+              {"id": "a690-9aa7-f7dd-ade6", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "79cd-54d2-8f50-b0a1", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
+            "entryLinks": [
+              {
+                "name": "Legion Wargear",
+                "id": "598b-b9fb-08c8-5e30",
+                "hidden": false,
+                "import": true,
+                "sortIndex": 1,
+                "targetId": "c9cb-1373-c8b7-96a1",
+                "type": "selectionEntryGroup"
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Death Company Intercessor Sergeant",
+                "id": "1db7-2475-9b5e-774b",
+                "hidden": false,
+                "typeId": "c547-1836-d8a-ff4f",
+                "typeName": "Unit",
+                "characteristics": [
+                  {"name": "M", "$text": "6\"", "typeId": "e703-ecb6-5ce7-aec1"},
+                  {"name": "T", "$text": "5", "typeId": "d29d-cf75-fc2d-34a4"},
+                  {"name": "Sv", "$text": "3+", "typeId": "450-a17e-9d5e-29da"},
+                  {"name": "W", "$text": "2", "typeId": "750a-a2ec-90d3-21fe"},
+                  {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
+                  {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
+                  {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
+                  {"name": "Base", "$text": "32mm", "typeId": "nr-base-size"},
+                  {"name": "Transport Space", "$text": "1", "typeId": "066b-99aa-fbd6-9a44"}
+                ]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "Weapon Options",
+                "id": "857d-968f-3fb9-1719",
+                "hidden": false,
+                "constraints": [
+                  {"id": "f762-8b72-cd67-960b", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "43e0-6bbc-28ae-2f61", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "selectionEntries": [
+                  {
+                    "name": "Melee and Pistol",
+                    "id": "f4ef-6e51-220a-f05a",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "selectionEntryGroups": [
+                      {
+                        "name": "Melee",
+                        "id": "e399-efa6-65ba-d213",
+                        "defaultSelectionEntryId": "none",
+                        "hidden": false,
+                        "constraints": [
+                          {"id": "eb33-d085-0cfc-1234", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                          {"id": "4cb6-2d3f-3866-2b63", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                        ],
+                        "entryLinks": [
+                          {
+                            "name": "Chainsword and Varients",
+                            "id": "c672-8a41-e16d-e99d",
+                            "hidden": false,
+                            "import": true,
+                            "targetId": "8192-b0fa-da73-a9f3",
+                            "type": "selectionEntryGroup"
+                          }
+                        ],
+                        "selectionEntryGroups": [
+                          {
+                            "name": "Special",
+                            "id": "7c0c-e77e-20d5-0b9f",
+                            "defaultSelectionEntryId": "none",
+                            "hidden": false,
+                            "constraints": [{"id": "453a-5fe1-664a-4522", "field": "selections", "includeChildSelections": true, "scope": "unit-self", "shared": true, "type": "max", "value": 0}],
+                            "entryLinks": [
+                              {
+                                "name": "Power Fists and Varients",
+                                "id": "74e6-8387-daf7-7bb3",
+                                "hidden": false,
+                                "import": true,
+                                "targetId": "daed-dbd8-dc82-b169",
+                                "type": "selectionEntryGroup"
+                              },
+                              {
+                                "name": "Power Weapons and Varients",
+                                "id": "9453-603f-c908-021e",
+                                "hidden": false,
+                                "import": true,
+                                "targetId": "1c03-4e66-0dfa-e670",
+                                "type": "selectionEntryGroup"
+                              },
+                              {
+                                "name": "Thunder Hammer and Varients",
+                                "id": "1278-8d63-9b74-0424",
+                                "hidden": false,
+                                "import": true,
+                                "targetId": "310d-3386-d97d-8d4c",
+                                "type": "selectionEntryGroup"
+                              }
+                            ],
+                            "modifiers": [
+                              {
+                                "field": "453a-5fe1-664a-4522",
+                                "type": "increment",
+                                "value": 1,
+                                "repeats": [
+                                  {
+                                    "childId": "model",
+                                    "childName": "model",
+                                    "field": "selections",
+                                    "includeChildSelections": true,
+                                    "repeats": 1,
+                                    "roundUp": false,
+                                    "scope": "unit-self",
+                                    "shared": true,
+                                    "value": 5
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "name": "Pistol",
+                        "id": "3085-d395-a28a-1ec9",
+                        "defaultSelectionEntryId": "none",
+                        "hidden": false,
+                        "constraints": [
+                          {"id": "2c40-065a-3f1c-d848", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                          {"id": "d259-d1f9-fe4a-93dc", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                        ],
+                        "entryLinks": [
+                          {
+                            "name": "Bolt Pistol and Varients",
+                            "id": "c6a9-27a3-7674-cd5b",
+                            "hidden": false,
+                            "import": true,
+                            "targetId": "1b33-80a7-5b26-d74d",
+                            "type": "selectionEntryGroup"
+                          }
+                        ],
+                        "selectionEntryGroups": [
+                          {
+                            "name": "Special",
+                            "id": "d0dd-f755-d36f-35e3",
+                            "defaultSelectionEntryId": "none",
+                            "hidden": false,
+                            "constraints": [{"id": "679e-575b-14ed-ab84", "field": "selections", "includeChildSelections": true, "scope": "unit-self", "shared": true, "type": "max", "value": 0}],
+                            "entryLinks": [
+                              {
+                                "name": "Plasma Pistol and Varient",
+                                "id": "f98d-a460-ee9b-59b6",
+                                "hidden": false,
+                                "import": true,
+                                "targetId": "2b1e-785e-e04f-18a1",
+                                "type": "selectionEntryGroup"
+                              },
+                              {
+                                "name": "Hand Flamer and Varients",
+                                "id": "a6f6-94c2-9461-327c",
+                                "hidden": false,
+                                "import": true,
+                                "targetId": "e3c5-fb8f-0723-fc93",
+                                "type": "selectionEntryGroup"
+                              }
+                            ],
+                            "modifiers": [
+                              {
+                                "field": "679e-575b-14ed-ab84",
+                                "type": "increment",
+                                "value": 1,
+                                "repeats": [
+                                  {
+                                    "childId": "model",
+                                    "childName": "model",
+                                    "field": "selections",
+                                    "includeChildSelections": true,
+                                    "repeats": 1,
+                                    "roundUp": false,
+                                    "scope": "unit-self",
+                                    "shared": true,
+                                    "value": 5
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Ranged and Bolt Pistol",
+                    "id": "9b43-14f1-6a75-0680",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "entryLinks": [
+                      {
+                        "name": "Bolt Pistol and Varients",
+                        "id": "c7a8-9ec9-d21f-8b3f",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "1b33-80a7-5b26-d74d",
+                        "type": "selectionEntryGroup",
+                        "constraints": [
+                          {"id": "d605-afb0-6b6c-69c0", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                          {"id": "9951-cae4-01e9-4f05", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                        ]
+                      }
+                    ],
+                    "selectionEntryGroups": [
+                      {
+                        "name": "Ranged",
+                        "id": "f508-4030-8fda-2760",
+                        "defaultSelectionEntryId": "none",
+                        "hidden": false,
+                        "constraints": [
+                          {"id": "dc36-b21f-724b-d5a2", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                          {"id": "052a-92b8-13bf-cee9", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                        ],
+                        "entryLinks": [
+                          {"name": "Bolter and Varients", "id": "7d39-bde9-a821-a0e8", "hidden": false, "import": true, "targetId": "ee24-06da-585c-4500", "type": "selectionEntryGroup"},
+                          {
+                            "name": "Grenade Laucher",
+                            "id": "9ba6-a521-d39c-2cc0",
+                            "hidden": false,
+                            "import": true,
+                            "targetId": "41d0-fa10-3c80-0497",
+                            "type": "selectionEntry",
+                            "constraints": [{"id": "88c8-5e7e-406a-4c95", "field": "selections", "includeChildSelections": true, "scope": "unit-self", "shared": true, "type": "max", "value": 0}],
+                            "modifiers": [
+                              {
+                                "field": "88c8-5e7e-406a-4c95",
+                                "type": "increment",
+                                "value": 1,
+                                "repeats": [
+                                  {
+                                    "childId": "model",
+                                    "childName": "model",
+                                    "field": "selections",
+                                    "includeChildSelections": true,
+                                    "repeats": 1,
+                                    "roundUp": false,
+                                    "scope": "unit-self",
+                                    "shared": true,
+                                    "value": 5
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Death Company Intercessors",
+            "id": "b35e-ca4e-2e30-a590",
+            "hidden": false,
+            "import": true,
+            "type": "model",
+            "constraints": [
+              {"id": "591d-9123-3ca3-bf48", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 9},
+              {"id": "b487-982a-ce02-3ab1", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 4}
+            ],
+            "profiles": [
+              {
+                "name": "Death Company Intercessors",
+                "id": "793c-0afa-a576-d4c7",
+                "hidden": false,
+                "typeId": "c547-1836-d8a-ff4f",
+                "typeName": "Unit",
+                "characteristics": [
+                  {"name": "M", "$text": "6\"", "typeId": "e703-ecb6-5ce7-aec1"},
+                  {"name": "T", "$text": "5", "typeId": "d29d-cf75-fc2d-34a4"},
+                  {"name": "Sv", "$text": "3+", "typeId": "450-a17e-9d5e-29da"},
+                  {"name": "W", "$text": "2", "typeId": "750a-a2ec-90d3-21fe"},
+                  {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
+                  {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
+                  {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
+                  {"name": "Base", "$text": "40mm", "typeId": "nr-base-size"},
+                  {"name": "Transport Space", "$text": "1", "typeId": "066b-99aa-fbd6-9a44"}
+                ]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "Weapon Options",
+                "id": "8670-ecbc-2155-3d40",
+                "hidden": false,
+                "constraints": [
+                  {"id": "19b1-8d62-f193-dc77", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "5b85-419a-68af-d1ba", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "selectionEntries": [
+                  {
+                    "name": "Melee and Pistol",
+                    "id": "3bba-6d63-e142-89de",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "selectionEntryGroups": [
+                      {
+                        "name": "Melee",
+                        "id": "1ef1-e068-0b00-14d1",
+                        "defaultSelectionEntryId": "none",
+                        "hidden": false,
+                        "constraints": [
+                          {"id": "68a2-a8a9-4eda-ad9f", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                          {"id": "0810-62ce-54dd-18eb", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                        ],
+                        "entryLinks": [
+                          {
+                            "name": "Chainsword and Varients",
+                            "id": "8ccd-04cf-5b84-805f",
+                            "hidden": false,
+                            "import": true,
+                            "targetId": "8192-b0fa-da73-a9f3",
+                            "type": "selectionEntryGroup"
+                          }
+                        ],
+                        "selectionEntryGroups": [
+                          {
+                            "name": "Special",
+                            "id": "26e7-581e-ee51-bb0c",
+                            "defaultSelectionEntryId": "none",
+                            "hidden": false,
+                            "constraints": [{"id": "f451-37d3-37aa-1a2c", "field": "selections", "includeChildSelections": true, "scope": "unit-self", "shared": true, "type": "max", "value": 0}],
+                            "entryLinks": [
+                              {
+                                "name": "Power Fists and Varients",
+                                "id": "f040-e3f9-7e28-3ec9",
+                                "hidden": false,
+                                "import": true,
+                                "targetId": "daed-dbd8-dc82-b169",
+                                "type": "selectionEntryGroup"
+                              },
+                              {
+                                "name": "Power Weapons and Varients",
+                                "id": "2f63-a7a4-0a97-3a18",
+                                "hidden": false,
+                                "import": true,
+                                "targetId": "1c03-4e66-0dfa-e670",
+                                "type": "selectionEntryGroup"
+                              },
+                              {
+                                "name": "Thunder Hammer and Varients",
+                                "id": "070c-e6ec-8ef0-4983",
+                                "hidden": false,
+                                "import": true,
+                                "targetId": "310d-3386-d97d-8d4c",
+                                "type": "selectionEntryGroup"
+                              }
+                            ],
+                            "modifiers": [
+                              {
+                                "field": "f451-37d3-37aa-1a2c",
+                                "type": "increment",
+                                "value": 1,
+                                "repeats": [
+                                  {
+                                    "childId": "model",
+                                    "childName": "model",
+                                    "field": "selections",
+                                    "includeChildSelections": true,
+                                    "repeats": 1,
+                                    "roundUp": false,
+                                    "scope": "unit-self",
+                                    "shared": true,
+                                    "value": 5
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "name": "Pistol",
+                        "id": "2f89-774a-0252-719c",
+                        "defaultSelectionEntryId": "none",
+                        "hidden": false,
+                        "constraints": [
+                          {"id": "6dfc-32bf-48c7-6d37", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                          {"id": "2cf4-dab9-01cf-abbe", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                        ],
+                        "entryLinks": [
+                          {
+                            "name": "Bolt Pistol and Varients",
+                            "id": "3404-3322-3e27-647f",
+                            "hidden": false,
+                            "import": true,
+                            "targetId": "1b33-80a7-5b26-d74d",
+                            "type": "selectionEntryGroup"
+                          }
+                        ],
+                        "selectionEntryGroups": [
+                          {
+                            "name": "Special",
+                            "id": "54eb-d518-ba29-6e55",
+                            "defaultSelectionEntryId": "none",
+                            "hidden": false,
+                            "constraints": [{"id": "f144-75bd-8bdd-865d", "field": "selections", "includeChildSelections": true, "scope": "unit-self", "shared": true, "type": "max", "value": 0}],
+                            "entryLinks": [
+                              {
+                                "name": "Plasma Pistol and Varient",
+                                "id": "9e4e-a8a8-1389-0405",
+                                "hidden": false,
+                                "import": true,
+                                "targetId": "2b1e-785e-e04f-18a1",
+                                "type": "selectionEntryGroup"
+                              },
+                              {
+                                "name": "Hand Flamer and Varients",
+                                "id": "0ccb-7e8a-104c-369e",
+                                "hidden": false,
+                                "import": true,
+                                "targetId": "e3c5-fb8f-0723-fc93",
+                                "type": "selectionEntryGroup"
+                              }
+                            ],
+                            "modifiers": [
+                              {
+                                "field": "f144-75bd-8bdd-865d",
+                                "type": "increment",
+                                "value": 1,
+                                "repeats": [
+                                  {
+                                    "childId": "model",
+                                    "childName": "model",
+                                    "field": "selections",
+                                    "includeChildSelections": true,
+                                    "repeats": 1,
+                                    "roundUp": false,
+                                    "scope": "unit-self",
+                                    "shared": true,
+                                    "value": 5
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Ranged and Bolt Pistol",
+                    "id": "f3f8-812f-ce8f-c077",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "entryLinks": [
+                      {
+                        "name": "Bolt Pistol and Varients",
+                        "id": "87d3-7f0d-341c-960d",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "1b33-80a7-5b26-d74d",
+                        "type": "selectionEntryGroup",
+                        "constraints": [
+                          {"id": "e474-d652-bfd8-5afb", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                          {"id": "1310-0414-a526-22bb", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                        ]
+                      }
+                    ],
+                    "selectionEntryGroups": [
+                      {
+                        "name": "Ranged",
+                        "id": "86c2-3fcf-082c-5031",
+                        "defaultSelectionEntryId": "none",
+                        "hidden": false,
+                        "constraints": [
+                          {"id": "4b17-fada-08ba-7483", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                          {"id": "f11b-9ddc-e48a-0848", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                        ],
+                        "entryLinks": [
+                          {"name": "Bolter and Varients", "id": "c617-f282-162e-a420", "hidden": false, "import": true, "targetId": "ee24-06da-585c-4500", "type": "selectionEntryGroup"},
+                          {
+                            "name": "Grenade Laucher",
+                            "id": "0d30-8cdf-6801-ca38",
+                            "hidden": false,
+                            "import": true,
+                            "targetId": "41d0-fa10-3c80-0497",
+                            "type": "selectionEntry",
+                            "constraints": [{"id": "4a31-f243-cdab-dc2b", "field": "selections", "includeChildSelections": true, "scope": "unit-self", "shared": true, "type": "max", "value": 0}],
+                            "modifiers": [
+                              {
+                                "field": "4a31-f243-cdab-dc2b",
+                                "type": "increment",
+                                "value": 1,
+                                "repeats": [
+                                  {
+                                    "childId": "model",
+                                    "childName": "model",
+                                    "field": "selections",
+                                    "includeChildSelections": true,
+                                    "repeats": 1,
+                                    "roundUp": false,
+                                    "scope": "unit-self",
+                                    "shared": true,
+                                    "value": 5
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Sanguinary Guard",
+        "id": "9518-277d-9de9-e898",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "ELITES", "id": "957e-9afd-bb0c-dd54", "hidden": false, "primary": true, "targetId": "a71a-4e72-fc7b-8ed2"},
+          {"name": "Infantry", "id": "1ea5-0799-85b4-7a5c", "hidden": false, "primary": false, "targetId": "cf47-a0d7-7207-29dc"},
+          {"name": "Fly", "id": "e781-533b-b6a5-3395", "hidden": false, "primary": false, "targetId": "c619-2086-bbcf-69c9"},
+          {"name": "Jump Pack", "id": "754b-3544-a3f6-d797", "hidden": false, "primary": false, "targetId": "dda2-bb0a-215e-ad9c"},
+          {"name": "Explosives", "id": "8f34-0e1a-a135-a5ff", "hidden": false, "primary": false, "targetId": "e33d-891d-33aa-e9bf"},
+          {"name": "Faction: Blood Angels", "id": "caa6-c63b-1abb-45c9", "hidden": false, "primary": false, "targetId": "1e05-108a-dac8-f771"},
+          {"name": "Sanguinary Guard", "id": "4af7-7603-ad70-652f", "hidden": false, "primary": false, "targetId": "4b45-8a2a-c025-6eb8"}
+        ],
+        "constraints": [
+          {"id": "5fae-80b8-50b0-ffd0", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3},
+          {
+            "id": "d8a2-c1cd-939b-0f4f",
+            "childId": "0923-1d5c-17e3-3598",
+            "childName": "HQ",
+            "field": "associations",
+            "scope": "self",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "dd39-e3f3-8b86-ee24",
+            "childId": "7dcd-7f61-69a7-0294",
+            "childName": "Support",
+            "field": "associations",
+            "scope": "self",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "costs": [
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 135},
+          {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+          {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+          {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+          {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+          {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+          {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+          {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+          {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
+          {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
+        ],
+        "infoLinks": [
+          {"name": "Deep Strike", "id": "c8d0-b809-bde8-068f", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
+          {"name": "Encarmine Fury", "id": "fb44-2270-40fa-885d", "hidden": false, "targetId": "a0d8-07a8-a2da-d9c2", "type": "rule"},
+          {
+            "name": "Hammer of Wrath (X)",
+            "id": "cef9-4d15-721d-0b6b",
+            "hidden": false,
+            "targetId": "8d4d-d408-cace-b71e",
+            "type": "profile",
+            "modifiers": [{"arg": "X", "field": "name", "type": "replace", "value": "2"}, {"arg": "X", "field": "9b8f-694b-e5e-b573", "type": "replace", "value": "2"}]
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "increment",
+            "value": 135,
+            "conditions": [
+              {
+                "childId": "model",
+                "childName": "model",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "self",
+                "shared": true,
+                "type": "greaterThan",
+                "value": 3
+              }
+            ]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Angelic Visage",
+            "id": "539c-3e8b-518d-0c9b",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [{"name": "Description", "$text": "Melee attacks that target this unit have -1 to hit rolls.", "typeId": "9b8f-694b-e5e-b573"}]
+          },
+          {
+            "name": "Heirs of Azkaellon",
+            "id": "a132-2014-8466-9611",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [{"name": "Description", "$text": "Attacks that target this unit with a S greater than this unit’s T have ‑1 to wound rolls.", "typeId": "9b8f-694b-e5e-b573"}]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Sanguinary Lord",
+            "id": "6762-5d97-1add-f5a1",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "type": "model",
+            "categoryLinks": [{"name": "Sergeant", "id": "198e-19be-a6f5-fec2", "hidden": false, "primary": false, "targetId": "1b89-2a11-284b-ccaa"}],
+            "constraints": [
+              {"id": "d387-b272-590b-c463", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "1797-714c-b86a-f750", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
+            "entryLinks": [
+              {
+                "name": "Legion Wargear",
+                "id": "209c-7eb0-449e-ff74",
+                "hidden": false,
+                "import": true,
+                "sortIndex": 1,
+                "targetId": "c9cb-1373-c8b7-96a1",
+                "type": "selectionEntryGroup"
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Sanguinary Lord",
+                "id": "3a6b-d3da-5563-3055",
+                "hidden": false,
+                "typeId": "c547-1836-d8a-ff4f",
+                "typeName": "Unit",
+                "characteristics": [
+                  {"name": "M", "$text": "12\"", "typeId": "e703-ecb6-5ce7-aec1"},
+                  {"name": "T", "$text": "5", "typeId": "d29d-cf75-fc2d-34a4"},
+                  {"name": "Sv", "$text": "2+", "typeId": "450-a17e-9d5e-29da"},
+                  {"name": "W", "$text": "3", "typeId": "750a-a2ec-90d3-21fe"},
+                  {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
+                  {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
+                  {"name": "InSv", "$text": "4+", "typeId": "55a7-5b54-c60d-11dc"},
+                  {"name": "Base", "$text": "40mm", "typeId": "nr-base-size"},
+                  {"name": "Transport Space", "$text": "2", "typeId": "066b-99aa-fbd6-9a44"}
+                ]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "Weapons",
+                "id": "b541-f189-6915-754e",
+                "hidden": false,
+                "selectionEntryGroups": [
+                  {
+                    "name": "Ranged",
+                    "id": "ae9a-c16e-1f54-db2c",
+                    "defaultSelectionEntryId": "a8ad-14e8-e172-8cbf",
+                    "hidden": false,
+                    "constraints": [
+                      {"id": "3aed-e849-83a8-5ea4", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "8b7e-4769-c45d-67a9", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ],
+                    "entryLinks": [
+                      {
+                        "name": "Inferno Pistol",
+                        "id": "e7f1-b521-25a2-79f4",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "3aae-4079-e9af-1688",
+                        "type": "selectionEntry",
+                        "constraints": [{"id": "8557-7779-3100-5d96", "field": "selections", "includeChildSelections": true, "scope": "unit-self", "shared": true, "type": "max", "value": 0}],
+                        "modifiers": [
+                          {
+                            "field": "8557-7779-3100-5d96",
+                            "type": "increment",
+                            "value": 1,
+                            "repeats": [
+                              {
+                                "childId": "model",
+                                "childName": "model",
+                                "field": "selections",
+                                "includeChildSelections": true,
+                                "repeats": 1,
+                                "roundUp": false,
+                                "scope": "unit-self",
+                                "shared": true,
+                                "value": 3
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {"name": "Angelus Boltgun", "id": "a8ad-14e8-e172-8cbf", "hidden": false, "import": true, "targetId": "3312-e245-bd76-38f2", "type": "selectionEntry"}
+                    ]
+                  },
+                  {
+                    "name": "Perdition Weapons",
+                    "id": "2312-451e-b512-5766",
+                    "defaultSelectionEntryId": "8e1e-0f99-a581-9ecc",
+                    "hidden": false,
+                    "constraints": [
+                      {"id": "8ff3-c0e2-21a5-2446", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "f1f0-88d5-cd23-edbe", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ],
+                    "entryLinks": [
+                      {
+                        "name": "Blade of Perdition",
+                        "id": "8e1e-0f99-a581-9ecc",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "536a-cc2a-ed80-49b1",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 15}]
+                      },
+                      {
+                        "name": "Maul of Perdition",
+                        "id": "a2b6-6e1d-2816-b558",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "1a44-9239-eeb5-f69d",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 15}]
+                      },
+                      {
+                        "name": "Axe of Perdition",
+                        "id": "eca6-d003-47fc-ee6f",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "50a3-47c8-5cfd-c502",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 15}]
+                      },
+                      {
+                        "name": "Spear of Perdition",
+                        "id": "90f1-63d5-c8bf-174f",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "9cdd-651a-1731-f0b6",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 15}]
+                      }
+                    ],
+                    "modifiers": [{"affects": "self.entries.recursive", "field": "51b2-306e-1021-d207", "type": "set", "value": 0}]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Sanguinary Guard",
+            "id": "4d6c-f228-65b6-9937",
+            "hidden": false,
+            "import": true,
+            "type": "model",
+            "constraints": [
+              {"id": "1285-ad7d-c88c-1aff", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 2},
+              {"id": "1f72-54bb-ce3c-e481", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 6}
+            ],
+            "entryLinks": [
+              {
+                "name": "Legion Wargear",
+                "id": "6211-7af1-7502-4a3d",
+                "hidden": false,
+                "import": true,
+                "sortIndex": 1,
+                "targetId": "c9cb-1373-c8b7-96a1",
+                "type": "selectionEntryGroup"
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Sanguinary Guard",
+                "id": "a915-87af-14e8-aac8",
+                "hidden": false,
+                "typeId": "c547-1836-d8a-ff4f",
+                "typeName": "Unit",
+                "characteristics": [
+                  {"name": "M", "$text": "12\"", "typeId": "e703-ecb6-5ce7-aec1"},
+                  {"name": "T", "$text": "5", "typeId": "d29d-cf75-fc2d-34a4"},
+                  {"name": "Sv", "$text": "2+", "typeId": "450-a17e-9d5e-29da"},
+                  {"name": "W", "$text": "3", "typeId": "750a-a2ec-90d3-21fe"},
+                  {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
+                  {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
+                  {"name": "InSv", "$text": "4+", "typeId": "55a7-5b54-c60d-11dc"},
+                  {"name": "Base", "$text": "40mm", "typeId": "nr-base-size"},
+                  {"name": "Transport Space", "$text": "2", "typeId": "066b-99aa-fbd6-9a44"}
+                ]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "Weapons",
+                "id": "a147-1785-86cd-f7cf",
+                "hidden": false,
+                "selectionEntryGroups": [
+                  {
+                    "name": "Ranged",
+                    "id": "5621-3575-0646-822e",
+                    "defaultSelectionEntryId": "a8ad-14e8-e172-8cbf",
+                    "hidden": false,
+                    "constraints": [
+                      {"id": "507e-3e41-f1ff-e8bc", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "8e14-ff37-15d0-abeb", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ],
+                    "entryLinks": [
+                      {
+                        "name": "Inferno Pistol",
+                        "id": "4078-3250-a0ed-7c78",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "3aae-4079-e9af-1688",
+                        "type": "selectionEntry",
+                        "constraints": [{"id": "44e3-7e25-b63f-6c98", "field": "selections", "includeChildSelections": true, "scope": "unit-self", "shared": true, "type": "max", "value": 0}],
+                        "modifiers": [
+                          {
+                            "field": "44e3-7e25-b63f-6c98",
+                            "type": "increment",
+                            "value": 1,
+                            "repeats": [
+                              {
+                                "childId": "model",
+                                "childName": "model",
+                                "field": "selections",
+                                "includeChildSelections": true,
+                                "repeats": 1,
+                                "roundUp": false,
+                                "scope": "unit-self",
+                                "shared": true,
+                                "value": 3
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {"name": "Angelus Boltgun", "id": "e5c8-2ab2-c6c2-501c", "hidden": false, "import": true, "targetId": "3312-e245-bd76-38f2", "type": "selectionEntry"}
+                    ]
+                  },
+                  {
+                    "name": "Perdition Weapons",
+                    "id": "1d86-f658-4ef9-84d5",
+                    "defaultSelectionEntryId": "8ab4-1092-00ee-b351",
+                    "hidden": false,
+                    "constraints": [
+                      {"id": "fa35-363b-7e70-6850", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "0e13-4772-1aff-4ef1", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ],
+                    "entryLinks": [
+                      {
+                        "name": "Blade of Perdition",
+                        "id": "8ab4-1092-00ee-b351",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "536a-cc2a-ed80-49b1",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 15}]
+                      },
+                      {
+                        "name": "Maul of Perdition",
+                        "id": "dbd5-ada8-310b-e577",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "1a44-9239-eeb5-f69d",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 15}]
+                      },
+                      {
+                        "name": "Axe of Perdition",
+                        "id": "8f27-cb48-f399-3a7c",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "50a3-47c8-5cfd-c502",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 15}]
+                      },
+                      {
+                        "name": "Spear of Perdition",
+                        "id": "4ff4-c8de-aa23-fb65",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "9cdd-651a-1731-f0b6",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 15}]
+                      }
+                    ],
+                    "modifiers": [{"affects": "self.entries.recursive", "field": "51b2-306e-1021-d207", "type": "set", "value": 0}]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
   }
 }

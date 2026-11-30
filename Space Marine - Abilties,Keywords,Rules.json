@@ -54,7 +54,7 @@
       {"name": "TROOPS", "id": "5a42-7fa6-5d70-ced1", "hidden": false, "icon": "icons/categories/troops.webp"},
       {"name": "FAST ATTACKERS", "id": "7cde-854a-a8e3-4280", "hidden": false, "icon": "icons/categories/fast-attackers.webp"},
       {"name": "DEDICATED TRANSPORT", "id": "c35d-9055-7b44-ef3d", "hidden": false},
-      {"name": "HEAVY SUPPORT", "id": "206d-ce5f-7228-edf5", "hidden": false},
+      {"name": "HEAVY SUPPORT", "id": "206d-ce5f-7228-edf5", "hidden": false, "icon": "icons/categories/heavy-support.webp"},
       {"name": "LORDS OF WAR", "id": "64a3-7b86-0262-5cb0", "hidden": false},
       {"name": "Sergeant", "id": "1b89-2a11-284b-ccaa", "hidden": false},
       {"name": "Vehicle", "id": "2166-7b06-7186-8202", "hidden": false},
@@ -143,7 +143,13 @@
       {"name": "Terminator Tartaros Squad", "id": "428d-d172-90bb-3c2f", "hidden": false},
       {"name": "Chaplin", "id": "8d60-4803-30e0-d832", "hidden": false},
       {"name": "Loyalist", "id": "7503-7430-7183-7162", "hidden": false},
-      {"name": "Corrupted", "id": "f826-4084-4e6f-b1ac", "hidden": false}
+      {"name": "Corrupted", "id": "f826-4084-4e6f-b1ac", "hidden": false},
+      {"name": "Breacher Squad", "id": "f097-668f-495a-4a89", "hidden": false},
+      {"name": "Cataphractii Command Squad", "id": "dec0-dde8-3e28-d021", "hidden": false},
+      {"name": "Despoiler Squad", "id": "5133-251f-b042-6d44", "hidden": false},
+      {"name": "Legion Veteran Squad", "id": "d6a9-1be6-c8a3-e9b6", "hidden": false},
+      {"name": "Traitor", "id": "4e5d-0bdd-3db1-ddf0", "hidden": false},
+      {"name": "Bitter Duty", "id": "c9fe-cde9-4e5e-8f17", "hidden": false}
     ],
     "entryLinks": [
       {
@@ -195,7 +201,13 @@
           {"name": "Configuration", "id": "d51d-eb0c-a135-de5d", "hidden": false, "primary": false, "targetId": "4ac9-fd30-1e3d-b249"},
           {"name": "PRIMARCH", "id": "da7a-a3ba-7911-2296", "hidden": false, "targetId": "8a4a-6f8f-bf5e-3b2a"},
           {"name": "Epic Hero", "id": "48e3-4fcf-4c95-6a3a", "hidden": false, "targetId": "4f3a-f0f7-6647-348d"},
-          {"name": "HQ", "id": "9b32-6f37-cef6-121c", "hidden": false, "targetId": "0923-1d5c-17e3-3598"},
+          {
+            "name": "HQ",
+            "id": "9b32-6f37-cef6-121c",
+            "hidden": false,
+            "targetId": "0923-1d5c-17e3-3598",
+            "constraints": [{"id": "0ed7-8390-43ed-ca9d", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "min", "value": 1}]
+          },
           {"name": "SUPPORT", "id": "3e51-ccb4-8199-fc37", "hidden": false, "targetId": "26d3-3828-6b9d-607e"},
           {"name": "ELITES", "id": "abaf-1702-47aa-df44", "hidden": false, "targetId": "a71a-4e72-fc7b-8ed2"},
           {"name": "TROOPS", "id": "2381-d72e-841d-f276", "hidden": false, "targetId": "5a42-7fa6-5d70-ced1"},
@@ -244,7 +256,8 @@
             "type": "max",
             "value": 2
           },
-          {"id": "00b3-95e9-7758-c2bd", "field": "51b2-306e-1021-d207", "includeChildSelections": true, "scope": "parent", "shared": true, "type": "max", "value": 0}
+          {"id": "00b3-95e9-7758-c2bd", "field": "51b2-306e-1021-d207", "includeChildSelections": true, "scope": "parent", "shared": true, "type": "max", "value": 0},
+          {"id": "cc8c-a754-3a2f-1e0a", "field": "forces", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "max", "value": 1}
         ],
         "modifiers": [
           {
@@ -312,7 +325,13 @@
         "readme": "THIS IS FOR ALLIED FORCES FOR MAIN FORCE ONLY",
         "sortIndex": 2,
         "categoryLinks": [
-          {"name": "HQ", "id": "807f-deff-1dc6-07f0", "hidden": false, "targetId": "0923-1d5c-17e3-3598"},
+          {
+            "name": "HQ",
+            "id": "807f-deff-1dc6-07f0",
+            "hidden": false,
+            "targetId": "0923-1d5c-17e3-3598",
+            "constraints": [{"id": "1cf2-753c-6780-2b53", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "min", "value": 1}]
+          },
           {"name": "SUPPORT", "id": "8357-0607-4d22-166e", "hidden": false, "targetId": "26d3-3828-6b9d-607e"},
           {"name": "ELITES", "id": "66c7-e756-977a-4c4a", "hidden": false, "targetId": "a71a-4e72-fc7b-8ed2"},
           {"name": "TROOPS", "id": "3fe2-a8eb-aece-52d3", "hidden": false, "targetId": "5a42-7fa6-5d70-ced1"},
@@ -372,7 +391,8 @@
             "shared": true,
             "type": "max",
             "value": 2
-          }
+          },
+          {"id": "2b1f-e8f1-a63c-4920", "field": "forces", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "max", "value": 1}
         ],
         "modifiers": [
           {
@@ -429,6 +449,25 @@
                 "shared": true,
                 "type": "lessThan",
                 "value": 1
+              }
+            ]
+          },
+          {
+            "field": "2b1f-e8f1-a63c-4920",
+            "type": "increment",
+            "value": 1,
+            "repeats": [
+              {
+                "childId": "1af2-2a6f-a9c8-faf5",
+                "childName": "Main Force",
+                "field": "51b2-306e-1021-d207",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "repeats": 1,
+                "roundUp": false,
+                "scope": "roster",
+                "shared": true,
+                "value": 2500
               }
             ]
           }

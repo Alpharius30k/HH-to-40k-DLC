@@ -14,7 +14,11 @@
       {"name": "Space Marine - Wargear", "id": "fe64-9b71-ef98-b138", "targetId": "44d8-eab7-9966-7eb1", "type": "catalogue"},
       {"name": "New Catalogue (link)", "id": "117e-fa20-57c1-a514", "targetId": "39c6-64fb-2fa7-cfca", "type": "catalogue"}
     ],
-    "categoryEntries": [{"name": "Breacher Squad", "id": "f097-668f-495a-4a89", "hidden": false}, {"name": "Despoiler Squad", "id": "5133-251f-b042-6d44", "hidden": false}],
+    "categoryEntries": [
+      {"name": "Tartaros Command Squad", "id": "6768-5209-9819-0d2e", "hidden": false},
+      {"name": "Reconnaissance Squad", "id": "76dc-8c28-2b22-1cea", "hidden": false},
+      {"name": "Tactical Squad", "id": "c680-e891-e1f7-4732", "hidden": false}
+    ],
     "entryLinks": [
       {
         "name": "Legion Cataphractii Centurion",
@@ -63,7 +67,7 @@
         "targetId": "e3a1-7811-3156-8722",
         "type": "selectionEntry"
       },
-      {"name": "Legion Tartaros Centurion", "id": "bb53-34da-dbff-7622", "hidden": false, "import": true, "targetId": "ca3c-2efe-c86b-9f06", "type": "selectionEntry"},
+      {"name": "Legion Tartaros Praetor", "id": "bb53-34da-dbff-7622", "hidden": false, "import": true, "targetId": "7837-2bf8-af42-f189", "type": "selectionEntry"},
       {
         "name": "Legion Contempter Dreadnought Talon",
         "id": "3339-ec3b-190c-f091",
@@ -109,7 +113,507 @@
       },
       {"name": "Legion Despoiler Squad", "id": "d36b-0cf4-9049-3d15", "hidden": false, "import": true, "targetId": "6bd4-ba0c-052e-e388", "type": "selectionEntry"},
       {"name": "Legion Breacher Squad", "id": "f490-c9ed-3b45-854c", "hidden": false, "import": true, "targetId": "f85c-1d96-38ff-53f6", "type": "selectionEntry"},
-      {"name": "Legion Assault Squad", "id": "8f6b-5e7d-2065-511f", "hidden": false, "import": true, "targetId": "344c-ce3a-fd88-129a", "type": "selectionEntry"}
+      {"name": "Legion Assault Squad", "id": "8f6b-5e7d-2065-511f", "hidden": false, "import": true, "targetId": "344c-ce3a-fd88-129a", "type": "selectionEntry"},
+      {"name": "Legion Tactical Squad", "id": "d515-dcf3-dc43-7457", "hidden": false, "import": true, "targetId": "4e82-b9c9-3689-9036", "type": "selectionEntry"},
+      {"name": "Legion Veteran Squad", "id": "ae83-beac-b694-6b68", "hidden": false, "import": true, "targetId": "5786-6ff1-924c-3185", "type": "selectionEntry"}
+    ],
+    "sharedAssociations": [
+      {
+        "name": "Support",
+        "id": "23ee-f46c-f5b4-ef00",
+        "action": "group",
+        "childId": "unit",
+        "childName": "unit",
+        "comment": "Infantry",
+        "includeChildSelections": true,
+        "max": 1,
+        "min": 0,
+        "scope": "force",
+        "conditionGroups": [
+          {
+            "type": "or",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditionGroups": [
+                      {
+                        "type": "and",
+                        "conditions": [
+                          {
+                            "childId": "d6a9-1be6-c8a3-e9b6",
+                            "childName": "Legion Veteran Squad",
+                            "field": "selections",
+                            "scope": "self",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "any",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "queryFromSelf": false,
+                            "scope": "dda2-bb0a-215e-ad9c",
+                            "shared": true,
+                            "type": "lessThan",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ],
+                    "conditions": [
+                      {
+                        "childId": "28f3-f59a-e75f-510c",
+                        "childName": "Command Squad",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "5133-251f-b042-6d44",
+                        "childName": "Despoiler Squad",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "5f4c-d1f8-6bb3-1f27",
+                        "childName": "Rapier Squad",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "b4a7-5083-fe94-4d24",
+                        "childName": "Reconnaissance",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "c680-e891-e1f7-4732",
+                        "childName": "Tactical Squad",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "conditions": [
+                  {
+                    "childId": "dda2-bb0a-215e-ad9c",
+                    "childName": "Jump Pack",
+                    "field": "selections",
+                    "queryFromSelf": true,
+                    "scope": "self",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "2a50-a99f-35d3-d8de",
+                    "childName": "Heavy",
+                    "field": "selections",
+                    "queryFromSelf": true,
+                    "scope": "self",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "type": "and",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditionGroups": [
+                      {
+                        "type": "and",
+                        "conditions": [
+                          {
+                            "childId": "d6a9-1be6-c8a3-e9b6",
+                            "childName": "Legion Veteran Squad",
+                            "field": "selections",
+                            "scope": "self",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "any",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "queryFromSelf": false,
+                            "scope": "dda2-bb0a-215e-ad9c",
+                            "shared": true,
+                            "type": "atLeast",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ],
+                    "conditions": [{"childId": "be0c-b314-cf10-1d92", "childName": "Assault Squad", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1}]
+                  }
+                ],
+                "conditions": [
+                  {
+                    "childId": "dda2-bb0a-215e-ad9c",
+                    "childName": "Jump Pack",
+                    "field": "selections",
+                    "queryFromSelf": true,
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "f097-668f-495a-4a89",
+                    "childName": "Breacher Squad",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "dda2-bb0a-215e-ad9c",
+                    "childName": "Jump Pack",
+                    "field": "selections",
+                    "queryFromSelf": true,
+                    "scope": "self",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "2a50-a99f-35d3-d8de",
+                    "childName": "Heavy",
+                    "field": "selections",
+                    "queryFromSelf": true,
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Leading",
+        "id": "53fe-6406-cc08-d204",
+        "action": "group",
+        "childId": "unit",
+        "childName": "unit",
+        "comment": "Infantry",
+        "includeChildSelections": true,
+        "max": 1,
+        "min": 0,
+        "scope": "force",
+        "conditionGroups": [
+          {
+            "type": "or",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditionGroups": [
+                      {
+                        "type": "and",
+                        "conditions": [
+                          {
+                            "childId": "d6a9-1be6-c8a3-e9b6",
+                            "childName": "Legion Veteran Squad",
+                            "field": "selections",
+                            "scope": "self",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "any",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "queryFromSelf": false,
+                            "scope": "dda2-bb0a-215e-ad9c",
+                            "shared": true,
+                            "type": "lessThan",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ],
+                    "conditions": [
+                      {
+                        "childId": "28f3-f59a-e75f-510c",
+                        "childName": "Command Squad",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "5133-251f-b042-6d44",
+                        "childName": "Despoiler Squad",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "5f4c-d1f8-6bb3-1f27",
+                        "childName": "Rapier Squad",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "b4a7-5083-fe94-4d24",
+                        "childName": "Reconnaissance",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "c680-e891-e1f7-4732",
+                        "childName": "Tactical Squad",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "conditions": [
+                  {
+                    "childId": "dda2-bb0a-215e-ad9c",
+                    "childName": "Jump Pack",
+                    "field": "selections",
+                    "queryFromSelf": true,
+                    "scope": "self",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "2a50-a99f-35d3-d8de",
+                    "childName": "Heavy",
+                    "field": "selections",
+                    "queryFromSelf": true,
+                    "scope": "self",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "type": "and",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditionGroups": [
+                      {
+                        "type": "and",
+                        "conditions": [
+                          {
+                            "childId": "d6a9-1be6-c8a3-e9b6",
+                            "childName": "Legion Veteran Squad",
+                            "field": "selections",
+                            "scope": "self",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "any",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "queryFromSelf": false,
+                            "scope": "dda2-bb0a-215e-ad9c",
+                            "shared": true,
+                            "type": "atLeast",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ],
+                    "conditions": [{"childId": "be0c-b314-cf10-1d92", "childName": "Assault Squad", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1}]
+                  }
+                ],
+                "conditions": [
+                  {
+                    "childId": "dda2-bb0a-215e-ad9c",
+                    "childName": "Jump Pack",
+                    "field": "selections",
+                    "queryFromSelf": true,
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "f097-668f-495a-4a89",
+                    "childName": "Breacher Squad",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "dda2-bb0a-215e-ad9c",
+                    "childName": "Jump Pack",
+                    "field": "selections",
+                    "queryFromSelf": true,
+                    "scope": "self",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "2a50-a99f-35d3-d8de",
+                    "childName": "Heavy",
+                    "field": "selections",
+                    "queryFromSelf": true,
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Leading",
+        "id": "ab9b-d960-9246-38a0",
+        "action": "group",
+        "childId": "unit",
+        "childName": "unit",
+        "comment": "Cat. Terminator",
+        "includeChildSelections": true,
+        "max": 1,
+        "min": 0,
+        "scope": "force",
+        "conditionGroups": [
+          {
+            "type": "or",
+            "conditions": [
+              {
+                "childId": "488a-df00-2a62-ae8a",
+                "childName": "Terminator Cataphractii Squad",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "self",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
+              },
+              {
+                "childId": "dec0-dde8-3e28-d021",
+                "childName": "Cataphractii Command Squad",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "self",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Leading",
+        "id": "7933-6d12-200b-3e98",
+        "action": "group",
+        "childId": "unit",
+        "childName": "unit",
+        "comment": "Tart. Terminator",
+        "includeChildSelections": true,
+        "max": 1,
+        "min": 0,
+        "scope": "force",
+        "conditionGroups": [
+          {
+            "type": "or",
+            "conditions": [
+              {
+                "childId": "428d-d172-90bb-3c2f",
+                "childName": "Terminator Tartaros Squad",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "self",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
+              },
+              {
+                "childId": "6768-5209-9819-0d2e",
+                "childName": "Tartaros Command Squad",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "self",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      }
     ],
     "sharedSelectionEntries": [
       {
@@ -118,236 +622,6 @@
         "hidden": false,
         "import": true,
         "type": "model",
-        "associations": [
-          {
-            "name": "Leading",
-            "id": "88ad-5937-75f0-e7b0",
-            "action": "group",
-            "childId": "unit",
-            "childName": "unit",
-            "includeChildSelections": true,
-            "label": "Led by",
-            "max": 1,
-            "min": 0,
-            "scope": "force",
-            "conditionGroups": [
-              {
-                "type": "or",
-                "conditionGroups": [
-                  {
-                    "type": "and",
-                    "conditions": [
-                      {
-                        "childId": "cf47-a0d7-7207-29dc",
-                        "childName": "Infantry",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "edeb-3881-fbe3-ab92",
-                        "childName": "Terminator",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "dda2-bb0a-215e-ad9c",
-                        "childName": "Jump Pack",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": true,
-                        "scope": "unit-self",
-                        "shared": true,
-                        "traverseAssociationGroup": false,
-                        "type": "lessThan",
-                        "value": 1
-                      },
-                      {
-                        "childId": "dda2-bb0a-215e-ad9c",
-                        "childName": "Jump Pack",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "queryFromSelf": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "notInstanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "cc77-a53-fca8-f48e",
-                        "childName": "Retinue",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "notInstanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "2a50-a99f-35d3-d8de",
-                        "childName": "Heavy",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": true,
-                        "scope": "unit-self",
-                        "shared": true,
-                        "traverseAssociationGroup": false,
-                        "type": "lessThan",
-                        "value": 1
-                      }
-                    ]
-                  },
-                  {
-                    "type": "and",
-                    "conditions": [
-                      {
-                        "childId": "cf47-a0d7-7207-29dc",
-                        "childName": "Infantry",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "edeb-3881-fbe3-ab92",
-                        "childName": "Terminator",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "dda2-bb0a-215e-ad9c",
-                        "childName": "Jump Pack",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": true,
-                        "scope": "unit-self",
-                        "shared": true,
-                        "traverseAssociationGroup": false,
-                        "type": "atLeast",
-                        "value": 1
-                      },
-                      {
-                        "childId": "dda2-bb0a-215e-ad9c",
-                        "childName": "Jump Pack",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "queryFromSelf": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "cc77-a53-fca8-f48e",
-                        "childName": "Retinue",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "notInstanceOf",
-                        "value": 1
-                      }
-                    ]
-                  },
-                  {
-                    "type": "and",
-                    "conditions": [
-                      {
-                        "childId": "cf47-a0d7-7207-29dc",
-                        "childName": "Infantry",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "edeb-3881-fbe3-ab92",
-                        "childName": "Terminator",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "dda2-bb0a-215e-ad9c",
-                        "childName": "Jump Pack",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": true,
-                        "scope": "unit-self",
-                        "shared": true,
-                        "traverseAssociationGroup": false,
-                        "type": "lessThan",
-                        "value": 1
-                      },
-                      {
-                        "childId": "dda2-bb0a-215e-ad9c",
-                        "childName": "Jump Pack",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "queryFromSelf": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "notInstanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "cc77-a53-fca8-f48e",
-                        "childName": "Retinue",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "notInstanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "2a50-a99f-35d3-d8de",
-                        "childName": "Heavy",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "queryFromSelf": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "2a50-a99f-35d3-d8de",
-                        "childName": "Heavy",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": true,
-                        "scope": "unit-self",
-                        "shared": true,
-                        "traverseAssociationGroup": false,
-                        "type": "atLeast",
-                        "value": 1
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
-          }
-        ],
         "categoryLinks": [
           {"name": "HQ", "id": "3fd5-880c-d01a-a2df", "hidden": false, "primary": true, "targetId": "0923-1d5c-17e3-3598"},
           {"name": "Character", "id": "fa10-48d9-73a6-5249", "hidden": false, "primary": false, "targetId": "9cfd-1c32-585f-7d5c"},
@@ -560,9 +834,9 @@
           {"name": "Infantry", "id": "7e45-97d6-ecae-1961", "hidden": false, "primary": false, "targetId": "cf47-a0d7-7207-29dc"},
           {"name": "Explosives", "id": "1d49-cbeb-4489-4ba4", "hidden": false, "primary": false, "targetId": "e33d-891d-33aa-e9bf"},
           {"name": "Cataphractii", "id": "e64f-5fff-679c-25f5", "hidden": false, "primary": false, "targetId": "6c1d-06aa-5624-0e1e"},
-          {"name": "Command Squad", "id": "0760-fbcc-7925-f440", "hidden": false, "primary": false, "targetId": "28f3-f59a-e75f-510c"},
           {"name": "Heavy", "id": "8bec-01a2-d38f-e18f", "hidden": false, "primary": false, "targetId": "2a50-a99f-35d3-d8de"},
-          {"name": "Terminator", "id": "311d-380f-f275-6913", "hidden": false, "primary": false, "targetId": "edeb-3881-fbe3-ab92"}
+          {"name": "Terminator", "id": "311d-380f-f275-6913", "hidden": false, "primary": false, "targetId": "edeb-3881-fbe3-ab92"},
+          {"name": "Cataphractii Command Squad", "id": "869b-d354-03a6-9b06", "hidden": false, "primary": false, "targetId": "dec0-dde8-3e28-d021"}
         ],
         "constraints": [
           {"id": "f6d4-39ad-846a-e0f7", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 3},
@@ -888,266 +1162,6 @@
         "hidden": false,
         "import": true,
         "type": "model",
-        "associations": [
-          {
-            "name": "Leading",
-            "id": "ce5d-e1a8-ce5a-dddc",
-            "action": "group",
-            "childId": "unit",
-            "childName": "unit",
-            "includeChildSelections": true,
-            "label": "Led by",
-            "max": 1,
-            "min": 0,
-            "scope": "force",
-            "conditionGroups": [
-              {
-                "type": "or",
-                "conditionGroups": [
-                  {
-                    "type": "and",
-                    "conditions": [
-                      {
-                        "childId": "cf47-a0d7-7207-29dc",
-                        "childName": "Infantry",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "edeb-3881-fbe3-ab92",
-                        "childName": "Terminator",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "dda2-bb0a-215e-ad9c",
-                        "childName": "Jump Pack",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": true,
-                        "scope": "unit-self",
-                        "shared": true,
-                        "traverseAssociationGroup": false,
-                        "type": "lessThan",
-                        "value": 1
-                      },
-                      {
-                        "childId": "dda2-bb0a-215e-ad9c",
-                        "childName": "Jump Pack",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "queryFromSelf": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "notInstanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "cc77-a53-fca8-f48e",
-                        "childName": "Retinue",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "notInstanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "2a50-a99f-35d3-d8de",
-                        "childName": "Heavy",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": true,
-                        "scope": "unit-self",
-                        "shared": true,
-                        "traverseAssociationGroup": false,
-                        "type": "lessThan",
-                        "value": 1
-                      },
-                      {
-                        "childId": "6c1d-06aa-5624-0e1e",
-                        "childName": "Cataphractii",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      }
-                    ]
-                  },
-                  {
-                    "type": "and",
-                    "conditions": [
-                      {
-                        "childId": "cf47-a0d7-7207-29dc",
-                        "childName": "Infantry",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "edeb-3881-fbe3-ab92",
-                        "childName": "Terminator",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "dda2-bb0a-215e-ad9c",
-                        "childName": "Jump Pack",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": true,
-                        "scope": "unit-self",
-                        "shared": true,
-                        "traverseAssociationGroup": false,
-                        "type": "atLeast",
-                        "value": 1
-                      },
-                      {
-                        "childId": "dda2-bb0a-215e-ad9c",
-                        "childName": "Jump Pack",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "queryFromSelf": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "cc77-a53-fca8-f48e",
-                        "childName": "Retinue",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "notInstanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "6c1d-06aa-5624-0e1e",
-                        "childName": "Cataphractii",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      }
-                    ]
-                  },
-                  {
-                    "type": "and",
-                    "conditions": [
-                      {
-                        "childId": "cf47-a0d7-7207-29dc",
-                        "childName": "Infantry",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "edeb-3881-fbe3-ab92",
-                        "childName": "Terminator",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "dda2-bb0a-215e-ad9c",
-                        "childName": "Jump Pack",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": true,
-                        "scope": "unit-self",
-                        "shared": true,
-                        "traverseAssociationGroup": false,
-                        "type": "lessThan",
-                        "value": 1
-                      },
-                      {
-                        "childId": "dda2-bb0a-215e-ad9c",
-                        "childName": "Jump Pack",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "queryFromSelf": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "notInstanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "cc77-a53-fca8-f48e",
-                        "childName": "Retinue",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "notInstanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "2a50-a99f-35d3-d8de",
-                        "childName": "Heavy",
-                        "field": "selections",
-                        "includeChildSelections": false,
-                        "queryFromSelf": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "2a50-a99f-35d3-d8de",
-                        "childName": "Heavy",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": true,
-                        "scope": "unit-self",
-                        "shared": true,
-                        "traverseAssociationGroup": false,
-                        "type": "atLeast",
-                        "value": 1
-                      },
-                      {
-                        "childId": "6c1d-06aa-5624-0e1e",
-                        "childName": "Cataphractii",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
-          }
-        ],
         "categoryLinks": [
           {"name": "HQ", "id": "8501-41cf-0825-8b97", "hidden": false, "primary": true, "targetId": "0923-1d5c-17e3-3598"},
           {"name": "Character", "id": "44e4-baa6-8281-0824", "hidden": false, "primary": false, "targetId": "9cfd-1c32-585f-7d5c"},
@@ -1365,236 +1379,6 @@
         "hidden": false,
         "import": true,
         "type": "model",
-        "associations": [
-          {
-            "name": "Leading",
-            "id": "4ead-e916-7ea2-5b60",
-            "action": "group",
-            "childId": "unit",
-            "childName": "unit",
-            "includeChildSelections": true,
-            "label": "Led by",
-            "max": 1,
-            "min": 0,
-            "scope": "force",
-            "conditionGroups": [
-              {
-                "type": "or",
-                "conditionGroups": [
-                  {
-                    "type": "and",
-                    "conditions": [
-                      {
-                        "childId": "cf47-a0d7-7207-29dc",
-                        "childName": "Infantry",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "edeb-3881-fbe3-ab92",
-                        "childName": "Terminator",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "notInstanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "dda2-bb0a-215e-ad9c",
-                        "childName": "Jump Pack",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": true,
-                        "scope": "unit-self",
-                        "shared": true,
-                        "traverseAssociationGroup": false,
-                        "type": "lessThan",
-                        "value": 1
-                      },
-                      {
-                        "childId": "dda2-bb0a-215e-ad9c",
-                        "childName": "Jump Pack",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "queryFromSelf": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "notInstanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "cc77-a53-fca8-f48e",
-                        "childName": "Retinue",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "notInstanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "2a50-a99f-35d3-d8de",
-                        "childName": "Heavy",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": true,
-                        "scope": "unit-self",
-                        "shared": true,
-                        "traverseAssociationGroup": false,
-                        "type": "lessThan",
-                        "value": 1
-                      }
-                    ]
-                  },
-                  {
-                    "type": "and",
-                    "conditions": [
-                      {
-                        "childId": "cf47-a0d7-7207-29dc",
-                        "childName": "Infantry",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "edeb-3881-fbe3-ab92",
-                        "childName": "Terminator",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "notInstanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "dda2-bb0a-215e-ad9c",
-                        "childName": "Jump Pack",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": true,
-                        "scope": "unit-self",
-                        "shared": true,
-                        "traverseAssociationGroup": false,
-                        "type": "atLeast",
-                        "value": 1
-                      },
-                      {
-                        "childId": "dda2-bb0a-215e-ad9c",
-                        "childName": "Jump Pack",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "queryFromSelf": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "cc77-a53-fca8-f48e",
-                        "childName": "Retinue",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "notInstanceOf",
-                        "value": 1
-                      }
-                    ]
-                  },
-                  {
-                    "type": "and",
-                    "conditions": [
-                      {
-                        "childId": "cf47-a0d7-7207-29dc",
-                        "childName": "Infantry",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "edeb-3881-fbe3-ab92",
-                        "childName": "Terminator",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "notInstanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "dda2-bb0a-215e-ad9c",
-                        "childName": "Jump Pack",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": true,
-                        "scope": "unit-self",
-                        "shared": true,
-                        "traverseAssociationGroup": false,
-                        "type": "lessThan",
-                        "value": 1
-                      },
-                      {
-                        "childId": "dda2-bb0a-215e-ad9c",
-                        "childName": "Jump Pack",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "queryFromSelf": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "notInstanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "cc77-a53-fca8-f48e",
-                        "childName": "Retinue",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "notInstanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "2a50-a99f-35d3-d8de",
-                        "childName": "Heavy",
-                        "field": "selections",
-                        "includeChildSelections": false,
-                        "queryFromSelf": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "2a50-a99f-35d3-d8de",
-                        "childName": "Heavy",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": true,
-                        "scope": "unit-self",
-                        "shared": true,
-                        "traverseAssociationGroup": false,
-                        "type": "atLeast",
-                        "value": 1
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
-          }
-        ],
         "categoryLinks": [
           {"name": "HQ", "id": "43bc-84fe-b182-fe24", "hidden": false, "primary": true, "targetId": "0923-1d5c-17e3-3598"},
           {"name": "Character", "id": "62cd-38be-c146-e3c2", "hidden": false, "primary": false, "targetId": "9cfd-1c32-585f-7d5c"},
@@ -1681,6 +1465,7 @@
           {
             "name": "Weapons",
             "id": "01e9-54d0-daf4-5436",
+            "defaultSelectionEntryId": "none",
             "hidden": false,
             "selectionEntryGroups": [
               {
@@ -1832,6 +1617,7 @@
               {
                 "name": "Optional Weapon",
                 "id": "a701-8b5a-9a5d-7972",
+                "defaultSelectionEntryId": "none",
                 "hidden": false,
                 "constraints": [{"id": "2fb8-c0ad-4c73-f923", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
                 "entryLinks": [
@@ -2372,236 +2158,6 @@
         "hidden": false,
         "import": true,
         "type": "model",
-        "associations": [
-          {
-            "name": "Leading",
-            "id": "86eb-c895-3fa7-8642",
-            "action": "group",
-            "childId": "unit",
-            "childName": "unit",
-            "includeChildSelections": true,
-            "label": "Led by",
-            "max": 1,
-            "min": 0,
-            "scope": "force",
-            "conditionGroups": [
-              {
-                "type": "or",
-                "conditionGroups": [
-                  {
-                    "type": "and",
-                    "conditions": [
-                      {
-                        "childId": "cf47-a0d7-7207-29dc",
-                        "childName": "Infantry",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "edeb-3881-fbe3-ab92",
-                        "childName": "Terminator",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "notInstanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "dda2-bb0a-215e-ad9c",
-                        "childName": "Jump Pack",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": true,
-                        "scope": "unit-self",
-                        "shared": true,
-                        "traverseAssociationGroup": false,
-                        "type": "lessThan",
-                        "value": 1
-                      },
-                      {
-                        "childId": "dda2-bb0a-215e-ad9c",
-                        "childName": "Jump Pack",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "queryFromSelf": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "notInstanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "cc77-a53-fca8-f48e",
-                        "childName": "Retinue",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "notInstanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "2a50-a99f-35d3-d8de",
-                        "childName": "Heavy",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": true,
-                        "scope": "unit-self",
-                        "shared": true,
-                        "traverseAssociationGroup": false,
-                        "type": "lessThan",
-                        "value": 1
-                      }
-                    ]
-                  },
-                  {
-                    "type": "and",
-                    "conditions": [
-                      {
-                        "childId": "cf47-a0d7-7207-29dc",
-                        "childName": "Infantry",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "edeb-3881-fbe3-ab92",
-                        "childName": "Terminator",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "notInstanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "dda2-bb0a-215e-ad9c",
-                        "childName": "Jump Pack",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": true,
-                        "scope": "unit-self",
-                        "shared": true,
-                        "traverseAssociationGroup": false,
-                        "type": "atLeast",
-                        "value": 1
-                      },
-                      {
-                        "childId": "dda2-bb0a-215e-ad9c",
-                        "childName": "Jump Pack",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "queryFromSelf": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "cc77-a53-fca8-f48e",
-                        "childName": "Retinue",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "notInstanceOf",
-                        "value": 1
-                      }
-                    ]
-                  },
-                  {
-                    "type": "and",
-                    "conditions": [
-                      {
-                        "childId": "cf47-a0d7-7207-29dc",
-                        "childName": "Infantry",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "edeb-3881-fbe3-ab92",
-                        "childName": "Terminator",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "notInstanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "dda2-bb0a-215e-ad9c",
-                        "childName": "Jump Pack",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": true,
-                        "scope": "unit-self",
-                        "shared": true,
-                        "traverseAssociationGroup": false,
-                        "type": "lessThan",
-                        "value": 1
-                      },
-                      {
-                        "childId": "dda2-bb0a-215e-ad9c",
-                        "childName": "Jump Pack",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "queryFromSelf": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "notInstanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "cc77-a53-fca8-f48e",
-                        "childName": "Retinue",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "notInstanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "2a50-a99f-35d3-d8de",
-                        "childName": "Heavy",
-                        "field": "selections",
-                        "includeChildSelections": false,
-                        "queryFromSelf": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "2a50-a99f-35d3-d8de",
-                        "childName": "Heavy",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": true,
-                        "scope": "unit-self",
-                        "shared": true,
-                        "traverseAssociationGroup": false,
-                        "type": "atLeast",
-                        "value": 1
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
-          }
-        ],
         "categoryLinks": [
           {"name": "HQ", "id": "62ad-b8f6-0538-6e1b", "hidden": false, "primary": true, "targetId": "0923-1d5c-17e3-3598"},
           {"name": "Character", "id": "97b5-c989-81b7-2c86", "hidden": false, "primary": false, "targetId": "9cfd-1c32-585f-7d5c"},
@@ -3102,266 +2658,6 @@
         "hidden": false,
         "import": true,
         "type": "model",
-        "associations": [
-          {
-            "name": "Leading",
-            "id": "2ec8-e100-2a23-8b66",
-            "action": "group",
-            "childId": "unit",
-            "childName": "unit",
-            "includeChildSelections": true,
-            "label": "Led by",
-            "max": 1,
-            "min": 0,
-            "scope": "force",
-            "conditionGroups": [
-              {
-                "type": "or",
-                "conditionGroups": [
-                  {
-                    "type": "and",
-                    "conditions": [
-                      {
-                        "childId": "cf47-a0d7-7207-29dc",
-                        "childName": "Infantry",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "edeb-3881-fbe3-ab92",
-                        "childName": "Terminator",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "dda2-bb0a-215e-ad9c",
-                        "childName": "Jump Pack",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": true,
-                        "scope": "unit-self",
-                        "shared": true,
-                        "traverseAssociationGroup": false,
-                        "type": "lessThan",
-                        "value": 1
-                      },
-                      {
-                        "childId": "dda2-bb0a-215e-ad9c",
-                        "childName": "Jump Pack",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "queryFromSelf": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "notInstanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "cc77-a53-fca8-f48e",
-                        "childName": "Retinue",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "notInstanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "2a50-a99f-35d3-d8de",
-                        "childName": "Heavy",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": true,
-                        "scope": "unit-self",
-                        "shared": true,
-                        "traverseAssociationGroup": false,
-                        "type": "lessThan",
-                        "value": 1
-                      },
-                      {
-                        "childId": "7b82-834d-3053-8ba5",
-                        "childName": "Tartaros",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      }
-                    ]
-                  },
-                  {
-                    "type": "and",
-                    "conditions": [
-                      {
-                        "childId": "cf47-a0d7-7207-29dc",
-                        "childName": "Infantry",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "edeb-3881-fbe3-ab92",
-                        "childName": "Terminator",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "dda2-bb0a-215e-ad9c",
-                        "childName": "Jump Pack",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": true,
-                        "scope": "unit-self",
-                        "shared": true,
-                        "traverseAssociationGroup": false,
-                        "type": "atLeast",
-                        "value": 1
-                      },
-                      {
-                        "childId": "dda2-bb0a-215e-ad9c",
-                        "childName": "Jump Pack",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "queryFromSelf": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "cc77-a53-fca8-f48e",
-                        "childName": "Retinue",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "notInstanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "7b82-834d-3053-8ba5",
-                        "childName": "Tartaros",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      }
-                    ]
-                  },
-                  {
-                    "type": "and",
-                    "conditions": [
-                      {
-                        "childId": "cf47-a0d7-7207-29dc",
-                        "childName": "Infantry",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "edeb-3881-fbe3-ab92",
-                        "childName": "Terminator",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "dda2-bb0a-215e-ad9c",
-                        "childName": "Jump Pack",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": true,
-                        "scope": "unit-self",
-                        "shared": true,
-                        "traverseAssociationGroup": false,
-                        "type": "lessThan",
-                        "value": 1
-                      },
-                      {
-                        "childId": "dda2-bb0a-215e-ad9c",
-                        "childName": "Jump Pack",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "queryFromSelf": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "notInstanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "cc77-a53-fca8-f48e",
-                        "childName": "Retinue",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "notInstanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "2a50-a99f-35d3-d8de",
-                        "childName": "Heavy",
-                        "field": "selections",
-                        "includeChildSelections": false,
-                        "queryFromSelf": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "2a50-a99f-35d3-d8de",
-                        "childName": "Heavy",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": true,
-                        "scope": "unit-self",
-                        "shared": true,
-                        "traverseAssociationGroup": false,
-                        "type": "atLeast",
-                        "value": 1
-                      },
-                      {
-                        "childId": "7b82-834d-3053-8ba5",
-                        "childName": "Tartaros",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
-          }
-        ],
         "categoryLinks": [
           {"name": "HQ", "id": "b715-6bc6-5271-ba35", "hidden": false, "primary": true, "targetId": "0923-1d5c-17e3-3598"},
           {"name": "Character", "id": "029e-a4c5-98e0-ee6e", "hidden": false, "primary": false, "targetId": "9cfd-1c32-585f-7d5c"},
@@ -3574,7 +2870,7 @@
           {"name": "Explosives", "id": "47a7-b039-8c4b-13d2", "hidden": false, "primary": false, "targetId": "e33d-891d-33aa-e9bf"},
           {"name": "Tartaros", "id": "853e-f8f7-c5f2-e512", "hidden": false, "primary": false, "targetId": "7b82-834d-3053-8ba5"},
           {"name": "Terminator", "id": "ab58-b4be-90f0-557e", "hidden": false, "primary": false, "targetId": "edeb-3881-fbe3-ab92"},
-          {"name": "Command Squad", "id": "7f54-0587-8621-7217", "hidden": false, "primary": false, "targetId": "28f3-f59a-e75f-510c"}
+          {"name": "Tartaros Command Squad", "id": "a025-6bcc-ff77-b728", "hidden": false, "primary": false, "targetId": "6768-5209-9819-0d2e"}
         ],
         "constraints": [
           {"id": "f724-badc-8b97-ad5b", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 3},
@@ -3889,266 +3185,6 @@
         "hidden": false,
         "import": true,
         "type": "model",
-        "associations": [
-          {
-            "name": "Leading",
-            "id": "dc3f-d1bd-2db7-3713",
-            "action": "group",
-            "childId": "unit",
-            "childName": "unit",
-            "includeChildSelections": true,
-            "label": "Led by",
-            "max": 1,
-            "min": 0,
-            "scope": "force",
-            "conditionGroups": [
-              {
-                "type": "or",
-                "conditionGroups": [
-                  {
-                    "type": "and",
-                    "conditions": [
-                      {
-                        "childId": "cf47-a0d7-7207-29dc",
-                        "childName": "Infantry",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "edeb-3881-fbe3-ab92",
-                        "childName": "Terminator",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "dda2-bb0a-215e-ad9c",
-                        "childName": "Jump Pack",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": true,
-                        "scope": "unit-self",
-                        "shared": true,
-                        "traverseAssociationGroup": false,
-                        "type": "lessThan",
-                        "value": 1
-                      },
-                      {
-                        "childId": "dda2-bb0a-215e-ad9c",
-                        "childName": "Jump Pack",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "queryFromSelf": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "notInstanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "cc77-a53-fca8-f48e",
-                        "childName": "Retinue",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "notInstanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "2a50-a99f-35d3-d8de",
-                        "childName": "Heavy",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": true,
-                        "scope": "unit-self",
-                        "shared": true,
-                        "traverseAssociationGroup": false,
-                        "type": "lessThan",
-                        "value": 1
-                      },
-                      {
-                        "childId": "7b82-834d-3053-8ba5",
-                        "childName": "Tartaros",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      }
-                    ]
-                  },
-                  {
-                    "type": "and",
-                    "conditions": [
-                      {
-                        "childId": "cf47-a0d7-7207-29dc",
-                        "childName": "Infantry",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "edeb-3881-fbe3-ab92",
-                        "childName": "Terminator",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "dda2-bb0a-215e-ad9c",
-                        "childName": "Jump Pack",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": true,
-                        "scope": "unit-self",
-                        "shared": true,
-                        "traverseAssociationGroup": false,
-                        "type": "atLeast",
-                        "value": 1
-                      },
-                      {
-                        "childId": "dda2-bb0a-215e-ad9c",
-                        "childName": "Jump Pack",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "queryFromSelf": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "cc77-a53-fca8-f48e",
-                        "childName": "Retinue",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "notInstanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "7b82-834d-3053-8ba5",
-                        "childName": "Tartaros",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      }
-                    ]
-                  },
-                  {
-                    "type": "and",
-                    "conditions": [
-                      {
-                        "childId": "cf47-a0d7-7207-29dc",
-                        "childName": "Infantry",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "edeb-3881-fbe3-ab92",
-                        "childName": "Terminator",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "dda2-bb0a-215e-ad9c",
-                        "childName": "Jump Pack",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": true,
-                        "scope": "unit-self",
-                        "shared": true,
-                        "traverseAssociationGroup": false,
-                        "type": "lessThan",
-                        "value": 1
-                      },
-                      {
-                        "childId": "dda2-bb0a-215e-ad9c",
-                        "childName": "Jump Pack",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "queryFromSelf": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "notInstanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "cc77-a53-fca8-f48e",
-                        "childName": "Retinue",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "notInstanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "2a50-a99f-35d3-d8de",
-                        "childName": "Heavy",
-                        "field": "selections",
-                        "includeChildSelections": false,
-                        "queryFromSelf": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "2a50-a99f-35d3-d8de",
-                        "childName": "Heavy",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": true,
-                        "scope": "unit-self",
-                        "shared": true,
-                        "traverseAssociationGroup": false,
-                        "type": "atLeast",
-                        "value": 1
-                      },
-                      {
-                        "childId": "7b82-834d-3053-8ba5",
-                        "childName": "Tartaros",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
-          }
-        ],
         "categoryLinks": [
           {"name": "HQ", "id": "df77-0b06-afa2-0e43", "hidden": false, "primary": true, "targetId": "0923-1d5c-17e3-3598"},
           {"name": "Character", "id": "6e01-e7c8-ab56-20b6", "hidden": false, "primary": false, "targetId": "9cfd-1c32-585f-7d5c"},
@@ -4365,236 +3401,6 @@
         "hidden": false,
         "import": true,
         "type": "model",
-        "associations": [
-          {
-            "name": "Supporting",
-            "id": "793d-a1a7-c5d9-6c9b",
-            "action": "group",
-            "childId": "unit",
-            "childName": "unit",
-            "includeChildSelections": true,
-            "label": "Supported by",
-            "max": 1,
-            "min": 1,
-            "scope": "force",
-            "conditionGroups": [
-              {
-                "type": "or",
-                "conditionGroups": [
-                  {
-                    "type": "and",
-                    "conditions": [
-                      {
-                        "childId": "cf47-a0d7-7207-29dc",
-                        "childName": "Infantry",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "edeb-3881-fbe3-ab92",
-                        "childName": "Terminator",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "notInstanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "dda2-bb0a-215e-ad9c",
-                        "childName": "Jump Pack",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": true,
-                        "scope": "unit-self",
-                        "shared": true,
-                        "traverseAssociationGroup": false,
-                        "type": "lessThan",
-                        "value": 1
-                      },
-                      {
-                        "childId": "dda2-bb0a-215e-ad9c",
-                        "childName": "Jump Pack",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "queryFromSelf": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "notInstanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "cc77-a53-fca8-f48e",
-                        "childName": "Retinue",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "notInstanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "2a50-a99f-35d3-d8de",
-                        "childName": "Heavy",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": true,
-                        "scope": "unit-self",
-                        "shared": true,
-                        "traverseAssociationGroup": false,
-                        "type": "lessThan",
-                        "value": 1
-                      }
-                    ]
-                  },
-                  {
-                    "type": "and",
-                    "conditions": [
-                      {
-                        "childId": "cf47-a0d7-7207-29dc",
-                        "childName": "Infantry",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "edeb-3881-fbe3-ab92",
-                        "childName": "Terminator",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "notInstanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "dda2-bb0a-215e-ad9c",
-                        "childName": "Jump Pack",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": true,
-                        "scope": "unit-self",
-                        "shared": true,
-                        "traverseAssociationGroup": false,
-                        "type": "atLeast",
-                        "value": 1
-                      },
-                      {
-                        "childId": "dda2-bb0a-215e-ad9c",
-                        "childName": "Jump Pack",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "queryFromSelf": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "cc77-a53-fca8-f48e",
-                        "childName": "Retinue",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "notInstanceOf",
-                        "value": 1
-                      }
-                    ]
-                  },
-                  {
-                    "type": "and",
-                    "conditions": [
-                      {
-                        "childId": "cf47-a0d7-7207-29dc",
-                        "childName": "Infantry",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "edeb-3881-fbe3-ab92",
-                        "childName": "Terminator",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "notInstanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "dda2-bb0a-215e-ad9c",
-                        "childName": "Jump Pack",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": true,
-                        "scope": "unit-self",
-                        "shared": true,
-                        "traverseAssociationGroup": false,
-                        "type": "lessThan",
-                        "value": 1
-                      },
-                      {
-                        "childId": "dda2-bb0a-215e-ad9c",
-                        "childName": "Jump Pack",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "queryFromSelf": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "notInstanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "cc77-a53-fca8-f48e",
-                        "childName": "Retinue",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "notInstanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "2a50-a99f-35d3-d8de",
-                        "childName": "Heavy",
-                        "field": "selections",
-                        "includeChildSelections": false,
-                        "queryFromSelf": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "2a50-a99f-35d3-d8de",
-                        "childName": "Heavy",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": true,
-                        "scope": "unit-self",
-                        "shared": true,
-                        "traverseAssociationGroup": false,
-                        "type": "atLeast",
-                        "value": 1
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
-          }
-        ],
         "categoryLinks": [
           {"name": "SUPPORT", "id": "42fd-85d0-44d9-b1c8", "hidden": false, "primary": true, "targetId": "26d3-3828-6b9d-607e"},
           {"name": "Character", "id": "ff99-0c59-cdee-28be", "hidden": false, "primary": false, "targetId": "9cfd-1c32-585f-7d5c"},
@@ -4679,6 +3485,7 @@
               {
                 "name": "Melee",
                 "id": "37fa-856a-2a27-402f",
+                "defaultSelectionEntryId": "none",
                 "hidden": false,
                 "constraints": [
                   {"id": "cd4c-7037-eeac-5708", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
@@ -4707,6 +3514,7 @@
               {
                 "name": "Pistol",
                 "id": "b974-44ad-08cb-65b0",
+                "defaultSelectionEntryId": "none",
                 "hidden": false,
                 "constraints": [
                   {"id": "b18d-6656-44b1-c2a8", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
@@ -4726,6 +3534,7 @@
               {
                 "name": "Ranged",
                 "id": "5476-41d2-d126-5151",
+                "defaultSelectionEntryId": "none",
                 "hidden": false,
                 "constraints": [{"id": "5bea-1d72-15fa-659d", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
                 "entryLinks": [
@@ -4872,6 +3681,7 @@
               {
                 "name": "Weapons",
                 "id": "c6d9-8521-2631-2dc6",
+                "defaultSelectionEntryId": "none",
                 "hidden": false,
                 "constraints": [
                   {"id": "49ec-7163-d20a-9cab", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2},
@@ -4939,7 +3749,8 @@
           {"name": "ELITES", "id": "a657-6565-af8f-875f", "hidden": false, "primary": true, "targetId": "a71a-4e72-fc7b-8ed2"},
           {"name": "Infantry", "id": "aef4-53ef-fa84-5e49", "hidden": false, "primary": false, "targetId": "cf47-a0d7-7207-29dc"},
           {"name": "Explosives", "id": "b659-a305-67bd-f9ee", "hidden": false, "primary": false, "targetId": "e33d-891d-33aa-e9bf"},
-          {"name": "Destroyer Assault Squad", "id": "5cc0-cb79-e979-8508", "hidden": false, "primary": false, "targetId": "c84b-11f9-503e-3a04"}
+          {"name": "Destroyer Assault Squad", "id": "5cc0-cb79-e979-8508", "hidden": false, "primary": false, "targetId": "c84b-11f9-503e-3a04"},
+          {"name": "Bitter Duty", "id": "4315-30a3-d3ed-9712", "hidden": false, "primary": false, "targetId": "c9fe-cde9-4e5e-8f17"}
         ],
         "constraints": [
           {"id": "3175-ad9e-0beb-a952", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 3},
@@ -5665,7 +4476,8 @@
           {"name": "ELITES", "id": "373f-95b8-0dbe-1c6f", "hidden": false, "primary": true, "targetId": "a71a-4e72-fc7b-8ed2"},
           {"name": "Infantry", "id": "3f49-8919-b088-422b", "hidden": false, "primary": false, "targetId": "cf47-a0d7-7207-29dc"},
           {"name": "Explosives", "id": "64fb-bb5b-2cea-a02c", "hidden": false, "primary": false, "targetId": "e33d-891d-33aa-e9bf"},
-          {"name": "Mortalis Destroyer Squad", "id": "047e-40e2-784e-872c", "hidden": false, "primary": false, "targetId": "eb07-9677-d143-75fc"}
+          {"name": "Mortalis Destroyer Squad", "id": "047e-40e2-784e-872c", "hidden": false, "primary": false, "targetId": "eb07-9677-d143-75fc"},
+          {"name": "Bitter Duty", "id": "997e-69b4-db91-c204", "hidden": false, "primary": false, "targetId": "c9fe-cde9-4e5e-8f17"}
         ],
         "constraints": [
           {"id": "8efc-ee0e-b45a-2f35", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 3},
@@ -6662,236 +5474,6 @@
         "hidden": false,
         "import": true,
         "type": "model",
-        "associations": [
-          {
-            "name": "Supporting",
-            "id": "349e-fbbb-8b6e-c45d",
-            "action": "group",
-            "childId": "unit",
-            "childName": "unit",
-            "includeChildSelections": true,
-            "label": "Supported by",
-            "max": 1,
-            "min": 1,
-            "scope": "force",
-            "conditionGroups": [
-              {
-                "type": "or",
-                "conditionGroups": [
-                  {
-                    "type": "and",
-                    "conditions": [
-                      {
-                        "childId": "cf47-a0d7-7207-29dc",
-                        "childName": "Infantry",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "edeb-3881-fbe3-ab92",
-                        "childName": "Terminator",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "notInstanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "dda2-bb0a-215e-ad9c",
-                        "childName": "Jump Pack",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": true,
-                        "scope": "unit-self",
-                        "shared": true,
-                        "traverseAssociationGroup": false,
-                        "type": "lessThan",
-                        "value": 1
-                      },
-                      {
-                        "childId": "dda2-bb0a-215e-ad9c",
-                        "childName": "Jump Pack",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "queryFromSelf": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "notInstanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "cc77-a53-fca8-f48e",
-                        "childName": "Retinue",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "notInstanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "2a50-a99f-35d3-d8de",
-                        "childName": "Heavy",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": true,
-                        "scope": "unit-self",
-                        "shared": true,
-                        "traverseAssociationGroup": false,
-                        "type": "lessThan",
-                        "value": 1
-                      }
-                    ]
-                  },
-                  {
-                    "type": "and",
-                    "conditions": [
-                      {
-                        "childId": "cf47-a0d7-7207-29dc",
-                        "childName": "Infantry",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "edeb-3881-fbe3-ab92",
-                        "childName": "Terminator",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "notInstanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "dda2-bb0a-215e-ad9c",
-                        "childName": "Jump Pack",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": true,
-                        "scope": "unit-self",
-                        "shared": true,
-                        "traverseAssociationGroup": false,
-                        "type": "atLeast",
-                        "value": 1
-                      },
-                      {
-                        "childId": "dda2-bb0a-215e-ad9c",
-                        "childName": "Jump Pack",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "queryFromSelf": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "cc77-a53-fca8-f48e",
-                        "childName": "Retinue",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "notInstanceOf",
-                        "value": 1
-                      }
-                    ]
-                  },
-                  {
-                    "type": "and",
-                    "conditions": [
-                      {
-                        "childId": "cf47-a0d7-7207-29dc",
-                        "childName": "Infantry",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "edeb-3881-fbe3-ab92",
-                        "childName": "Terminator",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "notInstanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "dda2-bb0a-215e-ad9c",
-                        "childName": "Jump Pack",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": true,
-                        "scope": "unit-self",
-                        "shared": true,
-                        "traverseAssociationGroup": false,
-                        "type": "lessThan",
-                        "value": 1
-                      },
-                      {
-                        "childId": "dda2-bb0a-215e-ad9c",
-                        "childName": "Jump Pack",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "queryFromSelf": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "notInstanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "cc77-a53-fca8-f48e",
-                        "childName": "Retinue",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "notInstanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "2a50-a99f-35d3-d8de",
-                        "childName": "Heavy",
-                        "field": "selections",
-                        "includeChildSelections": false,
-                        "queryFromSelf": true,
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "2a50-a99f-35d3-d8de",
-                        "childName": "Heavy",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": true,
-                        "scope": "unit-self",
-                        "shared": true,
-                        "traverseAssociationGroup": false,
-                        "type": "atLeast",
-                        "value": 1
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
-          }
-        ],
         "categoryLinks": [
           {"name": "SUPPORT", "id": "1a84-2fce-4946-c376", "hidden": false, "primary": true, "targetId": "26d3-3828-6b9d-607e"},
           {"name": "Infantry", "id": "4941-d616-fcec-3bf2", "hidden": false, "primary": false, "targetId": "cf47-a0d7-7207-29dc"},
@@ -7293,10 +5875,7 @@
               {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
               {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0}
             ],
-            "modifiers": [
-              {"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2337-daa1-6682-b110", "type": "increment", "value": 1},
-              {"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2337-daa1-6682-b110", "type": "increment", "value": 1}
-            ],
+            "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2337-daa1-6682-b110", "type": "increment", "value": 1}],
             "profiles": [
               {
                 "name": "Tartaros Sergeant",
@@ -7762,7 +6341,7 @@
           {"name": "Cataphractii", "id": "6889-b926-1baa-8c36", "hidden": false, "primary": false, "targetId": "6c1d-06aa-5624-0e1e"},
           {"name": "Heavy", "id": "670f-d1f0-f3af-0ce8", "hidden": false, "primary": false, "targetId": "2a50-a99f-35d3-d8de"},
           {"name": "Terminator Cataphractii Squad", "id": "8c96-487e-189b-213d", "hidden": false, "primary": false, "targetId": "488a-df00-2a62-ae8a"},
-          {"name": "Terminator", "id": "a405-cb87-199a-88c6", "hidden": false, "primary": false, "targetId": "edeb-3881-fbe3-ab92"}
+          {"name": "Terminator", "id": "b009-55cc-c073-a1f2", "hidden": false, "primary": false, "targetId": "edeb-3881-fbe3-ab92"}
         ],
         "constraints": [
           {"id": "9ca4-f1e1-b6d0-d48f", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3},
@@ -7809,6 +6388,7 @@
             "import": true,
             "sortIndex": 1,
             "type": "model",
+            "categoryLinks": [{"name": "Sergeant", "id": "b97f-28c8-087b-a413", "hidden": false, "primary": false, "targetId": "1b89-2a11-284b-ccaa"}],
             "constraints": [
               {"id": "fe77-2690-cc73-4d20", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
               {"id": "effa-557e-00a3-20ca", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
@@ -9089,6 +7669,7 @@
                   {
                     "name": "Pistol",
                     "id": "558f-39aa-9025-a19a",
+                    "defaultSelectionEntryId": "none",
                     "hidden": false,
                     "constraints": [
                       {"id": "b7fc-0677-dd89-fc10", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
@@ -9116,6 +7697,7 @@
                   {
                     "name": "Ranged",
                     "id": "2bce-9f84-f009-b622",
+                    "defaultSelectionEntryId": "none",
                     "hidden": false,
                     "constraints": [
                       {"id": "2172-206f-4b7e-8e52", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
@@ -9129,6 +7711,7 @@
                   {
                     "name": "Melee",
                     "id": "5f97-9659-b0b0-b5aa",
+                    "defaultSelectionEntryId": "none",
                     "hidden": false,
                     "constraints": [{"id": "cc9c-46a1-f195-f555", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
                     "entryLinks": [
@@ -9253,6 +7836,7 @@
                   {
                     "name": "Pistol",
                     "id": "1d10-4412-bc6e-9c4c",
+                    "defaultSelectionEntryId": "none",
                     "hidden": false,
                     "constraints": [
                       {"id": "72fb-4010-2872-ae84", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
@@ -9272,12 +7856,14 @@
                   {
                     "name": "Melee",
                     "id": "a6a2-a49e-319f-3ebc",
+                    "defaultSelectionEntryId": "none",
                     "hidden": false,
                     "constraints": [{"id": "5228-2bb2-eb19-51c3", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}]
                   },
                   {
                     "name": "Ranged",
                     "id": "66c9-d49a-cfd0-c78a",
+                    "defaultSelectionEntryId": "none",
                     "hidden": false,
                     "constraints": [
                       {"id": "dc7f-9711-f3a6-98af", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
@@ -9448,6 +8034,7 @@
               {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
               {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0}
             ],
+            "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2337-daa1-6682-b110", "type": "increment", "value": 1}],
             "profiles": [
               {
                 "name": "Despoiler Sergeant",
@@ -9877,7 +8464,9 @@
         "categoryLinks": [
           {"name": "TROOPS", "id": "faff-11d7-892c-a4d2", "hidden": false, "primary": true, "targetId": "5a42-7fa6-5d70-ced1"},
           {"name": "Infantry", "id": "d217-2037-ae08-213c", "hidden": false, "primary": false, "targetId": "cf47-a0d7-7207-29dc"},
-          {"name": "Explosives", "id": "70af-52d9-b5f9-dc9c", "hidden": false, "primary": false, "targetId": "e33d-891d-33aa-e9bf"}
+          {"name": "Explosives", "id": "70af-52d9-b5f9-dc9c", "hidden": false, "primary": false, "targetId": "e33d-891d-33aa-e9bf"},
+          {"name": "Compulsory Unit", "id": "6910-5f8b-04bb-a07d", "hidden": false, "primary": false, "targetId": "9676-59e8-918e-8727"},
+          {"name": "Tactical Squad", "id": "71fd-efa4-7463-7f24", "hidden": false, "primary": false, "targetId": "c680-e891-e1f7-4732"}
         ],
         "constraints": [
           {"id": "f532-317a-8d1c-f93c", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 3},
@@ -9926,39 +8515,140 @@
             "hidden": false,
             "import": true,
             "sortIndex": 1,
-            "type": "upgrade",
+            "type": "model",
             "constraints": [
               {"id": "923d-03d7-003d-93ab", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
               {"id": "3a14-ae8d-19f4-5676", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
+            "costs": [
+              {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 10},
+              {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+              {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+              {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+              {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+              {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+              {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+              {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0}
+            ],
+            "profiles": [
+              {
+                "name": "Tactical Sergeant",
+                "id": "d21b-fa06-b82c-b76c",
+                "hidden": false,
+                "typeId": "c547-1836-d8a-ff4f",
+                "typeName": "Unit",
+                "characteristics": [
+                  {"name": "M", "$text": "6\"", "typeId": "e703-ecb6-5ce7-aec1"},
+                  {"name": "T", "$text": "5", "typeId": "d29d-cf75-fc2d-34a4"},
+                  {"name": "Sv", "$text": "3+", "typeId": "450-a17e-9d5e-29da"},
+                  {"name": "W", "$text": "2", "typeId": "750a-a2ec-90d3-21fe"},
+                  {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
+                  {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
+                  {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
+                  {"name": "Base", "$text": "32mm", "typeId": "nr-base-size"},
+                  {"name": "Transport Space", "$text": "1", "typeId": "066b-99aa-fbd6-9a44"}
+                ]
+              }
             ],
             "selectionEntryGroups": [
               {
                 "name": "Weapons",
                 "id": "cd1a-273f-ea54-be00",
+                "defaultSelectionEntryId": "none",
                 "hidden": false,
-                "entryLinks": [
+                "selectionEntryGroups": [
                   {
-                    "name": "Bolt Pistol and Varients",
-                    "id": "b32f-a996-c5cf-9b04",
+                    "name": "Melee",
+                    "id": "cb9a-7999-88fc-9391",
+                    "defaultSelectionEntryId": "none",
                     "hidden": false,
-                    "import": true,
-                    "targetId": "1b33-80a7-5b26-d74d",
-                    "type": "selectionEntryGroup",
-                    "constraints": [
-                      {"id": "b776-d6df-d3f3-98c8", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
-                      {"id": "5ffe-9a58-6715-e555", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    "constraints": [{"id": "5e5e-a167-b589-8663", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                    "entryLinks": [
+                      {
+                        "name": "Chainsword and Varients",
+                        "id": "65c9-79cb-033a-d9ea",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "8192-b0fa-da73-a9f3",
+                        "type": "selectionEntryGroup",
+                        "modifiers": [{"affects": "self.entries.recursive", "field": "51b2-306e-1021-d207", "type": "increment", "value": 2}]
+                      },
+                      {
+                        "name": "Power Weapons and Varients",
+                        "id": "c221-41e8-380b-d24b",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "1c03-4e66-0dfa-e670",
+                        "type": "selectionEntryGroup"
+                      },
+                      {
+                        "name": "Lightning Claw and Varients",
+                        "id": "5ef5-425e-9cca-38e4",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "1df6-e1ba-f26a-9cd5",
+                        "type": "selectionEntryGroup",
+                        "modifiers": [{"affects": "self.entries.recursive", "field": "51b2-306e-1021-d207", "type": "increment", "value": 5}]
+                      },
+                      {
+                        "name": "Power Fists and Varients",
+                        "id": "cc4f-5215-6728-79fc",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "daed-dbd8-dc82-b169",
+                        "type": "selectionEntryGroup"
+                      }
                     ]
                   },
                   {
-                    "name": "Bolter and Varients",
-                    "id": "5f5e-f671-2d1a-c799",
+                    "name": "Ranged",
+                    "id": "bce7-da27-9efe-19b4",
+                    "defaultSelectionEntryId": "none",
                     "hidden": false,
-                    "import": true,
-                    "targetId": "ee24-06da-585c-4500",
-                    "type": "selectionEntryGroup",
                     "constraints": [
-                      {"id": "bc00-b2c4-262c-588d", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
-                      {"id": "7e09-ff81-f2b9-6d00", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                      {"id": "45e0-9cfa-c85f-5d27", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "4a37-4c48-e970-a76b", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ],
+                    "entryLinks": [
+                      {"name": "Bolter and Varients", "id": "bc24-f845-c8d4-62a0", "hidden": false, "import": true, "targetId": "ee24-06da-585c-4500", "type": "selectionEntryGroup"},
+                      {"name": "Combi-Weapon", "id": "bf62-1ff8-6681-1d1e", "hidden": false, "import": true, "targetId": "ef15-0d4f-2121-663f", "type": "selectionEntryGroup"}
+                    ]
+                  },
+                  {
+                    "name": "Pistol",
+                    "id": "e74e-6af9-3808-ffbb",
+                    "defaultSelectionEntryId": "none",
+                    "hidden": false,
+                    "constraints": [
+                      {"id": "0fa6-5650-7f5e-041d", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "5950-fa16-7ede-004c", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ],
+                    "entryLinks": [
+                      {
+                        "name": "Bolt Pistol and Varients",
+                        "id": "1fd2-5c12-e03b-efa0",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "1b33-80a7-5b26-d74d",
+                        "type": "selectionEntryGroup"
+                      },
+                      {
+                        "name": "Plasma Pistol and Varient",
+                        "id": "cbf8-b7e9-edf9-a59f",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "2b1e-785e-e04f-18a1",
+                        "type": "selectionEntryGroup"
+                      },
+                      {
+                        "name": "Hand Flamer and Varients",
+                        "id": "9080-cc9b-461e-f9c5",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "e3c5-fb8f-0723-fc93",
+                        "type": "selectionEntryGroup"
+                      },
+                      {"name": "Volkite Serpenta", "id": "5ab4-0bca-f8c5-4ef0", "hidden": false, "import": true, "targetId": "384a-62af-34d3-fe91", "type": "selectionEntry"}
                     ]
                   }
                 ]
@@ -9987,10 +8677,40 @@
             "id": "a4c8-7d03-039e-e66e",
             "hidden": false,
             "import": true,
-            "type": "upgrade",
+            "type": "model",
             "constraints": [
               {"id": "5b17-66f0-bd8b-eed8", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 9},
               {"id": "92cb-b698-32c0-a8a6", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 19}
+            ],
+            "costs": [
+              {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 10},
+              {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+              {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+              {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+              {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+              {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+              {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+              {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0}
+            ],
+            "profiles": [
+              {
+                "name": "Legionary",
+                "id": "a0a8-e379-3e85-0b73",
+                "hidden": false,
+                "typeId": "c547-1836-d8a-ff4f",
+                "typeName": "Unit",
+                "characteristics": [
+                  {"name": "M", "$text": "6\"", "typeId": "e703-ecb6-5ce7-aec1"},
+                  {"name": "T", "$text": "5", "typeId": "d29d-cf75-fc2d-34a4"},
+                  {"name": "Sv", "$text": "3+", "typeId": "450-a17e-9d5e-29da"},
+                  {"name": "W", "$text": "2", "typeId": "750a-a2ec-90d3-21fe"},
+                  {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
+                  {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
+                  {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
+                  {"name": "Base", "$text": "32mm", "typeId": "nr-base-size"},
+                  {"name": "Transport Space", "$text": "1", "typeId": "066b-99aa-fbd6-9a44"}
+                ]
+              }
             ],
             "selectionEntryGroups": [
               {
@@ -10007,12 +8727,43 @@
                     "targetId": "c9cb-1373-c8b7-96a1",
                     "type": "selectionEntryGroup"
                   },
-                  {"name": "Bayonets", "id": "7b31-a384-53f9-bb02", "hidden": false, "import": true, "targetId": "f7a6-41df-a668-7115", "type": "selectionEntryGroup"}
+                  {"name": "Bayonets", "id": "7b31-a384-53f9-bb02", "hidden": false, "import": true, "targetId": "f7a6-41df-a668-7115", "type": "selectionEntryGroup"},
+                  {
+                    "name": "Legion Vexilla",
+                    "id": "78a8-879d-171a-160a",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "14c4-4f9b-44a3-ad79",
+                    "type": "selectionEntry",
+                    "constraints": [{"id": "1f4f-4b20-f88d-d662", "field": "selections", "includeChildSelections": true, "scope": "unit-self", "shared": true, "type": "max", "value": 1}],
+                    "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 10}]
+                  },
+                  {
+                    "name": "Nuncio-Vox",
+                    "id": "6396-c5ea-c607-2e42",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "e00c-923e-0d7a-5fc0",
+                    "type": "selectionEntry",
+                    "constraints": [{"id": "0fea-5e9d-d7d2-50dc", "field": "selections", "includeChildSelections": true, "scope": "unit-self", "shared": true, "type": "max", "value": 1}],
+                    "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 10}]
+                  },
+                  {
+                    "name": "Augury Scanner",
+                    "id": "5fc6-4ac9-bd7a-6bf7",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "5d06-a908-b985-1a33",
+                    "type": "selectionEntry",
+                    "constraints": [{"id": "ae7c-1a6f-65d5-5614", "field": "selections", "includeChildSelections": true, "scope": "unit-self", "shared": true, "type": "max", "value": 1}],
+                    "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 10}]
+                  }
                 ]
               },
               {
                 "name": "Weapons",
                 "id": "56f9-eb6d-2df8-679b",
+                "defaultSelectionEntryId": "none",
                 "hidden": false,
                 "entryLinks": [
                   {
@@ -10042,6 +8793,758 @@
                 ]
               }
             ]
+          }
+        ]
+      },
+      {
+        "name": "Legion Veteran Squad",
+        "id": "5786-6ff1-924c-3185",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "ELITES", "id": "ba8c-95e4-f58e-dd37", "hidden": false, "primary": true, "targetId": "a71a-4e72-fc7b-8ed2"},
+          {"name": "Infantry", "id": "a1e9-86d0-eae1-e190", "hidden": false, "primary": false, "targetId": "cf47-a0d7-7207-29dc"},
+          {"name": "Explosives", "id": "22bd-4c55-2d26-72a8", "hidden": false, "primary": false, "targetId": "e33d-891d-33aa-e9bf"},
+          {"name": "Legion Veteran Squad", "id": "f860-66f1-fa51-c534", "hidden": false, "primary": false, "targetId": "d6a9-1be6-c8a3-e9b6"}
+        ],
+        "constraints": [
+          {"id": "28e7-52c9-7023-2302", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3},
+          {
+            "id": "f99b-1dc4-dc10-fad7",
+            "childId": "0923-1d5c-17e3-3598",
+            "childName": "HQ",
+            "field": "associations",
+            "scope": "self",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "8b7e-d915-32d5-216b",
+            "childId": "26d3-3828-6b9d-607e",
+            "childName": "SUPPORT",
+            "field": "associations",
+            "scope": "self",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "costs": [
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 25},
+          {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+          {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+          {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+          {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+          {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+          {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+          {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0}
+        ],
+        "modifiers": [{"affects": "self.entries.recursive.profiles.Ranged Weapons", "field": "94d-8a98-cf90-183e", "type": "increment", "value": 1}],
+        "selectionEntries": [
+          {
+            "name": "Veteran Sergeant",
+            "id": "ad90-799a-c9d8-8576",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "type": "model",
+            "categoryLinks": [{"name": "Sergeant", "id": "893a-fdf7-5fba-8576", "hidden": false, "primary": false, "targetId": "1b89-2a11-284b-ccaa"}],
+            "constraints": [
+              {"id": "1fba-c866-a047-ca6a", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "8d51-9463-4e39-c06f", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
+            "costs": [
+              {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 18},
+              {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+              {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+              {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+              {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+              {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+              {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+              {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0}
+            ],
+            "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2337-daa1-6682-b110", "type": "increment", "value": 1}],
+            "profiles": [
+              {
+                "name": "Veteran Sergeant",
+                "id": "2dde-dde1-3346-9a3e",
+                "hidden": false,
+                "typeId": "c547-1836-d8a-ff4f",
+                "typeName": "Unit",
+                "characteristics": [
+                  {"name": "M", "$text": "6\"", "typeId": "e703-ecb6-5ce7-aec1"},
+                  {"name": "T", "$text": "5", "typeId": "d29d-cf75-fc2d-34a4"},
+                  {"name": "Sv", "$text": "3+", "typeId": "450-a17e-9d5e-29da"},
+                  {"name": "W", "$text": "3", "typeId": "750a-a2ec-90d3-21fe"},
+                  {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
+                  {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
+                  {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
+                  {"name": "Base", "$text": "32mm", "typeId": "nr-base-size"},
+                  {"name": "Transport Space", "$text": "1", "typeId": "066b-99aa-fbd6-9a44"}
+                ]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "Wargear",
+                "id": "c9dd-d7f1-edeb-9afd",
+                "hidden": false,
+                "sortIndex": 1,
+                "entryLinks": [
+                  {
+                    "name": "Legion Wargear",
+                    "id": "253f-250a-699a-a0e7",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 1,
+                    "targetId": "c9cb-1373-c8b7-96a1",
+                    "type": "selectionEntryGroup"
+                  },
+                  {"name": "Bayonets", "id": "03ba-6add-c22e-f0b8", "hidden": false, "import": true, "targetId": "f7a6-41df-a668-7115", "type": "selectionEntryGroup"},
+                  {
+                    "name": "Melta Bomb",
+                    "id": "4cd6-8abd-aa89-68ec",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "84a9-1ec3-8776-f686",
+                    "type": "selectionEntry",
+                    "constraints": [{"id": "d0ff-dd7e-0a9a-f547", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                    "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 10}]
+                  },
+                  {
+                    "name": "Artificer Armour",
+                    "id": "2b70-4215-337f-0764",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "0624-3752-ca88-20f3",
+                    "type": "selectionEntry",
+                    "constraints": [{"id": "0d6c-161c-8d84-ec2c", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                    "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 10}]
+                  }
+                ]
+              },
+              {
+                "name": "Weapons",
+                "id": "e8bb-393e-350b-d52f",
+                "hidden": false,
+                "selectionEntryGroups": [
+                  {
+                    "name": "Ranged",
+                    "id": "ff5f-5547-7b75-c377",
+                    "defaultSelectionEntryId": "none",
+                    "hidden": false,
+                    "constraints": [
+                      {"id": "b8c6-e5e0-07da-7ad1", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "d9d3-883b-01ab-7ee2", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ],
+                    "entryLinks": [
+                      {"name": "Bolter and Varients", "id": "69e4-5ac9-e891-3ba1", "hidden": false, "import": true, "targetId": "ee24-06da-585c-4500", "type": "selectionEntryGroup"},
+                      {"name": "Combi-Weapon", "id": "049d-1efb-53c3-7b5e", "hidden": false, "import": true, "targetId": "ef15-0d4f-2121-663f", "type": "selectionEntryGroup"},
+                      {
+                        "name": "Astates Shotgun and Varients",
+                        "id": "fe38-ee0c-8262-a9ab",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "e417-d65f-510d-95ce",
+                        "type": "selectionEntryGroup"
+                      },
+                      {
+                        "name": "Nemesis Bolter",
+                        "id": "5c18-170e-130c-d2b0",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "2557-0490-3b5b-9a8b",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 10}]
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "hidden",
+                        "type": "set",
+                        "value": true,
+                        "conditions": [
+                          {
+                            "childId": "8b7c-114e-8bb0-f5e9",
+                            "childName": "Twin Lightning Claw and Varients",
+                            "field": "selections",
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "atLeast",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Pistol",
+                    "id": "cee7-0dc3-acb1-d312",
+                    "defaultSelectionEntryId": "none",
+                    "hidden": false,
+                    "constraints": [
+                      {"id": "14cb-7abc-1258-5fa0", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "52df-5470-0893-d781", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ],
+                    "entryLinks": [
+                      {
+                        "name": "Bolt Pistol and Varients",
+                        "id": "52bb-188c-80a9-9400",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "1b33-80a7-5b26-d74d",
+                        "type": "selectionEntryGroup"
+                      },
+                      {
+                        "name": "Hand Flamer and Varients",
+                        "id": "97a4-4ad0-1801-1922",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "e3c5-fb8f-0723-fc93",
+                        "type": "selectionEntryGroup"
+                      },
+                      {
+                        "name": "Volkite Serpenta",
+                        "id": "7386-bb3a-42ca-411c",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "384a-62af-34d3-fe91",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 5}]
+                      },
+                      {
+                        "name": "Plasma Pistol and Varient",
+                        "id": "fbec-c574-ea45-cc46",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "2b1e-785e-e04f-18a1",
+                        "type": "selectionEntryGroup"
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "hidden",
+                        "type": "set",
+                        "value": true,
+                        "conditions": [
+                          {
+                            "childId": "8b7c-114e-8bb0-f5e9",
+                            "childName": "Twin Lightning Claw and Varients",
+                            "field": "selections",
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "atLeast",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Melee",
+                    "id": "7cfe-a97e-f04b-246c",
+                    "defaultSelectionEntryId": "none",
+                    "hidden": false,
+                    "constraints": [{"id": "9c02-941c-e2aa-6c05", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                    "entryLinks": [
+                      {
+                        "name": "Twin Lightning Claw and Varients",
+                        "id": "f966-e95c-2ddf-91fd",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "8b7c-114e-8bb0-f5e9",
+                        "type": "selectionEntryGroup"
+                      },
+                      {
+                        "name": "Chainsword and Varients",
+                        "id": "38a7-f42b-93b1-e1e5",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "8192-b0fa-da73-a9f3",
+                        "type": "selectionEntryGroup",
+                        "modifiers": [{"affects": "self.entries.recursive", "field": "51b2-306e-1021-d207", "type": "increment", "value": 2}]
+                      },
+                      {
+                        "name": "Charnabal Weapons",
+                        "id": "6684-ea98-8463-3623",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "c576-143d-e24c-e5b0",
+                        "type": "selectionEntryGroup",
+                        "modifiers": [{"affects": "self.entries.recursive", "field": "51b2-306e-1021-d207", "type": "decrement", "value": 5}]
+                      },
+                      {
+                        "name": "Lightning Claw and Varients",
+                        "id": "b75e-94f9-5689-1d20",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "1df6-e1ba-f26a-9cd5",
+                        "type": "selectionEntryGroup",
+                        "modifiers": [{"affects": "self.entries.recursive", "field": "51b2-306e-1021-d207", "type": "decrement", "value": 5}]
+                      },
+                      {
+                        "name": "Power Weapons and Varients",
+                        "id": "9385-6896-118d-ca9a",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "1c03-4e66-0dfa-e670",
+                        "type": "selectionEntryGroup",
+                        "modifiers": [{"affects": "self.entries.recursive", "field": "51b2-306e-1021-d207", "type": "decrement", "value": 5}]
+                      },
+                      {
+                        "name": "Heavy Chainsword",
+                        "id": "4144-dd12-7966-5aba",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "b163-b99c-82ce-40fb",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 5}]
+                      },
+                      {
+                        "name": "Power Fists and Varients",
+                        "id": "fa32-2f76-a3bb-cdd3",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "daed-dbd8-dc82-b169",
+                        "type": "selectionEntryGroup",
+                        "modifiers": [{"affects": "self.entries.recursive", "field": "51b2-306e-1021-d207", "type": "increment", "value": 5}]
+                      },
+                      {
+                        "name": "Thunder Hammer and Varients",
+                        "id": "fce4-2d19-1b90-1fc2",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "310d-3386-d97d-8d4c",
+                        "type": "selectionEntryGroup",
+                        "modifiers": [{"affects": "self.entries.recursive", "field": "51b2-306e-1021-d207", "type": "increment", "value": 5}]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Veteran",
+            "id": "f6c8-3eab-abe5-22dd",
+            "hidden": false,
+            "import": true,
+            "type": "model",
+            "constraints": [
+              {"id": "0ba3-cd41-4d74-b921", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 4},
+              {"id": "178e-079f-1d14-f9fc", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 9}
+            ],
+            "costs": [
+              {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 18},
+              {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+              {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+              {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+              {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+              {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+              {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+              {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0}
+            ],
+            "profiles": [
+              {
+                "name": "Veteran",
+                "id": "e3cf-7567-0e2f-6bfc",
+                "hidden": false,
+                "typeId": "c547-1836-d8a-ff4f",
+                "typeName": "Unit",
+                "characteristics": [
+                  {"name": "M", "$text": "6\"", "typeId": "e703-ecb6-5ce7-aec1"},
+                  {"name": "T", "$text": "5", "typeId": "d29d-cf75-fc2d-34a4"},
+                  {"name": "Sv", "$text": "3+", "typeId": "450-a17e-9d5e-29da"},
+                  {"name": "W", "$text": "3", "typeId": "750a-a2ec-90d3-21fe"},
+                  {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
+                  {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
+                  {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
+                  {"name": "Base", "$text": "32mm", "typeId": "nr-base-size"},
+                  {"name": "Transport Space", "$text": "1", "typeId": "066b-99aa-fbd6-9a44"}
+                ]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "Wargear",
+                "id": "97f2-dc98-c69b-9653",
+                "hidden": false,
+                "entryLinks": [
+                  {
+                    "name": "Legion Wargear",
+                    "id": "d302-5290-f9bd-913e",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 1,
+                    "targetId": "c9cb-1373-c8b7-96a1",
+                    "type": "selectionEntryGroup"
+                  },
+                  {"name": "Bayonets", "id": "073f-2b3c-8c97-314d", "hidden": false, "import": true, "targetId": "f7a6-41df-a668-7115", "type": "selectionEntryGroup"},
+                  {
+                    "name": "Nuncio-Vox",
+                    "id": "9e3b-956b-99f4-b255",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "e00c-923e-0d7a-5fc0",
+                    "type": "selectionEntry",
+                    "constraints": [{"id": "c7d7-8072-0d72-dac6", "field": "selections", "includeChildSelections": true, "scope": "unit-self", "shared": true, "type": "max", "value": 1}],
+                    "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 10}]
+                  },
+                  {
+                    "name": "Augury Scanner",
+                    "id": "11e7-dc53-8ea2-92bc",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "5d06-a908-b985-1a33",
+                    "type": "selectionEntry",
+                    "constraints": [{"id": "173a-7435-8f2f-4a6f", "field": "selections", "includeChildSelections": true, "scope": "unit-self", "shared": true, "type": "max", "value": 1}],
+                    "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 10}]
+                  },
+                  {
+                    "name": "Legion Vexilla",
+                    "id": "4fc7-95a7-7109-da87",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "14c4-4f9b-44a3-ad79",
+                    "type": "selectionEntry",
+                    "constraints": [{"id": "f7a2-bf37-4ba0-0dbc", "field": "selections", "includeChildSelections": true, "scope": "unit-self", "shared": true, "type": "max", "value": 1}],
+                    "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 10}]
+                  }
+                ]
+              },
+              {
+                "name": "Weapons",
+                "id": "65dc-55fd-bf3e-9a43",
+                "hidden": false,
+                "selectionEntryGroups": [
+                  {
+                    "name": "Ranged",
+                    "id": "50a7-ad43-c81d-130d",
+                    "defaultSelectionEntryId": "none",
+                    "hidden": false,
+                    "constraints": [
+                      {"id": "b148-6d52-d260-29c1", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "b3e5-6a12-d7b8-9c33", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ],
+                    "entryLinks": [
+                      {"name": "Bolter and Varients", "id": "1f3c-26f3-6c37-3470", "hidden": false, "import": true, "targetId": "ee24-06da-585c-4500", "type": "selectionEntryGroup"},
+                      {"name": "Combi-Weapon", "id": "4841-928d-3a73-09fb", "hidden": false, "import": true, "targetId": "ef15-0d4f-2121-663f", "type": "selectionEntryGroup"},
+                      {
+                        "name": "Astates Shotgun and Varients",
+                        "id": "b7bb-cab7-4337-2c39",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "e417-d65f-510d-95ce",
+                        "type": "selectionEntryGroup"
+                      },
+                      {
+                        "name": "Nemesis Bolter",
+                        "id": "3113-d5bf-f7f0-c37c",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "2557-0490-3b5b-9a8b",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 10}]
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "hidden",
+                        "type": "set",
+                        "value": true,
+                        "conditions": [
+                          {
+                            "childId": "8b7c-114e-8bb0-f5e9",
+                            "childName": "Twin Lightning Claw and Varients",
+                            "field": "selections",
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "atLeast",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ],
+                    "selectionEntryGroups": [
+                      {
+                        "name": "Special Weapon",
+                        "id": "a94d-864f-0f2c-0815",
+                        "defaultSelectionEntryId": "none",
+                        "hidden": false,
+                        "constraints": [{"id": "868a-8160-79aa-c4c4", "field": "selections", "includeChildSelections": true, "scope": "unit-self", "shared": true, "type": "max", "value": 0}],
+                        "entryLinks": [
+                          {
+                            "name": "Flamer and Varients",
+                            "id": "565a-7172-b377-94c3",
+                            "hidden": false,
+                            "import": true,
+                            "targetId": "4a22-bb1a-5bae-da16",
+                            "type": "selectionEntryGroup",
+                            "modifiers": [{"affects": "self.entries.recursive", "field": "51b2-306e-1021-d207", "type": "decrement", "value": 3}]
+                          },
+                          {
+                            "name": "Plasma Gun and Varients",
+                            "id": "16c5-bd9f-6be0-cf13",
+                            "hidden": false,
+                            "import": true,
+                            "targetId": "9020-45ea-79cb-2c4a",
+                            "type": "selectionEntryGroup",
+                            "modifiers": [{"affects": "self.entries.recursive", "field": "51b2-306e-1021-d207", "type": "decrement", "value": 5}]
+                          },
+                          {
+                            "name": "Graviton Gun and Varients",
+                            "id": "3c77-178b-3495-cd39",
+                            "hidden": false,
+                            "import": true,
+                            "targetId": "4485-a2d2-e39f-971c",
+                            "type": "selectionEntryGroup",
+                            "modifiers": [{"affects": "self.entries.recursive", "field": "51b2-306e-1021-d207", "type": "decrement", "value": 5}]
+                          },
+                          {
+                            "name": "Heavy Flamer and Varients",
+                            "id": "2187-3816-abba-1c68",
+                            "hidden": false,
+                            "import": true,
+                            "targetId": "593a-3255-07bd-ee1d",
+                            "type": "selectionEntryGroup",
+                            "modifiers": [{"affects": "self.entries.recursive", "field": "51b2-306e-1021-d207", "type": "increment", "value": 5}]
+                          },
+                          {
+                            "name": "Heavy Bolter and Varients",
+                            "id": "94d0-aefd-1fa0-4730",
+                            "hidden": false,
+                            "import": true,
+                            "targetId": "572b-4242-17aa-7fd5",
+                            "type": "selectionEntryGroup",
+                            "modifiers": [{"affects": "self.entries.recursive", "field": "51b2-306e-1021-d207", "type": "increment", "value": 10}]
+                          },
+                          {
+                            "name": "Missile Laucher and Ammo",
+                            "id": "1b13-d43e-4ab9-1157",
+                            "hidden": false,
+                            "import": true,
+                            "targetId": "3627-010f-12ac-ebda",
+                            "type": "selectionEntryGroup",
+                            "modifiers": [
+                              {"affects": "self.entries.recursive", "field": "51b2-306e-1021-d207", "type": "increment", "value": 10},
+                              {"affects": "8e27-a0cb-c87e-c2e6", "field": "hidden", "type": "set", "value": true}
+                            ]
+                          },
+                          {
+                            "name": "Meltagun",
+                            "id": "be0a-36c3-876d-3c38",
+                            "hidden": false,
+                            "import": true,
+                            "targetId": "2bc7-0a6a-1478-f816",
+                            "type": "selectionEntry",
+                            "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 15}]
+                          }
+                        ],
+                        "modifiers": [
+                          {
+                            "field": "868a-8160-79aa-c4c4",
+                            "type": "increment",
+                            "value": 1,
+                            "repeats": [
+                              {
+                                "childId": "model",
+                                "childName": "model",
+                                "field": "selections",
+                                "includeChildSelections": true,
+                                "repeats": 1,
+                                "roundUp": false,
+                                "scope": "unit-self",
+                                "shared": true,
+                                "value": 5
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Pistol",
+                    "id": "0ad3-03ff-e5ed-44e5",
+                    "defaultSelectionEntryId": "none",
+                    "hidden": false,
+                    "constraints": [
+                      {"id": "8d88-f701-f88e-fdf8", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "ee3a-2349-e04d-664e", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ],
+                    "entryLinks": [
+                      {
+                        "name": "Bolt Pistol and Varients",
+                        "id": "ec5a-99e7-ea0e-8ad6",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "1b33-80a7-5b26-d74d",
+                        "type": "selectionEntryGroup"
+                      },
+                      {
+                        "name": "Hand Flamer and Varients",
+                        "id": "d5c5-f674-ca59-82d0",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "e3c5-fb8f-0723-fc93",
+                        "type": "selectionEntryGroup"
+                      },
+                      {
+                        "name": "Volkite Serpenta",
+                        "id": "c163-8986-20a7-1e08",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "384a-62af-34d3-fe91",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 5}]
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "hidden",
+                        "type": "set",
+                        "value": true,
+                        "conditions": [
+                          {
+                            "childId": "8b7c-114e-8bb0-f5e9",
+                            "childName": "Twin Lightning Claw and Varients",
+                            "field": "selections",
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "atLeast",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Melee",
+                    "id": "7268-549b-6ecf-4478",
+                    "defaultSelectionEntryId": "none",
+                    "hidden": false,
+                    "constraints": [{"id": "d0f7-1086-a3fc-e765", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                    "entryLinks": [
+                      {
+                        "name": "Twin Lightning Claw and Varients",
+                        "id": "fe23-b7bb-db18-3e31",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "8b7c-114e-8bb0-f5e9",
+                        "type": "selectionEntryGroup"
+                      },
+                      {
+                        "name": "Chainsword and Varients",
+                        "id": "7b13-f051-09d4-a3fd",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "8192-b0fa-da73-a9f3",
+                        "type": "selectionEntryGroup",
+                        "modifiers": [{"affects": "self.entries.recursive", "field": "51b2-306e-1021-d207", "type": "increment", "value": 2}]
+                      },
+                      {
+                        "name": "Charnabal Weapons",
+                        "id": "2fb6-f051-bafc-6220",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "c576-143d-e24c-e5b0",
+                        "type": "selectionEntryGroup",
+                        "modifiers": [{"affects": "self.entries.recursive", "field": "51b2-306e-1021-d207", "type": "decrement", "value": 5}]
+                      },
+                      {
+                        "name": "Lightning Claw and Varients",
+                        "id": "24ba-417c-88d5-b404",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "1df6-e1ba-f26a-9cd5",
+                        "type": "selectionEntryGroup",
+                        "modifiers": [{"affects": "self.entries.recursive", "field": "51b2-306e-1021-d207", "type": "decrement", "value": 5}]
+                      },
+                      {
+                        "name": "Power Weapons and Varients",
+                        "id": "c560-2392-66e0-0271",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "1c03-4e66-0dfa-e670",
+                        "type": "selectionEntryGroup",
+                        "modifiers": [{"affects": "self.entries.recursive", "field": "51b2-306e-1021-d207", "type": "decrement", "value": 5}]
+                      },
+                      {
+                        "name": "Heavy Chainsword",
+                        "id": "e3a8-e4c3-5cd7-e9f2",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "b163-b99c-82ce-40fb",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 5}]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Legion Reconnaissance Squad",
+        "id": "9bac-90c5-945d-021d",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "TROOPS", "id": "be11-6abd-494e-3959", "hidden": false, "primary": true, "targetId": "5a42-7fa6-5d70-ced1"},
+          {"name": "Infantry", "id": "734f-0d49-d0e6-a296", "hidden": false, "primary": false, "targetId": "cf47-a0d7-7207-29dc"},
+          {"name": "Reconnaissance Squad", "id": "7e69-4efc-6e42-1311", "hidden": false, "primary": false, "targetId": "76dc-8c28-2b22-1cea"}
+        ],
+        "constraints": [
+          {"id": "773c-3382-435a-b3e7", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3},
+          {
+            "id": "2186-329a-856d-09e3",
+            "childId": "0923-1d5c-17e3-3598",
+            "childName": "HQ",
+            "field": "associations",
+            "scope": "self",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "82db-18ac-78d1-3010",
+            "childId": "26d3-3828-6b9d-607e",
+            "childName": "SUPPORT",
+            "field": "associations",
+            "scope": "self",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "costs": [
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 25},
+          {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+          {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+          {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+          {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+          {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+          {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+          {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0}
+        ],
+        "modifiers": [
+          {"affects": "self.entries.recursive.profiles.Ranged Weapons", "field": "94d-8a98-cf90-183e", "type": "increment", "value": 1},
+          {"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "95d1-95f-45b4-11d6", "type": "increment", "value": 1}
+        ],
+        "selectionEntries": [
+          {
+            "name": "Recon Sergeant",
+            "id": "4afb-9939-3123-0384",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "type": "upgrade",
+            "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2337-daa1-6682-b110", "type": "increment", "value": 1}]
           }
         ]
       }

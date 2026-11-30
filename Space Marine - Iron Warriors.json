@@ -9,6 +9,20 @@
     "revision": 1,
     "type": "catalogue",
     "catalogueLinks": [{"name": "Space Marine - Standard", "id": "7676-5c3c-95cf-7d3f", "targetId": "ee94-5436-b6ea-2c77", "type": "catalogue"}],
+    "categoryEntries": [
+      {"name": "Kravek Morne", "id": "e754-ff7b-335d-886d", "hidden": false},
+      {"name": "Admant Eternals", "id": "95e3-69a6-b0a5-ff3b", "hidden": false},
+      {"name": "Deamon", "id": "9c56-ab3d-f712-944b", "hidden": false},
+      {"name": "The 1st Defiler", "id": "7f1f-2112-bc6f-0bd6", "hidden": false},
+      {"name": "Siege Breaker", "id": "31f9-d717-4eab-1797", "hidden": false},
+      {"name": "Defiler", "id": "e3d1-8971-f443-cd99", "hidden": false},
+      {"name": "Master of Deamonic Arsenal", "id": "cd95-93b3-b8a2-8ccc", "hidden": false},
+      {"name": "Forgefiend", "id": "f8f3-cdb8-74bd-e048", "hidden": false},
+      {"name": "Heldrake", "id": "bbab-64a8-3a2b-5bdc", "hidden": false},
+      {"name": "Maulerfiend", "id": "6eb7-6f7c-d928-3f26", "hidden": false},
+      {"name": "Venomcrawler", "id": "b297-6663-f45c-1b6d", "hidden": false},
+      {"name": "Custom", "id": "1908-08d4-51d8-9f20", "hidden": false}
+    ],
     "entryLinks": [
       {
         "name": "Legion Cataphractii Centurion",
@@ -20,7 +34,2319 @@
       },
       {"name": "Detachment", "id": "4868-e903-2925-19e5", "hidden": false, "import": true, "targetId": "9ada-e8da-ee88-f334", "type": "selectionEntry"},
       {"name": "Legion Rule", "id": "1800-aef6-3be4-8859", "hidden": false, "import": true, "targetId": "b4a3-1392-2dd1-18af", "type": "selectionEntry"},
-      {"name": "Loyalty", "id": "29a8-f38c-4e6e-5f15", "hidden": false, "import": true, "targetId": "d2f3-bec0-ce39-a6fe", "type": "selectionEntry"}
+      {"name": "Loyalty", "id": "29a8-f38c-4e6e-5f15", "hidden": false, "import": true, "targetId": "d2f3-bec0-ce39-a6fe", "type": "selectionEntry"},
+      {
+        "name": "Legion Terminator Cataphractii Squad",
+        "id": "c4c8-b5b7-fbe8-1609",
+        "hidden": false,
+        "import": true,
+        "targetId": "fafc-4fde-8ab5-6a14",
+        "type": "selectionEntry",
+        "modifiers": [{"affects": "self.entries", "field": "category", "scope": "parent", "type": "add", "value": "adc0-9d98-1048-380f"}]
+      },
+      {
+        "name": "Kravek Morne",
+        "id": "c112-2356-3a5f-b6e2",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 1,
+        "targetId": "fbda-1bd1-8239-47a4",
+        "type": "selectionEntry"
+      },
+      {
+        "name": "Admant Eternals",
+        "id": "2ef8-0de7-98a3-1b6a",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 1,
+        "targetId": "30d2-20d4-bdc3-6c63",
+        "type": "selectionEntry"
+      },
+      {
+        "name": "Legion Cataphractii Command Squad",
+        "id": "a080-4369-20e3-e97b",
+        "hidden": false,
+        "import": true,
+        "targetId": "4613-c06d-eba3-d8ad",
+        "type": "selectionEntry"
+      },
+      {
+        "name": "The 1st Defiler",
+        "id": "851d-587b-8aa4-501a",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 1,
+        "targetId": "a706-2b51-dceb-903c",
+        "type": "selectionEntry"
+      },
+      {"name": "Defiler", "id": "019e-4bb6-1931-e766", "hidden": false, "import": true, "targetId": "3373-5e5e-b43f-ecf7", "type": "selectionEntry"},
+      {
+        "name": "Legion Tactical Squad",
+        "id": "1367-4eb2-4caa-398e",
+        "hidden": false,
+        "import": true,
+        "targetId": "4e82-b9c9-3689-9036",
+        "type": "selectionEntry",
+        "modifiers": [{"affects": "self.entries", "field": "category", "scope": "parent", "type": "add", "value": "adc0-9d98-1048-380f"}]
+      },
+      {"name": "Forgefiend", "id": "22fe-9b6b-bb22-d667", "hidden": false, "import": true, "targetId": "e200-e7c2-e087-d830", "type": "selectionEntry"},
+      {"name": "Heldrake", "id": "170b-8885-71f7-1e45", "hidden": false, "import": true, "targetId": "32fe-8fb1-9c95-b543", "type": "selectionEntry"},
+      {"name": "Maulerfiend", "id": "2cc4-7ab9-6aa2-6783", "hidden": false, "import": true, "targetId": "13b7-fc64-3fb9-a7f5", "type": "selectionEntry"},
+      {"name": "Venomcrawler", "id": "0eb2-3f19-a3f0-855e", "hidden": false, "import": true, "targetId": "5ad3-c13d-f358-3762", "type": "selectionEntry"}
+    ],
+    "sharedAssociations": [
+      {
+        "name": "Leading",
+        "id": "17e2-5e0c-f2d4-bf20",
+        "action": "group",
+        "childId": "unit",
+        "childName": "unit",
+        "comment": "IW Infantry",
+        "includeChildSelections": true,
+        "max": 1,
+        "min": 0,
+        "scope": "force",
+        "conditionGroups": [
+          {
+            "type": "or",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditionGroups": [
+                      {
+                        "type": "and",
+                        "conditions": [
+                          {
+                            "childId": "d6a9-1be6-c8a3-e9b6",
+                            "childName": "Legion Veteran Squad",
+                            "field": "selections",
+                            "scope": "self",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "any",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "queryFromSelf": false,
+                            "scope": "dda2-bb0a-215e-ad9c",
+                            "shared": true,
+                            "type": "lessThan",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ],
+                    "conditions": [
+                      {
+                        "childId": "28f3-f59a-e75f-510c",
+                        "childName": "Command Squad",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "5133-251f-b042-6d44",
+                        "childName": "Despoiler Squad",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "5f4c-d1f8-6bb3-1f27",
+                        "childName": "Rapier Squad",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "b4a7-5083-fe94-4d24",
+                        "childName": "Reconnaissance",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "c680-e891-e1f7-4732",
+                        "childName": "Tactical Squad",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "conditions": [
+                  {
+                    "childId": "dda2-bb0a-215e-ad9c",
+                    "childName": "Jump Pack",
+                    "field": "selections",
+                    "queryFromSelf": true,
+                    "scope": "self",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "2a50-a99f-35d3-d8de",
+                    "childName": "Heavy",
+                    "field": "selections",
+                    "queryFromSelf": true,
+                    "scope": "self",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "type": "and",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditionGroups": [
+                      {
+                        "type": "and",
+                        "conditions": [
+                          {
+                            "childId": "d6a9-1be6-c8a3-e9b6",
+                            "childName": "Legion Veteran Squad",
+                            "field": "selections",
+                            "scope": "self",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "any",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "queryFromSelf": false,
+                            "scope": "dda2-bb0a-215e-ad9c",
+                            "shared": true,
+                            "type": "atLeast",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ],
+                    "conditions": [{"childId": "be0c-b314-cf10-1d92", "childName": "Assault Squad", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1}]
+                  }
+                ],
+                "conditions": [
+                  {
+                    "childId": "dda2-bb0a-215e-ad9c",
+                    "childName": "Jump Pack",
+                    "field": "selections",
+                    "queryFromSelf": true,
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "f097-668f-495a-4a89",
+                    "childName": "Breacher Squad",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "dda2-bb0a-215e-ad9c",
+                    "childName": "Jump Pack",
+                    "field": "selections",
+                    "queryFromSelf": true,
+                    "scope": "self",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "2a50-a99f-35d3-d8de",
+                    "childName": "Heavy",
+                    "field": "selections",
+                    "queryFromSelf": true,
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Leading",
+        "id": "1808-f84f-1308-465b",
+        "action": "group",
+        "childId": "unit",
+        "childName": "unit",
+        "comment": "IW Cat. Terminator",
+        "includeChildSelections": true,
+        "max": 1,
+        "min": 0,
+        "scope": "force",
+        "conditions": [
+          {
+            "childId": "488a-df00-2a62-ae8a",
+            "childName": "Terminator Cataphractii Squad",
+            "field": "selections",
+            "includeChildSelections": true,
+            "scope": "self",
+            "shared": true,
+            "type": "instanceOf",
+            "value": 1
+          },
+          {
+            "childId": "dec0-dde8-3e28-d021",
+            "childName": "Cataphractii Command Squad",
+            "field": "selections",
+            "includeChildSelections": true,
+            "scope": "self",
+            "shared": true,
+            "type": "instanceOf",
+            "value": 1
+          }
+        ]
+      },
+      {
+        "name": "Leading",
+        "id": "5d0f-3d58-f162-1795",
+        "action": "group",
+        "childId": "unit",
+        "childName": "unit",
+        "comment": "IW Tart. Terminator",
+        "includeChildSelections": true,
+        "max": 1,
+        "min": 0,
+        "scope": "force",
+        "conditionGroups": [
+          {
+            "type": "or",
+            "conditions": [
+              {
+                "childId": "428d-d172-90bb-3c2f",
+                "childName": "Terminator Tartaros Squad",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "self",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
+              },
+              {
+                "childId": "6768-5209-9819-0d2e",
+                "childName": "Tartaros Command Squad",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "self",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Support",
+        "id": "f0fd-d6d1-8456-9f36",
+        "action": "group",
+        "childId": "unit",
+        "childName": "unit",
+        "comment": "IW Infantry",
+        "includeChildSelections": true,
+        "max": 1,
+        "min": 0,
+        "scope": "force",
+        "conditionGroups": [
+          {
+            "type": "or",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditionGroups": [
+                      {
+                        "type": "and",
+                        "conditions": [
+                          {
+                            "childId": "d6a9-1be6-c8a3-e9b6",
+                            "childName": "Legion Veteran Squad",
+                            "field": "selections",
+                            "scope": "self",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "any",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "queryFromSelf": false,
+                            "scope": "dda2-bb0a-215e-ad9c",
+                            "shared": true,
+                            "type": "lessThan",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ],
+                    "conditions": [
+                      {
+                        "childId": "28f3-f59a-e75f-510c",
+                        "childName": "Command Squad",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "5133-251f-b042-6d44",
+                        "childName": "Despoiler Squad",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "5f4c-d1f8-6bb3-1f27",
+                        "childName": "Rapier Squad",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "b4a7-5083-fe94-4d24",
+                        "childName": "Reconnaissance",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "c680-e891-e1f7-4732",
+                        "childName": "Tactical Squad",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "conditions": [
+                  {
+                    "childId": "dda2-bb0a-215e-ad9c",
+                    "childName": "Jump Pack",
+                    "field": "selections",
+                    "queryFromSelf": true,
+                    "scope": "self",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "2a50-a99f-35d3-d8de",
+                    "childName": "Heavy",
+                    "field": "selections",
+                    "queryFromSelf": true,
+                    "scope": "self",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "type": "and",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditionGroups": [
+                      {
+                        "type": "and",
+                        "conditions": [
+                          {
+                            "childId": "d6a9-1be6-c8a3-e9b6",
+                            "childName": "Legion Veteran Squad",
+                            "field": "selections",
+                            "scope": "self",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "any",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "queryFromSelf": false,
+                            "scope": "dda2-bb0a-215e-ad9c",
+                            "shared": true,
+                            "type": "atLeast",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ],
+                    "conditions": [{"childId": "be0c-b314-cf10-1d92", "childName": "Assault Squad", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1}]
+                  }
+                ],
+                "conditions": [
+                  {
+                    "childId": "dda2-bb0a-215e-ad9c",
+                    "childName": "Jump Pack",
+                    "field": "selections",
+                    "queryFromSelf": true,
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "f097-668f-495a-4a89",
+                    "childName": "Breacher Squad",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "dda2-bb0a-215e-ad9c",
+                    "childName": "Jump Pack",
+                    "field": "selections",
+                    "queryFromSelf": true,
+                    "scope": "self",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "2a50-a99f-35d3-d8de",
+                    "childName": "Heavy",
+                    "field": "selections",
+                    "queryFromSelf": true,
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Leading",
+        "id": "0103-5cfc-4845-38cf",
+        "action": "group",
+        "childId": "unit",
+        "childName": "unit",
+        "comment": "Kravek Morne",
+        "includeChildSelections": true,
+        "max": 1,
+        "min": 0,
+        "scope": "force",
+        "conditionGroups": [
+          {
+            "type": "or",
+            "conditions": [
+              {
+                "childId": "488a-df00-2a62-ae8a",
+                "childName": "Terminator Cataphractii Squad",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "self",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
+              },
+              {
+                "childId": "dec0-dde8-3e28-d021",
+                "childName": "Cataphractii Command Squad",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "self",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
+              },
+              {
+                "childId": "95e3-69a6-b0a5-ff3b",
+                "childName": "Admant Eternals",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "self",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "sharedSelectionEntries": [
+      {
+        "name": "Kravek Morne",
+        "id": "fbda-1bd1-8239-47a4",
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "categoryLinks": [
+          {"name": "Epic Hero", "id": "6d98-a5a9-ce05-6761", "hidden": false, "primary": true, "targetId": "4f3a-f0f7-6647-348d"},
+          {"name": "HQ", "id": "8bbf-72e0-b8cc-9ef1", "hidden": false, "primary": false, "targetId": "0923-1d5c-17e3-3598"},
+          {"name": "Character", "id": "b23e-29f1-4ea5-d3d6", "hidden": false, "primary": false, "targetId": "9cfd-1c32-585f-7d5c"},
+          {"name": "Infantry", "id": "d9e0-ad48-e269-609e", "hidden": false, "primary": false, "targetId": "cf47-a0d7-7207-29dc"},
+          {"name": "Cataphractii", "id": "6d59-a010-461b-5208", "hidden": false, "primary": false, "targetId": "6c1d-06aa-5624-0e1e"},
+          {"name": "Terminator", "id": "a86b-c687-dfab-81d9", "hidden": false, "primary": false, "targetId": "edeb-3881-fbe3-ab92"},
+          {"name": "Faction: Iron Warriors", "id": "8ddd-45a0-f44d-0ea9", "hidden": false, "primary": false, "targetId": "adc0-9d98-1048-380f"},
+          {"name": "Kravek Morne", "id": "f121-f448-ab8a-982b", "hidden": false, "primary": false, "targetId": "e754-ff7b-335d-886d"},
+          {"name": "Heavy", "id": "023e-a454-d8c0-627f", "hidden": false, "primary": false, "targetId": "2a50-a99f-35d3-d8de"},
+          {"name": "Master of the Legion", "id": "189d-e6d3-e0d4-adc0", "hidden": false, "primary": false, "targetId": "8cce-9e9a-a752-1132"},
+          {"name": "Traitor", "id": "0fe7-d666-3e26-e524", "hidden": false, "primary": false, "targetId": "4e5d-0bdd-3db1-ddf0"}
+        ],
+        "constraints": [{"id": "2797-3f45-6ecf-af7f", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "max", "value": 1}],
+        "costs": [
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 130},
+          {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+          {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+          {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+          {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+          {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+          {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+          {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0}
+        ],
+        "entryLinks": [
+          {
+            "name": "Warlord",
+            "id": "9432-8a60-f59e-1d82",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "sortIndex": 2,
+            "targetId": "5d38-e929-b805-882f",
+            "type": "selectionEntry"
+          }
+        ],
+        "infoLinks": [
+          {"name": "Deep Strike", "id": "c203-839e-fe90-c506", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
+          {"name": "Leader", "id": "a2cb-bad2-1319-c7a0", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"}
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "d4b8-2b6d-8f77-fed4",
+                "childName": "Traitor",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Kravek Morne",
+            "id": "f5ed-33c3-8335-9673",
+            "hidden": false,
+            "typeId": "c547-1836-d8a-ff4f",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "M", "$text": "5\"", "typeId": "e703-ecb6-5ce7-aec1"},
+              {"name": "T", "$text": "6", "typeId": "d29d-cf75-fc2d-34a4"},
+              {"name": "Sv", "$text": "2+", "typeId": "450-a17e-9d5e-29da"},
+              {"name": "W", "$text": "6", "typeId": "750a-a2ec-90d3-21fe"},
+              {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
+              {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
+              {"name": "InSv", "$text": "4+", "typeId": "55a7-5b54-c60d-11dc"},
+              {"name": "Base", "$text": "50mm", "typeId": "nr-base-size"},
+              {"name": "Transport Space", "$text": "3", "typeId": "066b-99aa-fbd6-9a44"}
+            ]
+          },
+          {
+            "name": "Headlong Destruction",
+            "id": "3331-617b-890b-34bb",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Each time a model in this unit makes an attack that targets the closest eligible enemy unit, improve the Armour Penetration characteristic of that attack by 1.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Architect of Ruin",
+            "id": "91a2-595f-173d-2c56",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "At the start of the battle, select one unit in your opponent’s army to be this model’s hated foe. Each time this model makes an attack that targets its hated foe, you can re-roll the Wound roll. Each time this model’s hated foe is destroyed, you can select a new unit from your opponent’s army to be its hated foe.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Leader",
+            "id": "ca4e-0db2-070c-ab9c",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "This model can lead: **Terminator Cataphractii Squads**, **Cataphractii Command Squads**, **Adamant Eternals**",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapons",
+            "id": "26e4-f2b7-7f1a-97d5",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Combi-Bolter and Varients",
+                "id": "dce4-4344-39f3-2697",
+                "hidden": false,
+                "import": true,
+                "targetId": "330d-3d98-7a61-c9db",
+                "type": "selectionEntryGroup",
+                "constraints": [
+                  {"id": "602e-db57-10a3-0aa9", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "4cfb-5e1f-16f4-5b9d", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "modifiers": [{"affects": "self.entries.recursive", "field": "51b2-306e-1021-d207", "type": "decrement", "value": 5}]
+              },
+              {
+                "name": "Power Fists and Varients",
+                "id": "da49-84dd-8ebe-25c4",
+                "hidden": false,
+                "import": true,
+                "targetId": "daed-dbd8-dc82-b169",
+                "type": "selectionEntryGroup",
+                "constraints": [
+                  {"id": "a74b-988e-2e6e-f891", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "167f-4a9c-e608-15d4", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "modifiers": [
+                  {"affects": "self.entries.4ed3-f1fd-a315-c433", "field": "hidden", "type": "set", "value": true},
+                  {"affects": "self.entries.recursive", "field": "51b2-306e-1021-d207", "type": "decrement", "value": 15}
+                ]
+              },
+              {
+                "name": "Flamer",
+                "id": "a6f5-2240-051c-1034",
+                "hidden": false,
+                "import": true,
+                "targetId": "3cb7-5b49-5872-f4c0",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "04fd-3fa8-4550-01c2", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "bf6a-ef09-aec9-2818", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              },
+              {
+                "name": "Servo-harness",
+                "id": "77cb-d28d-3630-0e90",
+                "hidden": false,
+                "import": true,
+                "targetId": "dd79-6096-5136-5cb7",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "6876-16e4-5555-7140", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "d344-4b24-40e1-e2cf", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              },
+              {
+                "name": "Last Argument",
+                "id": "528b-204a-a495-e5cf",
+                "hidden": false,
+                "import": true,
+                "targetId": "5490-019f-741f-5fc5",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "b1c9-091f-583c-cf42", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "7d48-386b-f12b-c68d", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Admant Eternals",
+        "id": "30d2-20d4-bdc3-6c63",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "Epic Hero", "id": "dc7d-e37d-e710-b392", "hidden": false, "primary": false, "targetId": "4f3a-f0f7-6647-348d"},
+          {"name": "Infantry", "id": "c6e4-49ec-1682-4f3d", "hidden": false, "primary": false, "targetId": "cf47-a0d7-7207-29dc"},
+          {"name": "Cataphractii", "id": "aa88-bca7-3643-b105", "hidden": false, "primary": false, "targetId": "6c1d-06aa-5624-0e1e"},
+          {"name": "Terminator", "id": "f269-eaa5-615c-5899", "hidden": false, "primary": false, "targetId": "edeb-3881-fbe3-ab92"},
+          {"name": "Heavy", "id": "798c-d36b-11d2-f498", "hidden": false, "primary": false, "targetId": "2a50-a99f-35d3-d8de"},
+          {"name": "Faction: Iron Warriors", "id": "bdde-72de-a756-3ebe", "hidden": false, "primary": false, "targetId": "adc0-9d98-1048-380f"},
+          {"name": "Admant Eternals", "id": "7a3e-1384-802e-e212", "hidden": false, "primary": false, "targetId": "95e3-69a6-b0a5-ff3b"},
+          {"name": "RETINUE", "id": "87be-3456-aab2-aa71", "hidden": false, "primary": true, "targetId": "6726-d136-0e5d-75ba"},
+          {"name": "Traitor", "id": "a0c8-b140-f0c1-6490", "hidden": false, "primary": false, "targetId": "4e5d-0bdd-3db1-ddf0"},
+          {"name": "Custom", "id": "4083-f68c-7b92-a777", "hidden": false, "primary": false, "targetId": "1908-08d4-51d8-9f20"}
+        ],
+        "constraints": [
+          {
+            "id": "bc83-55ca-b373-c954",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "6f6a-b7a4-f81e-f3e5",
+            "childId": "0923-1d5c-17e3-3598",
+            "childName": "HQ",
+            "field": "associations",
+            "scope": "self",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "947e-494a-7959-a058",
+            "childId": "26d3-3828-6b9d-607e",
+            "childName": "SUPPORT",
+            "field": "associations",
+            "scope": "self",
+            "shared": true,
+            "type": "max",
+            "value": 0
+          }
+        ],
+        "costs": [
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 250},
+          {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+          {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+          {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+          {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+          {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+          {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+          {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0}
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "d4b8-2b6d-8f77-fed4",
+                "childName": "Traitor",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Retinue of the Ruiner",
+            "id": "3123-b211-e76a-32ae",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "While being lead by **Kravek Morne** improve the **AP bonus** form **Headlong Destruction** by 1",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Eternal Lord",
+            "id": "9e32-37fe-06a9-91e4",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "type": "model",
+            "categoryLinks": [{"name": "Sergeant", "id": "ed96-147d-c500-1364", "hidden": false, "primary": false, "targetId": "1b89-2a11-284b-ccaa"}],
+            "constraints": [
+              {"id": "accc-bc83-7447-25a2", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "8680-e6c6-c776-7785", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
+            "profiles": [
+              {
+                "name": "Eternal Lord",
+                "id": "ac62-a7de-24ca-d2ca",
+                "hidden": false,
+                "typeId": "c547-1836-d8a-ff4f",
+                "typeName": "Unit",
+                "characteristics": [
+                  {"name": "M", "$text": "5\"", "typeId": "e703-ecb6-5ce7-aec1"},
+                  {"name": "T", "$text": "6", "typeId": "d29d-cf75-fc2d-34a4"},
+                  {"name": "Sv", "$text": "2+", "typeId": "450-a17e-9d5e-29da"},
+                  {"name": "W", "$text": "4", "typeId": "750a-a2ec-90d3-21fe"},
+                  {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
+                  {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
+                  {"name": "InSv", "$text": "4+", "typeId": "55a7-5b54-c60d-11dc"},
+                  {"name": "Base", "$text": "40mm", "typeId": "nr-base-size"},
+                  {"name": "Transport Space", "$text": "2", "typeId": "066b-99aa-fbd6-9a44"}
+                ]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "Weapons",
+                "id": "b5a3-0929-2186-a8fb",
+                "hidden": false,
+                "entryLinks": [
+                  {
+                    "name": "Heavy Flamer and Varients",
+                    "id": "be97-cf54-e6f5-aca3",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "593a-3255-07bd-ee1d",
+                    "type": "selectionEntryGroup",
+                    "constraints": [
+                      {"id": "5737-744f-449e-c231", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "e6e1-45cb-8918-a4b2", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ],
+                    "modifiers": [{"affects": "self.entries.recursive", "field": "51b2-306e-1021-d207", "type": "decrement", "value": 5}]
+                  },
+                  {
+                    "name": "Power Fists and Varients",
+                    "id": "9904-5d99-3840-f89e",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "daed-dbd8-dc82-b169",
+                    "type": "selectionEntryGroup",
+                    "constraints": [
+                      {"id": "8347-1d2a-0a45-95e7", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "dc4c-003a-7bd3-9391", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ],
+                    "modifiers": [{"affects": "self.entries.recursive", "field": "51b2-306e-1021-d207", "type": "decrement", "value": 15}]
+                  },
+                  {
+                    "name": "Servo-harness",
+                    "id": "5672-5735-fd2d-fc98",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "dd79-6096-5136-5cb7",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {"id": "409d-7f1b-69f6-c831", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "a9e5-f582-0e45-5ed7", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Admant Eternal Terminators",
+            "id": "a85a-ac1e-26f0-1ac2",
+            "hidden": false,
+            "import": true,
+            "type": "model",
+            "constraints": [
+              {"id": "0785-1911-a4ea-8544", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 4},
+              {"id": "618e-09d5-92c5-0935", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 9}
+            ],
+            "profiles": [
+              {
+                "name": "Admant Eternal Terminators",
+                "id": "5880-40c5-1b4e-9570",
+                "hidden": false,
+                "typeId": "c547-1836-d8a-ff4f",
+                "typeName": "Unit",
+                "characteristics": [
+                  {"name": "M", "$text": "5\"", "typeId": "e703-ecb6-5ce7-aec1"},
+                  {"name": "T", "$text": "6", "typeId": "d29d-cf75-fc2d-34a4"},
+                  {"name": "Sv", "$text": "2+", "typeId": "450-a17e-9d5e-29da"},
+                  {"name": "W", "$text": "4", "typeId": "750a-a2ec-90d3-21fe"},
+                  {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
+                  {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
+                  {"name": "InSv", "$text": "4+", "typeId": "55a7-5b54-c60d-11dc"},
+                  {"name": "Base", "$text": "40mm", "typeId": "nr-base-size"},
+                  {"name": "Transport Space", "$text": "2", "typeId": "066b-99aa-fbd6-9a44"}
+                ]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "Weapons",
+                "id": "0f3b-8652-956c-4cdb",
+                "hidden": false,
+                "entryLinks": [
+                  {
+                    "name": "Heavy Flamer and Varients",
+                    "id": "8e94-aa66-7975-e8cc",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "593a-3255-07bd-ee1d",
+                    "type": "selectionEntryGroup",
+                    "constraints": [
+                      {"id": "8000-4fff-9065-0c8b", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "75a6-7ac6-f794-7643", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ],
+                    "modifiers": [{"affects": "self.entries.recursive", "field": "51b2-306e-1021-d207", "type": "decrement", "value": 5}]
+                  },
+                  {
+                    "name": "Power Fists and Varients",
+                    "id": "6262-af8a-636a-b109",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "daed-dbd8-dc82-b169",
+                    "type": "selectionEntryGroup",
+                    "constraints": [
+                      {"id": "5c4e-51fb-b24f-57f3", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "6f2b-b0d6-a88f-effb", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ],
+                    "modifiers": [{"affects": "self.entries.recursive", "field": "51b2-306e-1021-d207", "type": "decrement", "value": 15}]
+                  },
+                  {
+                    "name": "Servo-harness",
+                    "id": "a99b-dab4-9f70-94a8",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "dd79-6096-5136-5cb7",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {"id": "12b8-11e9-53bb-fe9a", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "b42b-d4eb-88dd-f3e5", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "The 1st Defiler",
+        "id": "a706-2b51-dceb-903c",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "categoryLinks": [
+          {"name": "Epic Hero", "id": "180a-f03e-cecc-4387", "hidden": false, "primary": true, "targetId": "4f3a-f0f7-6647-348d"},
+          {"name": "HQ", "id": "8852-93c7-c526-9ea7", "hidden": false, "primary": false, "targetId": "0923-1d5c-17e3-3598"},
+          {"name": "Character", "id": "eafe-f987-4239-1218", "hidden": false, "primary": false, "targetId": "9cfd-1c32-585f-7d5c"},
+          {"name": "Vehicle", "id": "5d20-1931-2dc7-6d9b", "hidden": false, "primary": false, "targetId": "dbd4-63-af05-998"},
+          {"name": "Walker", "id": "7442-26c8-f6c4-4a23", "hidden": false, "primary": false, "targetId": "6dda-e157-334d-e93a"},
+          {"name": "Deamon", "id": "0670-aea5-49cb-7b65", "hidden": false, "primary": false, "targetId": "9c56-ab3d-f712-944b"},
+          {"name": "Faction: Iron Warriors", "id": "6d6c-73dc-5bef-7624", "hidden": false, "primary": false, "targetId": "adc0-9d98-1048-380f"},
+          {"name": "The 1st Defiler", "id": "cda3-c091-58b4-a7c5", "hidden": false, "primary": false, "targetId": "7f1f-2112-bc6f-0bd6"},
+          {"name": "Siege Breaker", "id": "4d4d-edee-8c5d-04c1", "hidden": false, "primary": false, "targetId": "31f9-d717-4eab-1797"},
+          {"name": "Master of the Legion", "id": "fe61-5d82-7e1a-f6aa", "hidden": false, "primary": false, "targetId": "8cce-9e9a-a752-1132"},
+          {"name": "Custom", "id": "9876-d2c3-b360-e8ce", "hidden": false, "primary": false, "targetId": "1908-08d4-51d8-9f20"}
+        ],
+        "constraints": [{"id": "a1cf-8450-8e40-5e89", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "max", "value": 1}],
+        "costs": [
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 500},
+          {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+          {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+          {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+          {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+          {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+          {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+          {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0}
+        ],
+        "entryLinks": [
+          {
+            "name": "Warlord",
+            "id": "84c5-308f-3679-a9b6",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "targetId": "5d38-e929-b805-882f",
+            "type": "selectionEntry"
+          }
+        ],
+        "modifierGroups": [
+          {
+            "comment": "The 1st Defiler Ability",
+            "type": "and",
+            "conditions": [
+              {
+                "childId": "cd95-93b3-b8a2-8ccc",
+                "childName": "Master of Deamonic Arsenal",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {"affects": "self.entries.recursive.profiles.Ranged Weapons", "field": "94d-8a98-cf90-183e", "type": "decrement", "value": 1},
+              {"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "95d1-95f-45b4-11d6", "type": "decrement", "value": 1},
+              {"affects": "self.entries.recursive.profiles.Ranged Weapons", "field": "94d-8a98-cf90-183e", "type": "floor", "value": "2"},
+              {"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "95d1-95f-45b4-11d6", "type": "floor", "value": "2"}
+            ]
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "d4b8-2b6d-8f77-fed4",
+                "childName": "Traitor",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "cd95-93b3-b8a2-8ccc",
+            "conditions": [
+              {
+                "childId": "5d38-e929-b805-882f",
+                "childName": "Warlord",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "parent",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "The 1st Defiler",
+            "id": "2483-1b54-b28a-0a3d",
+            "hidden": false,
+            "typeId": "c547-1836-d8a-ff4f",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "M", "$text": "12\"", "typeId": "e703-ecb6-5ce7-aec1"},
+              {"name": "T", "$text": "11", "typeId": "d29d-cf75-fc2d-34a4"},
+              {"name": "Sv", "$text": "2+", "typeId": "450-a17e-9d5e-29da"},
+              {"name": "W", "$text": "20", "typeId": "750a-a2ec-90d3-21fe"},
+              {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
+              {"name": "OC", "$text": "5", "typeId": "bef7-942a-1a23-59f8"},
+              {"name": "InSv", "$text": "5+", "typeId": "55a7-5b54-c60d-11dc"},
+              {"name": "Base", "$text": "160mm", "typeId": "nr-base-size"},
+              {"name": "Transport Space", "$text": "-", "typeId": "066b-99aa-fbd6-9a44"}
+            ]
+          },
+          {
+            "name": "Master of Deamonic Arsenal",
+            "id": "28af-404a-2a4d-d468",
+            "hidden": false,
+            "typeId": "06b4-d033-2e7e-29cf",
+            "typeName": "Warlord Trait",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "All **deamon vehicle** models gain +1 **BS** and **WS**in the same force as **The 1st Defiler** however all non-**deamon** units suffer -1 **BS** and **WS** while withing 12\" of a **deamon vehicle** model.\n\n\nIn addition you can take any **deamon vehicle** in your army",
+                "typeId": "2e54-59ab-a675-e413"
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "5d38-e929-b805-882f",
+                    "childName": "Warlord",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Siege Lord",
+            "id": "adb1-073c-f683-b397",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "This models weapons gain [**Anti-Fortification 2+**] and if this model has not moved more then 3\" all **ranged attacks** gain +1 **BS**",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapon",
+            "id": "eae2-68b1-1ef7-2962",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Graviton-charge Cannon",
+                "id": "01cd-0e3a-cbb6-270e",
+                "hidden": false,
+                "import": true,
+                "targetId": "a892-abc4-eaad-8f39",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "d847-ed0c-09eb-b650", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "66a4-d68f-3a66-a546", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              },
+              {
+                "name": "Graviton Maul",
+                "id": "b1c8-1eef-45fe-0b25",
+                "hidden": false,
+                "import": true,
+                "targetId": "1e29-199a-aeeb-0e30",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "a982-6021-312e-87fe", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "5288-ac96-5774-3305", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              },
+              {
+                "name": "Daemonic Shrapnel Blaster",
+                "id": "f39d-9431-b783-3791",
+                "hidden": false,
+                "import": true,
+                "targetId": "8a85-d7ba-90e2-f345",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "107d-6592-8523-53ca", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "aaa3-ca63-79ed-d5dc", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Defiler",
+        "id": "3373-5e5e-b43f-ecf7",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "categoryLinks": [
+          {"name": "HEAVY SUPPORT", "id": "0be1-01a1-adbc-9a5f", "hidden": false, "primary": true, "targetId": "206d-ce5f-7228-edf5"},
+          {"name": "Vehicle", "id": "ec0b-3949-8cda-204f", "hidden": false, "primary": false, "targetId": "dbd4-63-af05-998"},
+          {"name": "Walker", "id": "f86d-0414-cefa-58b5", "hidden": false, "primary": false, "targetId": "6dda-e157-334d-e93a"},
+          {"name": "Faction: Iron Warriors", "id": "0d5f-08de-bb7c-0b92", "hidden": false, "primary": false, "targetId": "adc0-9d98-1048-380f"},
+          {"name": "Defiler", "id": "e0f5-e776-dcc4-912a", "hidden": false, "primary": false, "targetId": "e3d1-8971-f443-cd99"},
+          {"name": "Traitor", "id": "4f45-c1b8-1671-7821", "hidden": false, "primary": false, "targetId": "4e5d-0bdd-3db1-ddf0"}
+        ],
+        "constraints": [
+          {
+            "id": "518a-5e28-5a0d-1f8f",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "percentValue": false,
+            "scope": "force",
+            "shared": true,
+            "type": "max",
+            "value": 3
+          }
+        ],
+        "costs": [
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 300},
+          {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+          {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+          {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+          {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+          {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+          {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+          {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0}
+        ],
+        "entryLinks": [
+          {
+            "name": "Legion Wargear",
+            "id": "405a-4028-c207-2c06",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "c9cb-1373-c8b7-96a1",
+            "type": "selectionEntryGroup"
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Deadly Demise",
+            "id": "d17a-3458-4c25-603c",
+            "hidden": false,
+            "targetId": "b68a-5ded-65ac-98c",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "append", "value": "D6"}]
+          }
+        ],
+        "modifierGroups": [
+          {
+            "comment": "The 1st Defiler Ability",
+            "type": "and",
+            "conditions": [
+              {
+                "childId": "cd95-93b3-b8a2-8ccc",
+                "childName": "Master of Deamonic Arsenal",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {"affects": "self.entries.recursive.profiles.Ranged Weapons", "field": "94d-8a98-cf90-183e", "type": "decrement", "value": 1},
+              {"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "95d1-95f-45b4-11d6", "type": "decrement", "value": 1},
+              {"affects": "self.entries.recursive.profiles.Ranged Weapons", "field": "94d-8a98-cf90-183e", "type": "floor", "value": "2"},
+              {"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "95d1-95f-45b4-11d6", "type": "floor", "value": "2"}
+            ]
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "d4b8-2b6d-8f77-fed4",
+                "childName": "Traitor",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Defiler",
+            "id": "3916-5c85-2f25-1ccf",
+            "hidden": false,
+            "typeId": "c547-1836-d8a-ff4f",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "M", "$text": "12\"", "typeId": "e703-ecb6-5ce7-aec1"},
+              {"name": "T", "$text": "11", "typeId": "d29d-cf75-fc2d-34a4"},
+              {"name": "Sv", "$text": "3+", "typeId": "450-a17e-9d5e-29da"},
+              {"name": "W", "$text": "18", "typeId": "750a-a2ec-90d3-21fe"},
+              {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
+              {"name": "OC", "$text": "5", "typeId": "bef7-942a-1a23-59f8"},
+              {"name": "InSv", "$text": "5+", "typeId": "55a7-5b54-c60d-11dc"},
+              {"name": "Base", "$text": "", "typeId": "nr-base-size"},
+              {"name": "Transport Space", "$text": "", "typeId": "066b-99aa-fbd6-9a44"}
+            ]
+          },
+          {
+            "name": "Scuttling Walker",
+            "id": "36fc-fb72-8408-0936",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Each time this unit makes a Normal, Advance or Fall Back move, it can move through models (excluding ^^**Titanic**^^ models) and terrain features. When doing so, it can move within Engagement Range of enemy models, but cannot end that move within Engagement Range of them, and any Desperate Escape test is automatically passed.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "The Iron Daemonforge",
+            "id": "59ca-42d2-99bf-1915",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Each time this unit targets a **Vehicle**, **Monster** or **fortification**  this model **re-roll wound rolls** of 1.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapons",
+            "id": "e72b-18fc-37d8-25fc",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Shearing Claws",
+                "id": "26a8-d384-a618-d277",
+                "hidden": false,
+                "import": true,
+                "targetId": "7d58-5185-463c-33d1",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "cdc9-b259-3fa8-78cc", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "626f-2a7f-0be8-ee70", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              }
+            ],
+            "modifiers": [
+              {"affects": "self.entries.recursive.profiles.Ranged Weapons", "field": "94d-8a98-cf90-183e", "type": "increment", "value": 1},
+              {"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "95d1-95f-45b4-11d6", "type": "increment", "value": 1}
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "Main Gun",
+                "id": "2b89-da49-d05d-7a6b",
+                "defaultSelectionEntryId": "576a-3cec-5dc3-f2ab",
+                "hidden": false,
+                "constraints": [
+                  {"id": "7d18-2669-687d-dc87", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "12e1-671c-a511-084c", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "entryLinks": [
+                  {
+                    "name": "Executioner plasma destroyer",
+                    "id": "d4d4-1f8e-b4ea-98e6",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "eaa4-81dd-ed42-3f9c",
+                    "type": "selectionEntry"
+                  },
+                  {"name": "Predator Cannon", "id": "576a-3cec-5dc3-f2ab", "hidden": false, "import": true, "targetId": "a9b4-2bd1-cb4a-b20d", "type": "selectionEntry"}
+                ]
+              },
+              {
+                "name": "Secondary Weapon",
+                "id": "ccac-36e0-3c2c-4ce2",
+                "defaultSelectionEntryId": "8708-5e0b-42ed-9762",
+                "hidden": false,
+                "constraints": [
+                  {"id": "9a11-9c24-2ee1-1e91", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "0187-323c-51c6-2091", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "entryLinks": [{"name": "Excruciator Cannons", "id": "8708-5e0b-42ed-9762", "hidden": false, "import": true, "targetId": "ce48-e09e-492c-33e7", "type": "selectionEntry"}],
+                "selectionEntries": [
+                  {
+                    "name": "2 Magma Cutters",
+                    "id": "7024-cbd5-3f94-f795",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "entryLinks": [
+                      {
+                        "name": "Magma Cutter",
+                        "id": "9a47-1043-d1d3-3cdf",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "0d07-bf8b-9c81-715b",
+                        "type": "selectionEntry",
+                        "constraints": [
+                          {"id": "e73a-d605-d09c-37ee", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2},
+                          {"id": "a789-11d6-3dfc-7f22", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 2}
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Side Weapon",
+                "id": "4a70-98e5-8f2b-5007",
+                "defaultSelectionEntryId": "none",
+                "hidden": false,
+                "constraints": [
+                  {"id": "d8de-9f69-24de-67c2", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "5681-d973-8122-e3a2", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "entryLinks": [
+                  {"name": "Lascannon", "id": "9194-67b4-4ce0-8973", "hidden": false, "import": true, "targetId": "ad97-bfb9-744d-b8c3", "type": "selectionEntry"},
+                  {
+                    "name": "Electroscourge",
+                    "id": "0639-7aae-55b0-107b",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "b9cb-dcc8-2ede-35e3",
+                    "type": "selectionEntry",
+                    "constraints": [{"id": "62af-c90f-f1c5-4de1", "field": "selections", "includeChildSelections": true, "scope": "model-self", "shared": true, "type": "max", "value": 1}]
+                  },
+                  {"name": "Hevay Reaper Autocannon", "id": "a087-bbce-47b8-4975", "hidden": false, "import": true, "targetId": "abea-12e3-0ae3-a1f1", "type": "selectionEntry"},
+                  {
+                    "name": "Heavy Flamer and Varients",
+                    "id": "c109-dec5-db74-c9c9",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "593a-3255-07bd-ee1d",
+                    "type": "selectionEntryGroup"
+                  }
+                ]
+              },
+              {
+                "name": "Side Weapon",
+                "id": "0e70-41aa-f40c-a25e",
+                "defaultSelectionEntryId": "82a1-4191-c71c-bb02",
+                "hidden": false,
+                "constraints": [
+                  {"id": "18d0-f900-b422-d329", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "f603-b30a-6335-49cc", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "entryLinks": [
+                  {
+                    "name": "Electroscourge",
+                    "id": "2458-8e9b-30e2-5cad",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "b9cb-dcc8-2ede-35e3",
+                    "type": "selectionEntry",
+                    "constraints": [{"id": "1e03-20ce-4b8a-0431", "field": "selections", "includeChildSelections": true, "scope": "model-self", "shared": true, "type": "max", "value": 1}]
+                  },
+                  {"name": "Lascannon", "id": "ede9-7a29-c1ae-0d38", "hidden": false, "import": true, "targetId": "ad97-bfb9-744d-b8c3", "type": "selectionEntry"},
+                  {"name": "Hevay Reaper Autocannon", "id": "bace-ccb7-ab7b-e184", "hidden": false, "import": true, "targetId": "abea-12e3-0ae3-a1f1", "type": "selectionEntry"},
+                  {"name": "Heavy Missile Launcher", "id": "82a1-4191-c71c-bb02", "hidden": false, "import": true, "targetId": "5c3a-efb6-ed62-153e", "type": "selectionEntry"}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Forgefiend",
+        "id": "e200-e7c2-e087-d830",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "categoryLinks": [
+          {"name": "HEAVY SUPPORT", "id": "21d1-5e78-2562-ffbe", "hidden": false, "primary": true, "targetId": "206d-ce5f-7228-edf5"},
+          {"name": "Vehicle", "id": "b710-7a6a-53ac-940f", "hidden": false, "primary": false, "targetId": "dbd4-63-af05-998"},
+          {"name": "Walker", "id": "e764-3334-92ce-4d03", "hidden": false, "primary": false, "targetId": "6dda-e157-334d-e93a"},
+          {"name": "Daemon", "id": "89e9-8fc7-42d2-9cab", "hidden": false, "primary": false, "targetId": "9c0e-7e25-4580-e439"},
+          {"name": "Faction: Iron Warriors", "id": "0c97-6b5c-4739-6e36", "hidden": false, "primary": false, "targetId": "adc0-9d98-1048-380f"},
+          {"name": "Forgefiend", "id": "693d-4e19-3218-e4e0", "hidden": false, "primary": false, "targetId": "f8f3-cdb8-74bd-e048"},
+          {"name": "Traitor", "id": "7644-f4fe-5a62-269d", "hidden": false, "primary": false, "targetId": "4e5d-0bdd-3db1-ddf0"}
+        ],
+        "constraints": [
+          {
+            "id": "3d74-b884-138e-7da7",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "percentValue": false,
+            "scope": "force",
+            "shared": true,
+            "type": "max",
+            "value": 3
+          },
+          {"id": "c2ca-ff3a-925a-bada", "field": "75bb-ded1-c86d-bdf0", "includeChildSelections": false, "scope": "self", "shared": true, "type": "max", "value": 3},
+          {"id": "0996-81f1-9370-cfbe", "field": "716d-91b7-d55a-1022", "includeChildSelections": true, "scope": "self", "shared": true, "type": "max", "value": 0},
+          {"id": "3da8-95e7-f4c8-b9bb", "field": "716d-91b7-d55a-1022", "includeChildSelections": true, "scope": "self", "shared": true, "type": "min", "value": 0}
+        ],
+        "costs": [
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 155},
+          {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+          {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+          {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+          {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+          {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+          {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+          {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0}
+        ],
+        "entryLinks": [
+          {
+            "name": "Legion Wargear",
+            "id": "c392-adb7-1cf4-b338",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "c9cb-1373-c8b7-96a1",
+            "type": "selectionEntryGroup"
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Deadly Demise",
+            "id": "bf78-fc25-9a80-c5d7",
+            "hidden": false,
+            "targetId": "b68a-5ded-65ac-98c",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "append", "value": "D3"}]
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "d4b8-2b6d-8f77-fed4",
+                "childName": "Traitor",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Forgefiend",
+            "id": "13d5-bcd0-7cdb-fa06",
+            "hidden": false,
+            "typeId": "c547-1836-d8a-ff4f",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "M", "$text": "8\"", "typeId": "e703-ecb6-5ce7-aec1"},
+              {"name": "T", "$text": "10", "typeId": "d29d-cf75-fc2d-34a4"},
+              {"name": "Sv", "$text": "3+", "typeId": "450-a17e-9d5e-29da"},
+              {"name": "W", "$text": "12", "typeId": "750a-a2ec-90d3-21fe"},
+              {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
+              {"name": "OC", "$text": "3", "typeId": "bef7-942a-1a23-59f8"},
+              {"name": "InSv", "$text": "5+", "typeId": "55a7-5b54-c60d-11dc"},
+              {"name": "Base", "$text": "", "typeId": "nr-base-size"},
+              {"name": "Transport Space", "$text": "", "typeId": "066b-99aa-fbd6-9a44"}
+            ]
+          },
+          {
+            "name": "Daemonic Ordnance",
+            "id": "7e94-674b-df3a-b349",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Each time this model is selected to shoot, it can use this ability. If it does, until the end of the phase, its ranged weapons have the [DEVASTATING WOUNDS] and [HAZARDOUS] abilities.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapons",
+            "id": "1d9c-4682-104f-9f32",
+            "hidden": false,
+            "selectionEntryGroups": [
+              {
+                "name": "Arm Weapons",
+                "id": "fd35-06fe-db36-50b5",
+                "defaultSelectionEntryId": "60c1-3c8c-a66f-2a28",
+                "hidden": false,
+                "constraints": [
+                  {"id": "9cf0-47b0-eb4e-8b7c", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "d7cb-f608-ee90-c6f2", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "selectionEntries": [
+                  {
+                    "name": "2 Gravis Plasma Cannons",
+                    "id": "e9b1-a55f-391f-21ca",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "entryLinks": [
+                      {
+                        "name": "Gravis Plasma Cannon",
+                        "id": "d664-a70f-2a38-cda0",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "2558-003b-2fd6-ed27",
+                        "type": "selectionEntry",
+                        "constraints": [
+                          {
+                            "id": "fba1-cfb4-f7b1-9b1e",
+                            "field": "selections",
+                            "includeChildForces": false,
+                            "includeChildSelections": false,
+                            "percentValue": false,
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "min",
+                            "value": 2
+                          },
+                          {
+                            "id": "e6a3-b542-bb53-c2bb",
+                            "field": "selections",
+                            "includeChildForces": false,
+                            "includeChildSelections": false,
+                            "percentValue": false,
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "max",
+                            "value": 2
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "2 Autocannons",
+                    "id": "60c1-3c8c-a66f-2a28",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "entryLinks": [
+                      {
+                        "name": "Autocannon",
+                        "id": "dc55-00e7-5757-9095",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "5cfb-c478-48f2-d93c",
+                        "type": "selectionEntry",
+                        "constraints": [
+                          {
+                            "id": "6bff-efa0-f344-3b38",
+                            "field": "selections",
+                            "includeChildForces": false,
+                            "includeChildSelections": false,
+                            "percentValue": false,
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "min",
+                            "value": 2
+                          },
+                          {
+                            "id": "0bd3-980c-0c81-f46f",
+                            "field": "selections",
+                            "includeChildForces": false,
+                            "includeChildSelections": false,
+                            "percentValue": false,
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "max",
+                            "value": 2
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Head Weapon",
+                "id": "93dc-3796-e109-d108",
+                "defaultSelectionEntryId": "c661-3f2d-e548-33b7",
+                "hidden": false,
+                "constraints": [
+                  {"id": "1966-ee6e-47b5-ff06", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "78db-ab45-9187-a455", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "entryLinks": [{"name": "Forgefiend jaws", "id": "c661-3f2d-e548-33b7", "hidden": false, "import": true, "targetId": "7ad3-8a06-03f3-ce87", "type": "selectionEntry"}],
+                "selectionEntries": [
+                  {
+                    "name": "Gravis Plasma Cannon and limbs",
+                    "id": "edc7-65f8-75d2-7835",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "entryLinks": [
+                      {
+                        "name": "Gravis Plasma Cannon",
+                        "id": "bb48-eb0e-4e85-61b8",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "2558-003b-2fd6-ed27",
+                        "type": "selectionEntry",
+                        "constraints": [
+                          {"id": "f5b1-3df7-a494-6c47", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                          {"id": "8b57-5132-7418-203e", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                        ]
+                      },
+                      {
+                        "name": "Armoured limbs",
+                        "id": "fb7d-54e2-0f18-df5d",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "3309-2d7e-4736-39f6",
+                        "type": "selectionEntry",
+                        "constraints": [
+                          {"id": "4d96-a868-6478-4c54", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                          {"id": "d21b-ab36-b541-1aff", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Heldrake",
+        "id": "32fe-8fb1-9c95-b543",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "categoryLinks": [
+          {"name": "FAST ATTACKERS", "id": "a7b2-5263-7d5a-51e8", "hidden": false, "primary": true, "targetId": "7cde-854a-a8e3-4280"},
+          {"name": "Vehicle", "id": "b214-0138-2951-2685", "hidden": false, "primary": false, "targetId": "dbd4-63-af05-998"},
+          {"name": "Fly", "id": "f4ef-2bf3-0d99-8284", "hidden": false, "primary": false, "targetId": "c619-2086-bbcf-69c9"},
+          {"name": "Daemon", "id": "1c83-39f7-341c-9c34", "hidden": false, "primary": false, "targetId": "9c0e-7e25-4580-e439"},
+          {"name": "Faction: Iron Warriors", "id": "3284-9640-82d8-f563", "hidden": false, "primary": false, "targetId": "adc0-9d98-1048-380f"},
+          {"name": "Heldrake", "id": "af7d-a151-5217-4225", "hidden": false, "primary": false, "targetId": "bbab-64a8-3a2b-5bdc"},
+          {"name": "Traitor", "id": "a812-34d7-fcaa-0881", "hidden": false, "primary": false, "targetId": "4e5d-0bdd-3db1-ddf0"}
+        ],
+        "constraints": [
+          {
+            "id": "9ef5-bad8-aa55-761c",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "percentValue": false,
+            "scope": "force",
+            "shared": true,
+            "type": "max",
+            "value": 3
+          },
+          {"id": "3892-1c73-05e9-da90", "field": "75bb-ded1-c86d-bdf0", "includeChildSelections": false, "scope": "self", "shared": true, "type": "max", "value": 3},
+          {"id": "b02e-1f03-95ea-0636", "field": "716d-91b7-d55a-1022", "includeChildSelections": true, "scope": "self", "shared": true, "type": "max", "value": 0},
+          {"id": "2818-3891-aa8a-1bfa", "field": "716d-91b7-d55a-1022", "includeChildSelections": true, "scope": "self", "shared": true, "type": "min", "value": 0}
+        ],
+        "costs": [
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 175},
+          {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+          {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+          {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+          {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+          {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+          {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+          {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0}
+        ],
+        "entryLinks": [
+          {
+            "name": "Legion Wargear",
+            "id": "7069-107e-910b-d685",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "c9cb-1373-c8b7-96a1",
+            "type": "selectionEntryGroup"
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Deadly Demise",
+            "id": "c326-2d47-b893-dee5",
+            "hidden": false,
+            "targetId": "b68a-5ded-65ac-98c",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "append", "value": "D3"}]
+          },
+          {"name": "Hover", "id": "3488-c5b2-a3fc-4cdd", "hidden": false, "targetId": "eec5-5f54-9c03-c305", "type": "rule"}
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "d4b8-2b6d-8f77-fed4",
+                "childName": "Traitor",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Airborne Predator",
+            "id": "4ea6-6e94-4790-93e4",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Each time this model makes an attack that targets a unit that can FLY, add 1 to the Wound roll.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Heldrake",
+            "id": "49db-e5a7-feb9-9b5f",
+            "hidden": false,
+            "typeId": "c547-1836-d8a-ff4f",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "M", "$text": "12\"", "typeId": "e703-ecb6-5ce7-aec1"},
+              {"name": "T", "$text": "9", "typeId": "d29d-cf75-fc2d-34a4"},
+              {"name": "Sv", "$text": "3+", "typeId": "450-a17e-9d5e-29da"},
+              {"name": "W", "$text": "12", "typeId": "750a-a2ec-90d3-21fe"},
+              {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
+              {"name": "OC", "$text": "0", "typeId": "bef7-942a-1a23-59f8"},
+              {"name": "InSv", "$text": "5+", "typeId": "55a7-5b54-c60d-11dc"},
+              {"name": "Base", "$text": "", "typeId": "nr-base-size"},
+              {"name": "Transport Space", "$text": "", "typeId": "066b-99aa-fbd6-9a44"}
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapons",
+            "id": "a19e-f1c0-9c66-6740",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Heldrake claws",
+                "id": "b628-c5b3-56ca-7585",
+                "hidden": false,
+                "import": true,
+                "targetId": "a036-451d-2de8-c7ba",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "8cb4-44b1-e14c-36eb", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "9592-25fb-8551-846d", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "Mouth",
+                "id": "bbfa-5f2a-104b-5ac2",
+                "defaultSelectionEntryId": "none",
+                "hidden": false,
+                "constraints": [
+                  {"id": "80b6-ee20-db49-34a1", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "bb6b-919a-54e0-b866", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "entryLinks": [
+                  {"name": "Flamer and Varients", "id": "5e9a-703f-9443-d32f", "hidden": false, "import": true, "targetId": "4a22-bb1a-5bae-da16", "type": "selectionEntryGroup"},
+                  {
+                    "name": "Autocannon",
+                    "id": "a8c9-0fcc-6776-e9b2",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "5cfb-c478-48f2-d93c",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 5}]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Venomcrawler",
+        "id": "5ad3-c13d-f358-3762",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "categoryLinks": [
+          {"name": "ELITES", "id": "c60b-1512-39d4-e62b", "hidden": false, "primary": true, "targetId": "a71a-4e72-fc7b-8ed2"},
+          {"name": "Vehicle", "id": "e057-d97b-027a-6c36", "hidden": false, "primary": false, "targetId": "dbd4-63-af05-998"},
+          {"name": "Walker", "id": "fefe-4309-3af9-d5bb", "hidden": false, "primary": false, "targetId": "6dda-e157-334d-e93a"},
+          {"name": "Daemon", "id": "15bf-28dd-f635-9827", "hidden": false, "primary": false, "targetId": "9c0e-7e25-4580-e439"},
+          {"name": "Faction: Iron Warriors", "id": "ed7a-56b3-7a85-921a", "hidden": false, "primary": false, "targetId": "adc0-9d98-1048-380f"},
+          {"name": "Venomcrawler", "id": "4fd8-cc1d-f6d1-5f87", "hidden": false, "primary": false, "targetId": "b297-6663-f45c-1b6d"},
+          {"name": "Traitor", "id": "2d55-3720-9e93-c061", "hidden": false, "primary": false, "targetId": "4e5d-0bdd-3db1-ddf0"}
+        ],
+        "constraints": [
+          {
+            "id": "f044-4e93-ea40-c80d",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "percentValue": false,
+            "scope": "force",
+            "shared": true,
+            "type": "max",
+            "value": 3
+          },
+          {"id": "d690-5ccd-7865-b7b0", "field": "75bb-ded1-c86d-bdf0", "includeChildSelections": false, "scope": "self", "shared": true, "type": "max", "value": 3},
+          {"id": "ccc1-299b-25f1-6b1d", "field": "716d-91b7-d55a-1022", "includeChildSelections": true, "scope": "self", "shared": true, "type": "max", "value": 0},
+          {"id": "370d-c3c0-a6b4-cd1c", "field": "716d-91b7-d55a-1022", "includeChildSelections": true, "scope": "self", "shared": true, "type": "min", "value": 0}
+        ],
+        "costs": [
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 120},
+          {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+          {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+          {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+          {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+          {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+          {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+          {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0}
+        ],
+        "entryLinks": [
+          {
+            "name": "Legion Wargear",
+            "id": "316c-a255-6f89-a068",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "c9cb-1373-c8b7-96a1",
+            "type": "selectionEntryGroup"
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Deadly Demise",
+            "id": "fc78-58ec-f8e9-ef6e",
+            "hidden": false,
+            "targetId": "b68a-5ded-65ac-98c",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "append", "value": "D3"}]
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "d4b8-2b6d-8f77-fed4",
+                "childName": "Traitor",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Venomcrawler",
+            "id": "c63b-d131-300b-ee01",
+            "hidden": false,
+            "typeId": "c547-1836-d8a-ff4f",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "M", "$text": "12\"", "typeId": "e703-ecb6-5ce7-aec1"},
+              {"name": "T", "$text": "9", "typeId": "d29d-cf75-fc2d-34a4"},
+              {"name": "Sv", "$text": "3+", "typeId": "450-a17e-9d5e-29da"},
+              {"name": "W", "$text": "9", "typeId": "750a-a2ec-90d3-21fe"},
+              {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
+              {"name": "OC", "$text": "3", "typeId": "bef7-942a-1a23-59f8"},
+              {"name": "InSv", "$text": "5+", "typeId": "55a7-5b54-c60d-11dc"},
+              {"name": "Base", "$text": "", "typeId": "nr-base-size"},
+              {"name": "Transport Space", "$text": "", "typeId": "066b-99aa-fbd6-9a44"}
+            ]
+          },
+          {
+            "name": "Soul Eater",
+            "id": "a671-5a6a-4696-9c5b",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "At the end of the Fight phase, if one or more attacks made by this model that phase destroyed one or more enemy units, until the end of the battle, add 1 to the Attacks characteristic of this model’s weapons.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapons",
+            "id": "e67b-de56-93df-ab51",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Excruciator Cannons",
+                "id": "c083-8a5b-4e84-70aa",
+                "hidden": false,
+                "import": true,
+                "targetId": "ce48-e09e-492c-33e7",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "63a7-ac91-ed13-4648", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "7bcb-97bb-2faa-ea6e", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              },
+              {
+                "name": "Soulflayer tendrils and claws",
+                "id": "b168-72bc-8a08-1155",
+                "hidden": false,
+                "import": true,
+                "targetId": "db8b-ff51-1149-36fa",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "9181-ad15-6c89-c183", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "468d-82ad-25ea-4f33", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Maulerfiend",
+        "id": "13b7-fc64-3fb9-a7f5",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "categoryLinks": [
+          {"name": "HEAVY SUPPORT", "id": "9e95-472e-b669-df72", "hidden": false, "primary": true, "targetId": "206d-ce5f-7228-edf5"},
+          {"name": "Vehicle", "id": "54e7-fa14-35d7-040d", "hidden": false, "primary": false, "targetId": "dbd4-63-af05-998"},
+          {"name": "Walker", "id": "57bc-4cdb-5355-6d9a", "hidden": false, "primary": false, "targetId": "6dda-e157-334d-e93a"},
+          {"name": "Daemon", "id": "6213-f295-c75d-2b72", "hidden": false, "primary": false, "targetId": "9c0e-7e25-4580-e439"},
+          {"name": "Faction: Iron Warriors", "id": "d2fb-b384-6eaf-417a", "hidden": false, "primary": false, "targetId": "adc0-9d98-1048-380f"},
+          {"name": "Maulerfiend", "id": "a455-e1d7-93d0-e24e", "hidden": false, "primary": false, "targetId": "6eb7-6f7c-d928-3f26"},
+          {"name": "Traitor", "id": "22e9-5fb0-9df0-7f80", "hidden": false, "primary": false, "targetId": "4e5d-0bdd-3db1-ddf0"}
+        ],
+        "constraints": [
+          {
+            "id": "0518-c0d5-17db-4740",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "percentValue": false,
+            "scope": "force",
+            "shared": true,
+            "type": "max",
+            "value": 3
+          }
+        ],
+        "costs": [
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 125},
+          {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+          {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+          {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+          {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+          {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+          {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+          {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0}
+        ],
+        "entryLinks": [
+          {
+            "name": "Legion Wargear",
+            "id": "1404-7350-aacd-714a",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "c9cb-1373-c8b7-96a1",
+            "type": "selectionEntryGroup"
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Deadly Demise",
+            "id": "740f-216a-75c9-286b",
+            "hidden": false,
+            "targetId": "b68a-5ded-65ac-98c",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "append", "value": "D3"}]
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "d4b8-2b6d-8f77-fed4",
+                "childName": "Traitor",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Maulerfiend",
+            "id": "3d9a-9167-12d3-77f0",
+            "hidden": false,
+            "typeId": "c547-1836-d8a-ff4f",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "M", "$text": "10\"", "typeId": "e703-ecb6-5ce7-aec1"},
+              {"name": "T", "$text": "10", "typeId": "d29d-cf75-fc2d-34a4"},
+              {"name": "Sv", "$text": "3+", "typeId": "450-a17e-9d5e-29da"},
+              {"name": "W", "$text": "12", "typeId": "750a-a2ec-90d3-21fe"},
+              {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
+              {"name": "OC", "$text": "3", "typeId": "bef7-942a-1a23-59f8"},
+              {"name": "InSv", "$text": "5+", "typeId": "55a7-5b54-c60d-11dc"},
+              {"name": "Base", "$text": "", "typeId": "nr-base-size"},
+              {"name": "Transport Space", "$text": "", "typeId": "066b-99aa-fbd6-9a44"}
+            ]
+          },
+          {
+            "name": "Siege Crawler",
+            "id": "3369-c4ad-61ca-c49d",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "You can ignore any or all modifiers to this model's Move characteristic and to Advance and Charge rolls made for it.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapons",
+            "id": "f54d-7b72-9714-7628",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Maulerfiend fists",
+                "id": "c504-a386-cb62-cf52",
+                "hidden": false,
+                "import": true,
+                "targetId": "7ad5-1cc6-42a7-f048",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "f26c-c16e-ebfe-9780", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "e0bf-8f74-bb49-70cd", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "Side",
+                "id": "2744-0444-c5fd-8eb5",
+                "defaultSelectionEntryId": "6d40-5452-92f4-fd95",
+                "hidden": false,
+                "constraints": [
+                  {"id": "4286-a06a-511f-3597", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "c63d-9131-87c4-c719", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "entryLinks": [{"name": "Lasher tendrils", "id": "c835-e9af-784d-3516", "hidden": false, "import": true, "targetId": "9e94-27e6-9fd2-90f9", "type": "selectionEntry"}],
+                "selectionEntries": [
+                  {
+                    "name": "2 Magma Cutters",
+                    "id": "6d40-5452-92f4-fd95",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "entryLinks": [
+                      {
+                        "name": "Magma Cutter",
+                        "id": "91ee-a18d-dffd-662f",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "0d07-bf8b-9c81-715b",
+                        "type": "selectionEntry",
+                        "constraints": [
+                          {"id": "bdfd-979d-666c-7617", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2},
+                          {"id": "aff4-8cb5-3e7d-1507", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 2}
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
     ]
   }
 }

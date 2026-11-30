@@ -543,6 +543,99 @@
             ]
           }
         ]
+      },
+      {
+        "name": "Blood Lord",
+        "id": "7fe9-4b5e-5709-f883",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 9,
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "The Quickening (psychic level 2)",
+            "id": "862a-be1b-6960-3dfb",
+            "hidden": false,
+            "typeId": "7e03-38c2-7fea-e955",
+            "typeName": "Psychic Abilities",
+            "characteristics": [
+              {
+                "name": "Descriptions",
+                "$text": "In your Command phase, if this unit is not battle-shocked, you can make a psychic roll for this unit by rolling one D6. If you do:\n\n\n- On a 1, this unit is battle-shocked.\n- The **Encarmine Fury** as if this unit did **charge** this turn even if it hasnt.",
+                "typeId": "1917-301f-5d49-2f76"
+              }
+            ]
+          },
+          {
+            "name": "Transfixing Gaze (psychic level 1)",
+            "id": "6b36-f2e4-8520-bb84",
+            "hidden": false,
+            "typeId": "7e03-38c2-7fea-e955",
+            "typeName": "Psychic Abilities",
+            "characteristics": [
+              {
+                "name": "Descriptions",
+                "$text": "Start of your opponent's Movement phase, if this unit is not battle-shocked, you can make a psychic roll for this unit by rolling one D6. If you do:\n\n\n- On a 1, this unit is battle-shocked.\n- When an enemy unit within 6\" makes a fall-back move, that enemy unit must take a leadership roll. If that test is failed, that enemy unit must Remain Stationary.",
+                "typeId": "1917-301f-5d49-2f76"
+              }
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Fury of the Ancients",
+            "id": "692e-c338-bff4-9c0a",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {"id": "d0b0-b152-6aa8-7131", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "84ef-a72c-44dc-1e90", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
+            "infoLinks": [
+              {"name": "Hazardous", "id": "99fb-4b6e-ed88-2dc6", "hidden": false, "targetId": "8367-374c-f87-c627", "type": "rule"},
+              {"name": "Assault", "id": "e501-9444-79a1-02b5", "hidden": false, "targetId": "fc8a-8c24-bae9-cc1c", "type": "rule"},
+              {"name": "Close-quarters", "id": "e7bc-e56a-8782-50d4", "hidden": false, "targetId": "5238-5ad4-52f7-6eb4", "type": "rule"},
+              {"name": "Psychic", "id": "ecbf-17ed-5946-5bb3", "hidden": false, "targetId": "e9c4-2bb8-12ee-cd1b", "type": "rule"}
+            ],
+            "profiles": [
+              {
+                "name": "➤ Fury of the Ancients - Witchfire",
+                "id": "60c0-824e-1b25-cff6",
+                "hidden": false,
+                "typeId": "f77d-b953-8fa4-b762",
+                "typeName": "Ranged Weapons",
+                "characteristics": [
+                  {"name": "Range", "$text": "18\"", "typeId": "9896-9419-16a1-92fc"},
+                  {"name": "A", "$text": "3", "typeId": "3bb-c35f-f54-fb08"},
+                  {"name": "BS", "$text": "2+", "typeId": "94d-8a98-cf90-183e"},
+                  {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
+                  {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
+                  {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
+                  {"name": "Keywords", "$text": "Assault, Close-Quarters, Psychic", "typeId": "7f1b-8591-2fcf-d01c"},
+                  {"name": "Weapon Type", "$text": "Psychic", "typeId": "d9da-56f2-8362-c7d8"}
+                ]
+              },
+              {
+                "name": "➤ Fury of the Ancients - Focused Witchfire",
+                "id": "d377-fb0b-7cd2-0d3d",
+                "hidden": false,
+                "typeId": "f77d-b953-8fa4-b762",
+                "typeName": "Ranged Weapons",
+                "characteristics": [
+                  {"name": "Range", "$text": "18\"", "typeId": "9896-9419-16a1-92fc"},
+                  {"name": "A", "$text": "3", "typeId": "3bb-c35f-f54-fb08"},
+                  {"name": "BS", "$text": "2+", "typeId": "94d-8a98-cf90-183e"},
+                  {"name": "S", "$text": "6", "typeId": "2229-f494-25db-c5d3"},
+                  {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
+                  {"name": "D", "$text": "3", "typeId": "a354-c1c8-a745-f9e3"},
+                  {"name": "Keywords", "$text": "Assault, Close-Quarters, Hazardous, Psychic", "typeId": "7f1b-8591-2fcf-d01c"},
+                  {"name": "Weapon Type", "$text": "Psychic", "typeId": "d9da-56f2-8362-c7d8"}
+                ]
+              }
+            ]
+          }
+        ]
       }
     ]
   }
