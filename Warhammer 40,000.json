@@ -9,7 +9,7 @@
     "xmlns": "http://www.battlescribe.net/schema/gameSystemSchema",
     "categoryEntries": [
       {"name": "Character", "id": "9cfd-1c32-585f-7d5c", "hidden": false},
-      {"name": "Epic Hero", "id": "4f3a-f0f7-6647-348d", "hidden": false},
+      {"name": "Epic Hero", "id": "4f3a-f0f7-6647-348d", "hidden": false, "icon": "icons/categories/hq.webp"},
       {"name": "Infantry", "id": "cf47-a0d7-7207-29dc", "hidden": false},
       {"name": "Monster", "id": "9693-cf84-fe69-37a9", "hidden": false},
       {"name": "Battleline", "id": "e338-111e-d0c6-b687", "hidden": false},
@@ -1256,7 +1256,13 @@
       {"name": "Fortis Kill Team", "id": "94a4-4c41-84a4-d038", "hidden": false},
       {"name": "Indomitor Kill Team", "id": "2546-062b-7236-7fa3", "hidden": false},
       {"name": "Spectrus Kill Team", "id": "2b33-05a8-bf42-72f9", "hidden": false},
-      {"name": "Allies: Tyranids", "id": "747a-c6a9-6f4f-7f09", "hidden": false}
+      {"name": "Allies: Tyranids", "id": "747a-c6a9-6f4f-7f09", "hidden": false},
+      {
+        "name": "Monsterous Behmouths",
+        "id": "dd94-8fb2-abab-6231",
+        "hidden": false,
+        "constraints": [{"id": "0f98-79ac-37ec-76fb", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}]
+      }
     ],
     "costTypes": [
       {
@@ -1357,31 +1363,20 @@
         "name": "Detachment Points",
         "id": "82ae-1066-5107-6ae0",
         "defaultCostLimit": -1,
-        "hidden": true,
+        "hidden": false,
         "modifiers": [
           {
             "field": "hidden",
             "scope": "roster",
             "type": "set",
-            "value": false,
+            "value": true,
             "conditionGroups": [
               {
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "bb9d-299a-ed60-2d8a",
-                    "childName": "Army Roster",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "ff7b-8f73-1756-650a",
-                    "childName": "Crusade Army",
+                    "childId": "30b5-5345-e180-13af",
+                    "childName": "Boarding Actions",
                     "field": "selections",
                     "includeChildForces": true,
                     "includeChildSelections": true,
@@ -1446,7 +1441,7 @@
       {
         "name": "Army Roster",
         "id": "bb9d-299a-ed60-2d8a",
-        "hidden": false,
+        "hidden": true,
         "readme": "#Space Marine Legends should now all be updated.\n#Marine Units that are now Legendary Proxies have been removed from the data, including from Chaos Factions where applicable. They don't have a datasheet, so you can't use them in any army. Complain to GW, not us.\n\nPlease report any issues with the data via the Report Issue functionality found either at the top right of the app (on web) or in the Roster menu (on mobile), ensuring you select the correct option based on the problem you are experiencing.\n\nIssues with Yellowscribe/TTS should first be reported as New Recruit issues, not data issues.\n\n**PLEASE DO NOT REPORT ISSUES ON DISCORD!**\n",
         "categoryLinks": [
           {"name": "Configuration", "id": "d5de-ee57-ad4b-e4b7", "hidden": false, "primary": false, "targetId": "4ac9-fd30-1e3d-b249"},
@@ -1525,7 +1520,37 @@
           {"name": "Allies: Titanicus Traitoris", "id": "722c-1b43-cac8-8d7a", "hidden": false, "targetId": "24fa-8caf-cd68-31fb"},
           {"name": "Allies: Tyranids", "id": "2a70-f48a-2223-f633", "hidden": false, "targetId": "747a-c6a9-6f4f-7f09"},
           {"name": "Allies: Unaligned Forces", "id": "ea72-49d5-9b60-d6cf", "hidden": false, "targetId": "07d9-ab1c-cf28-0939"},
-          {"name": "Reference", "id": "3761-5a4e-79e0-3c18", "hidden": false, "targetId": "eef1-be80-500a-edfc"}
+          {"name": "Reference", "id": "3761-5a4e-79e0-3c18", "hidden": false, "targetId": "eef1-be80-500a-edfc"},
+          {"name": "Walker", "id": "1436-7200-ddaf-95ee", "hidden": false, "primary": false, "targetId": "6dda-e157-334d-e93a"},
+          {"name": "Fly", "id": "329a-c03a-15d0-4cc6", "hidden": false, "primary": false, "targetId": "c619-2086-bbcf-69c9"},
+          {"name": "Primarch", "id": "0c70-7a61-33f8-8731", "hidden": false, "primary": false, "targetId": "6474-0ce3-6b5a-120c"},
+          {
+            "name": "Retinue",
+            "id": "5d20-6f3d-0e4d-f159",
+            "hidden": false,
+            "targetId": "cc77-a53-fca8-f48e",
+            "constraints": [{"id": "f7ca-8b7f-5b74-5871", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 0}],
+            "modifiers": [
+              {
+                "field": "f7ca-8b7f-5b74-5871",
+                "type": "increment",
+                "value": 1,
+                "repeats": [
+                  {
+                    "childId": "9cfd-1c32-585f-7d5c",
+                    "childName": "Character",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "scope": "force",
+                    "shared": true,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
         ],
         "constraints": [
           {"id": "95c5-effd-74f1-c8f4", "field": "82ae-1066-5107-6ae0", "includeChildSelections": true, "scope": "parent", "shared": true, "type": "max", "value": 2},
@@ -1543,72 +1568,6 @@
           }
         ],
         "modifiers": [
-          {
-            "field": "95c5-effd-74f1-c8f4",
-            "type": "set",
-            "value": 3,
-            "conditionGroups": [
-              {
-                "type": "or",
-                "conditionGroups": [
-                  {
-                    "type": "and",
-                    "conditions": [
-                      {
-                        "childId": "d62d-db22-4893-4bc0",
-                        "childName": "1. Incursion (1000 Point limit)",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "equalTo",
-                        "value": 1
-                      },
-                      {
-                        "childId": "7d80-2de5-816e-9d2b",
-                        "childName": "3DP Detachment",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "atLeast",
-                        "value": 1
-                      }
-                    ]
-                  }
-                ],
-                "conditions": [
-                  {
-                    "childId": "baf8-997f-e323-a090",
-                    "childName": "2. Strike Force (2000 Point limit)",
-                    "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "force",
-                    "shared": true,
-                    "type": "equalTo",
-                    "value": 1
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "field": "95c5-effd-74f1-c8f4",
-            "type": "set",
-            "value": 4,
-            "conditions": [
-              {
-                "childId": "4204-82d0-908c-a62a",
-                "childName": "3. Onslaught (3000 Point limit)",
-                "field": "selections",
-                "includeChildSelections": true,
-                "scope": "force",
-                "shared": true,
-                "type": "equalTo",
-                "value": 1
-              }
-            ]
-          },
           {
             "field": "a00c-6979-992f-046b",
             "type": "set",
@@ -1740,6 +1699,40 @@
                 "value": 0
               }
             ]
+          },
+          {
+            "field": "95c5-effd-74f1-c8f4",
+            "type": "increment",
+            "value": 1,
+            "repeats": [
+              {
+                "childId": "any",
+                "field": "51b2-306e-1021-d207",
+                "includeChildSelections": true,
+                "repeats": 1,
+                "roundUp": false,
+                "scope": "force",
+                "shared": true,
+                "value": 1000
+              }
+            ]
+          },
+          {
+            "field": "606d-06be-c4b4-f877",
+            "type": "increment",
+            "value": 1,
+            "repeats": [
+              {
+                "childId": "any",
+                "field": "51b2-306e-1021-d207",
+                "includeChildSelections": true,
+                "repeats": 1,
+                "roundUp": false,
+                "scope": "force",
+                "shared": true,
+                "value": 1000
+              }
+            ]
           }
         ]
       },
@@ -1768,7 +1761,7 @@
         "name": "Crusade Force",
         "id": "cac3-71d1-ea4b-795d",
         "exportable": false,
-        "hidden": false,
+        "hidden": true,
         "readme": "",
         "categoryLinks": [
           {"name": "Order of Battle", "id": "2452-ede7-7eb6-add4", "hidden": false, "targetId": "ac7e-be7b-eb02-4752"},
@@ -2164,7 +2157,8 @@
           {"name": "LD", "id": "58d2-b879-49c7-43bc"},
           {"name": "OC", "id": "bef7-942a-1a23-59f8"},
           {"name": "InSv", "id": "55a7-5b54-c60d-11dc"},
-          {"name": "Base", "id": "nr-base-size"}
+          {"name": "Base", "id": "nr-base-size"},
+          {"name": "Transport Space", "id": "066b-99aa-fbd6-9a44"}
         ]
       },
       {
@@ -2178,10 +2172,11 @@
           {"name": "S", "id": "2229-f494-25db-c5d3"},
           {"name": "AP", "id": "9ead-8a10-520-de15"},
           {"name": "D", "id": "a354-c1c8-a745-f9e3"},
-          {"name": "Keywords", "id": "7f1b-8591-2fcf-d01c"}
+          {"name": "Keywords", "id": "7f1b-8591-2fcf-d01c"},
+          {"name": "Weapon Type", "id": "d9da-56f2-8362-c7d8"}
         ]
       },
-      {"name": "Abilities", "id": "9cc3-6d83-4dd3-9b64", "sortIndex": 4, "characteristicTypes": [{"name": "Description", "id": "9b8f-694b-e5e-b573"}]},
+      {"name": "Abilities", "id": "9cc3-6d83-4dd3-9b64", "sortIndex": 5, "characteristicTypes": [{"name": "Description", "id": "9b8f-694b-e5e-b573"}]},
       {
         "name": "Melee Weapons",
         "id": "8a40-4aaa-c780-9046",
@@ -2193,11 +2188,18 @@
           {"name": "S", "id": "ab33-d393-96ce-ccba"},
           {"name": "AP", "id": "41a0-1301-112a-e2f2"},
           {"name": "D", "id": "3254-9fe6-d824-513e"},
-          {"name": "Keywords", "id": "893f-9000-ccf7-648e"}
+          {"name": "Keywords", "id": "893f-9000-ccf7-648e"},
+          {"name": "Weapon Type", "id": "ac37-f66f-253c-2d41"}
         ]
       },
-      {"name": "Transport", "id": "74f8-5443-9d6d-1f1e", "sortIndex": 6, "characteristicTypes": [{"name": "Capacity", "id": "30f2-be70-861d-1b84"}]},
-      {"name": "Psychic Abilities", "id": "7e03-38c2-7fea-e955", "hidden": false, "characteristicTypes": [{"name": "Descriptions", "id": "1917-301f-5d49-2f76"}]}
+      {"name": "Transport", "id": "74f8-5443-9d6d-1f1e", "sortIndex": 9, "characteristicTypes": [{"name": "Capacity", "id": "30f2-be70-861d-1b84"}]},
+      {
+        "name": "Psychic Abilities",
+        "id": "7e03-38c2-7fea-e955",
+        "hidden": false,
+        "sortIndex": 6,
+        "characteristicTypes": [{"name": "Descriptions", "id": "1917-301f-5d49-2f76"}]
+      }
     ],
     "publications": [{"name": "Github", "id": "8db3-575d-91b-47f8", "hidden": false, "publisherUrl": "https://github.com/BSData/wh40k-11e", "shortName": "BSData/wh40k-11e"}],
     "sharedProfiles": [
@@ -2515,7 +2517,7 @@
       {
         "name": "Stealth",
         "id": "bec5-4288-34a6-ccfa",
-        "description": "If every model in a unit has this ability, each time a ranged attack targets that unit, that unit has the **benefit of cover** against that attack (13.08).",
+        "description": "If every model in a unit has this ability, each time a ranged attack targets that unit, that unit has the **benefit of cover** against that attack (13.08).\n**Ignores Cover** does not ignore this.",
         "hidden": false,
         "page": 20,
         "publicationId": "48fc-15aa-b307-9443"
@@ -3122,7 +3124,8 @@
             "targetId": "e916-2cf4-a49d-b8c4",
             "type": "selectionEntry"
           },
-          {"name": "Show Crucible Characters", "id": "f578-4362-f482-9f54", "hidden": false, "import": true, "targetId": "57cc-822a-1d43-be52", "type": "selectionEntry"}
+          {"name": "Show Crucible Characters", "id": "f578-4362-f482-9f54", "hidden": false, "import": true, "targetId": "57cc-822a-1d43-be52", "type": "selectionEntry"},
+          {"name": "Show DLC", "id": "2fdb-c8c5-9f0b-7466", "hidden": false, "import": true, "targetId": "8203-f2a8-6eda-e9c3", "type": "selectionEntry"}
         ],
         "modifiers": [
           {"field": "7478-2e95-2444-b500", "type": "set", "value": 0},
@@ -3701,7 +3704,8 @@
               {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
               {"name": "OC", "$text": "5", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "4+", "typeId": "55a7-5b54-c60d-11dc"},
-              {"name": "Base", "$text": "100mm", "typeId": "nr-base-size"}
+              {"name": "Base", "$text": "", "typeId": "nr-base-size"},
+              {"name": "Transport Space", "$text": "", "typeId": "066b-99aa-fbd6-9a44"}
             ]
           }
         ],
@@ -3730,7 +3734,8 @@
                   {"name": "S", "$text": "7", "typeId": "ab33-d393-96ce-ccba"},
                   {"name": "AP", "$text": "-1", "typeId": "41a0-1301-112a-e2f2"},
                   {"name": "D", "$text": "1", "typeId": "3254-9fe6-d824-513e"},
-                  {"name": "Keywords", "$text": "", "typeId": "893f-9000-ccf7-648e"}
+                  {"name": "Keywords", "$text": "", "typeId": "893f-9000-ccf7-648e"},
+                  {"name": "Weapon Type", "$text": "", "typeId": "ac37-f66f-253c-2d41"}
                 ]
               },
               {
@@ -3746,7 +3751,8 @@
                   {"name": "S", "$text": "10", "typeId": "ab33-d393-96ce-ccba"},
                   {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
                   {"name": "D", "$text": "D6+1", "typeId": "3254-9fe6-d824-513e"},
-                  {"name": "Keywords", "$text": "", "typeId": "893f-9000-ccf7-648e"}
+                  {"name": "Keywords", "$text": "", "typeId": "893f-9000-ccf7-648e"},
+                  {"name": "Weapon Type", "$text": "", "typeId": "ac37-f66f-253c-2d41"}
                 ]
               }
             ]
@@ -3779,7 +3785,8 @@
                   {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
                   {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
                   {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
-                  {"name": "Keywords", "$text": "Ignores Cover, Torrent", "typeId": "7f1b-8591-2fcf-d01c"}
+                  {"name": "Keywords", "$text": "", "typeId": "7f1b-8591-2fcf-d01c"},
+                  {"name": "Weapon Type", "$text": "", "typeId": "d9da-56f2-8362-c7d8"}
                 ]
               }
             ]
@@ -3867,7 +3874,8 @@
                   {"name": "LD", "$text": "7+", "typeId": "58d2-b879-49c7-43bc"},
                   {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
                   {"name": "InSv", "$text": "5+", "typeId": "55a7-5b54-c60d-11dc"},
-                  {"name": "Base", "$text": "32mm", "typeId": "nr-base-size"}
+                  {"name": "Base", "$text": "", "typeId": "nr-base-size"},
+                  {"name": "Transport Space", "$text": "", "typeId": "066b-99aa-fbd6-9a44"}
                 ]
               }
             ],
@@ -3896,7 +3904,8 @@
                       {"name": "S", "$text": "4", "typeId": "ab33-d393-96ce-ccba"},
                       {"name": "AP", "$text": "-1", "typeId": "41a0-1301-112a-e2f2"},
                       {"name": "D", "$text": "1", "typeId": "3254-9fe6-d824-513e"},
-                      {"name": "Keywords", "$text": "", "typeId": "893f-9000-ccf7-648e"}
+                      {"name": "Keywords", "$text": "", "typeId": "893f-9000-ccf7-648e"},
+                      {"name": "Weapon Type", "$text": "", "typeId": "ac37-f66f-253c-2d41"}
                     ]
                   }
                 ]
@@ -3985,7 +3994,8 @@
                   {"name": "LD", "$text": "7+", "typeId": "58d2-b879-49c7-43bc"},
                   {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
                   {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
-                  {"name": "Base", "$text": "50mm", "typeId": "nr-base-size"}
+                  {"name": "Base", "$text": "", "typeId": "nr-base-size"},
+                  {"name": "Transport Space", "$text": "", "typeId": "066b-99aa-fbd6-9a44"}
                 ]
               }
             ],
@@ -4014,7 +4024,8 @@
                       {"name": "S", "$text": "5", "typeId": "ab33-d393-96ce-ccba"},
                       {"name": "AP", "$text": "-1", "typeId": "41a0-1301-112a-e2f2"},
                       {"name": "D", "$text": "2", "typeId": "3254-9fe6-d824-513e"},
-                      {"name": "Keywords", "$text": "", "typeId": "893f-9000-ccf7-648e"}
+                      {"name": "Keywords", "$text": "", "typeId": "893f-9000-ccf7-648e"},
+                      {"name": "Weapon Type", "$text": "", "typeId": "ac37-f66f-253c-2d41"}
                     ]
                   }
                 ]
@@ -4104,7 +4115,8 @@
                   {"name": "LD", "$text": "7+", "typeId": "58d2-b879-49c7-43bc"},
                   {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
                   {"name": "InSv", "$text": "5+", "typeId": "55a7-5b54-c60d-11dc"},
-                  {"name": "Base", "$text": "75x42mm", "typeId": "nr-base-size"}
+                  {"name": "Base", "$text": "", "typeId": "nr-base-size"},
+                  {"name": "Transport Space", "$text": "", "typeId": "066b-99aa-fbd6-9a44"}
                 ]
               }
             ],
@@ -4133,7 +4145,8 @@
                       {"name": "S", "$text": "6", "typeId": "ab33-d393-96ce-ccba"},
                       {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
                       {"name": "D", "$text": "2", "typeId": "3254-9fe6-d824-513e"},
-                      {"name": "Keywords", "$text": "", "typeId": "893f-9000-ccf7-648e"}
+                      {"name": "Keywords", "$text": "", "typeId": "893f-9000-ccf7-648e"},
+                      {"name": "Weapon Type", "$text": "", "typeId": "ac37-f66f-253c-2d41"}
                     ]
                   }
                 ]
@@ -4280,6 +4293,24 @@
             "type": "set",
             "value": "Imperial Knights are visible",
             "conditions": [{"childId": "e82c-6f8c-2b97-a287", "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 1}]
+          }
+        ]
+      },
+      {
+        "name": "Show DLC",
+        "id": "8203-f2a8-6eda-e9c3",
+        "defaultAmount": 1,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Configuration", "id": "3cb6-d09a-c879-66d7", "primary": true, "targetId": "4ac9-fd30-1e3d-b249"}],
+        "constraints": [{"id": "32f4-a1e6-44c9-9314", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+        "modifiers": [
+          {
+            "field": "name",
+            "type": "set",
+            "value": "DLC are visible",
+            "conditions": [{"childId": "8203-f2a8-6eda-e9c3", "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 1}]
           }
         ]
       }
@@ -12426,7 +12457,8 @@
                           {"name": "S", "$text": "*", "typeId": "2229-f494-25db-c5d3"},
                           {"name": "AP", "$text": "*", "typeId": "9ead-8a10-520-de15"},
                           {"name": "D", "$text": "*", "typeId": "a354-c1c8-a745-f9e3"},
-                          {"name": "Keywords", "$text": "Assault", "typeId": "7f1b-8591-2fcf-d01c"}
+                          {"name": "Keywords", "$text": "", "typeId": "7f1b-8591-2fcf-d01c"},
+                          {"name": "Weapon Type", "$text": "", "typeId": "d9da-56f2-8362-c7d8"}
                         ]
                       },
                       {
@@ -20252,6 +20284,91 @@
                 ]
               }
             ]
+          }
+        ]
+      },
+      {
+        "name": "Weapon Rules",
+        "id": "81ef-6dff-b1da-04c4",
+        "hidden": false,
+        "rules": [
+          {
+            "name": "Unqiue",
+            "id": "f59b-1afb-ffbc-0bb3",
+            "description": "*A almost 1 of a kind weapon of great importance. Specidfically crafted for the user improving their existing strength while covering for weaknesses*\n\n\nThis weapon **ignores negative modifiers** due to its **weapon type**. For example a **Bolt Unqiue** weapon would ignore a -1 to wound from **Bolt weapons**. This does not ignore general modifiers such as a blanket -1 **to wound** or specific ones like -1 **to wound** from ranged attacks.",
+            "hidden": false
+          },
+          {
+            "name": "Chain",
+            "id": "852e-409b-5d51-33fc",
+            "description": "*Designed to carve and shred through flesh and light armour chain weapons act like buzzsaws cutting through limbs like butter.*\n\n\nIf the target has less toughness then this weapons **strength** this weapon gains 1 AP. If it has higher **toughness** then this weapons **strength** this weapon looses 1AP.",
+            "hidden": false
+          },
+          {
+            "name": "Power",
+            "id": "b788-a111-28ae-0327",
+            "description": "*Armed with power feilds designed to make the weapon hit harder, cut faster, impact greater. Their custom feild generators make them resistent to armour protection*\n\n\n**Power Weapons** can ignore 1 **negative modifier** to its **AP** however if this weapon suffers a **negative modifier** to its **strength** it can not do this.",
+            "hidden": false
+          },
+          {
+            "name": "Corrupted",
+            "id": "0880-65e8-d6a0-81cd",
+            "description": "*Influnced by the dark gods in mystical ways these weapons contain the malice and blood lust of deamons and will do anything to generator blood, pain, change or death*\n\n\nIf the target of this weapons target rolls any 1s on its **armoure save** against this weapons **attacks** they suffer 1 **mortal wound** for each 1 rolled.\n\n\nFor each **wound roll** of 1 this weapon rolls the model with it suffers 1 **mortal wound**",
+            "hidden": false
+          },
+          {
+            "name": "Bolt",
+            "id": "d607-5d81-f952-f2ff",
+            "description": "*High impact rounds designed to be useful for multipule scenerios. It has high impact allowing for greater punch through infantry but likes decent armour penetration for vehicles or the espically tough foe*\n\n\nThese weapons gain +1 **Strength** against **infantry** however it suffers -1 **AP**  when **targetting** a **vehicle**/**monster** or a model with a **Invulnerable Save**",
+            "hidden": false
+          },
+          {
+            "name": "Frost",
+            "id": "bdcc-67b1-3d96-bf9f",
+            "description": "*Chilling weapons of Fenris. Powered but its frozen core these weapons can slow down a target to a crawl or reduce their swing sweed down to a wave. Their frozen power is unknow to all but the Wolves that haunt the Icey world*\n\n\nRanged weapon: Units that suffer 1 or more wounds from a weapon with this have -2\" to **movement** till the start of your next turn [This can stack however caps at **half** the targets unit]\n\n\nMelee Weapons: Units that suffer 1 or more wounds from a weapon with this have -1 **WS** till the start of your next turn.\n\n\nEvery time a unit that has 1 or more of these weapons suffers a wound from a **Flame** or **Plasma** weapon reduce its strength by 1 to a minimum of **half** its strength.",
+            "hidden": false
+          },
+          {
+            "name": "Auto",
+            "id": "a577-6c2a-4b6b-66d0",
+            "description": "*These weapons fire slugs at rapid and/or dangerous force. Though few small armed Auto weapon are scarce larger weapons see use as simple and reliable anti-light armour weapons*\n\n\nWhen targeting a vehicle/monster that does not have a **toughness** value of 10 or higher then this weapon has a **strength** of 10 however if it does have a higher **toughness** then 10 this weapon has -1 to **wound**.",
+            "hidden": false
+          },
+          {
+            "name": "Bio",
+            "id": "b104-12d4-fc4b-3ce5",
+            "description": "*Living ammo. Ever evolving, ever deadly they grow resitent and hyper effecive against so called \"Resistencecs\" and \"Anti measures\". They just adapt and overcome.*\n\n\nIf a **weapon** with this **type** has a negative effect double the effect for example -1 **strength** turns to -2 **strength** however this weapon can not be effected by that same ability that caused the negative for the rest of the game.",
+            "hidden": false
+          },
+          {
+            "name": "Conversion",
+            "id": "3a1a-a530-a531-543a",
+            "description": "*These ancient beam weapons gather enegery as they travel growing stronger and stonger the longer then go. Ancient in both power and age these are relic weapon requireing advance repairs and dedicated support*\n\n\nA **Conversion** weapon gains +1 **strength** per 10\" between the weilder and the trarget however every time a unit targets this model to **heal** -1 to any rolls needed to cause the heal and -1 to the number of wounds that are **healed**. In addition after firing roll 1D6 and add the number of times this was shot consecutavly and on a 6+ this weapon can not be fired next time this model is selcted to shoot.",
+            "hidden": false
+          },
+          {
+            "name": "Disitigrator",
+            "id": "1f6d-635d-d46f-3b4d",
+            "description": "*Weapons desinged to make disrupt and tear appart the molecuals of the target and psychologically damming to thouse arround them*\n\n\nThis weapon can not wound on less then a 3+ or 4+ if the target is a **titanic** or **Primarch**. In addition mode",
+            "hidden": false
+          },
+          {
+            "name": "Flame",
+            "id": "2b88-53b0-770a-4a67",
+            "description": "*These weapons are mostly fire based or some other torrent weapon such as acid or frost. Designed to kill as many troops as possible in inclosed spaces ignoring any suppose cover or reducing the cover to nothing.*\n\n\nFlame weapons ignore **Invulnerable Saves** however if it targets a unit with one this weapon has -1 to **wound rolls**",
+            "hidden": false
+          },
+          {
+            "name": "Plasma",
+            "id": "57b2-f0d0-e6c7-8d81",
+            "description": "*These weapons fire superheated, magnetically contained bolts of plasma that hit with solar-like heat and explosive force, though they risk overheating and blowing up in the user's hands.*\n\n\nThese weapons have +1 to **wound rolls** against models that have a 5+ or better. If this weapon deals **mortal wounds** to the user it can not be used for a turn even if it kills the user but is then brang back. [For example if a Kriegsmen dies due to hazardous and is brought back in your next command phase due to med-kit then the **plasma** weapon still cant be used for a turn].",
+            "hidden": false
+          },
+          {
+            "name": "Acidic",
+            "id": "9f39-465d-5a04-b990",
+            "description": "A unit that suffers a unsaved wound reduces the targets **toughness** by 1 for the rest of the **phase** it was applied.",
+            "hidden": false
           }
         ]
       }

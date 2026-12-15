@@ -10,20 +10,410 @@
     "type": "catalogue",
     "catalogueLinks": [{"name": "Space Marine - Standard", "id": "56fa-3406-2710-f19f", "targetId": "ee94-5436-b6ea-2c77", "type": "catalogue"}],
     "entryLinks": [
-      {
-        "name": "Legion Cataphractii Centurion",
-        "id": "e432-8516-0933-fc57",
-        "hidden": false,
-        "import": true,
-        "targetId": "e9e8-ad7f-d6d1-9f74",
-        "type": "selectionEntry",
-        "infoLinks": [{"name": "Remorsless", "id": "b043-cd6a-f294-099d", "hidden": false, "targetId": "cc54-b1a6-90f9-ccbd", "type": "rule"}],
-        "modifiers": [{"field": "category", "type": "add", "value": "a57d-f155-e1d8-5af2"}]
-      },
       {"name": "Detachment", "id": "9d0b-7cc9-27bc-adf2", "hidden": false, "import": true, "targetId": "9ada-e8da-ee88-f334", "type": "selectionEntry"},
       {"name": "Legion Rule", "id": "f956-3b83-175a-3941", "hidden": false, "import": true, "targetId": "b4a3-1392-2dd1-18af", "type": "selectionEntry"},
       {"name": "Loyalty", "id": "8300-d1b2-4f0e-2a5d", "hidden": false, "import": true, "targetId": "d2f3-bec0-ce39-a6fe", "type": "selectionEntry"}
     ],
-    "infoLinks": [{"name": "Remorsless", "id": "dd9b-931e-1ffd-f18c", "hidden": false, "targetId": "cc54-b1a6-90f9-ccbd", "type": "rule"}]
+    "forceEntries": [
+      {
+        "name": "Main Force",
+        "id": "5fc6-f77f-f5e1-b3bc",
+        "hidden": false,
+        "readme": "USE THIS TO BUILD YOUR HH 40K ARMIES OR ALLIED FORCES",
+        "sortIndex": 1,
+        "categoryLinks": [
+          {"name": "Configuration", "id": "6d26-f8fb-e79a-c1ee", "hidden": false, "primary": false, "targetId": "4ac9-fd30-1e3d-b249"},
+          {"name": "PRIMARCH", "id": "8ec0-581d-f746-de4d", "hidden": false, "targetId": "8a4a-6f8f-bf5e-3b2a"},
+          {"name": "Epic Hero", "id": "ada0-ff8a-ae1a-c064", "hidden": false, "targetId": "4f3a-f0f7-6647-348d"},
+          {
+            "name": "HQ",
+            "id": "f274-a93e-b4fa-6c33",
+            "hidden": false,
+            "targetId": "0923-1d5c-17e3-3598",
+            "constraints": [{"id": "15a6-db80-a48a-7850", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "min", "value": 1}]
+          },
+          {"name": "SUPPORT", "id": "39d0-82e1-d637-e6f0", "hidden": false, "targetId": "26d3-3828-6b9d-607e"},
+          {"name": "ELITES", "id": "6559-aea6-19e0-774f", "hidden": false, "targetId": "a71a-4e72-fc7b-8ed2"},
+          {"name": "TROOPS", "id": "f6f0-41f9-0b93-4b16", "hidden": false, "targetId": "5a42-7fa6-5d70-ced1"},
+          {"name": "DEDICATED TRANSPORT", "id": "413b-bdfd-a8d0-dc30", "hidden": false, "targetId": "c35d-9055-7b44-ef3d"},
+          {"name": "FAST ATTACKERS", "id": "c424-a148-fd74-763a", "hidden": false, "targetId": "7cde-854a-a8e3-4280"},
+          {"name": "HEAVY SUPPORT", "id": "1e40-111a-338c-6075", "hidden": false, "targetId": "206d-ce5f-7228-edf5"},
+          {"name": "LORDS OF WAR", "id": "530a-d9b7-fb94-ecf2", "hidden": false, "targetId": "64a3-7b86-0262-5cb0"},
+          {
+            "name": "RETINUE",
+            "id": "2432-fb76-bf52-4557",
+            "hidden": false,
+            "targetId": "6726-d136-0e5d-75ba",
+            "constraints": [{"id": "1e34-01d2-032d-d774", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 0}],
+            "modifiers": [
+              {
+                "field": "1e34-01d2-032d-d774",
+                "type": "increment",
+                "value": 1,
+                "repeats": [
+                  {
+                    "childId": "8cce-9e9a-a752-1132",
+                    "childName": "Master of the Legion",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "scope": "force",
+                    "shared": true,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "constraints": [
+          {"id": "311c-1975-cabe-a266", "field": "82ae-1066-5107-6ae0", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 2},
+          {
+            "id": "5868-eeb2-88f1-4a46",
+            "field": "f759-1bc4-cb3a-f0d2",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "message": "You cannot have more than {value} Enhancements in your army.",
+            "scope": "force",
+            "shared": true,
+            "type": "max",
+            "value": 2
+          },
+          {"id": "1219-19c6-90b9-db31", "field": "51b2-306e-1021-d207", "includeChildSelections": true, "scope": "parent", "shared": true, "type": "max", "value": 0},
+          {"id": "1f9b-83ba-eef6-09d3", "field": "forces", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "max", "value": 1}
+        ],
+        "modifiers": [
+          {
+            "field": "311c-1975-cabe-a266",
+            "type": "increment",
+            "value": 1,
+            "repeats": [
+              {
+                "childId": "54c1-69ed-cf88-8ae0",
+                "childName": "Points limit",
+                "field": "51b2-306e-1021-d207",
+                "includeChildSelections": true,
+                "repeats": 1,
+                "roundUp": false,
+                "scope": "force",
+                "shared": true,
+                "value": 1000
+              }
+            ]
+          },
+          {
+            "field": "5868-eeb2-88f1-4a46",
+            "type": "increment",
+            "value": 1,
+            "repeats": [
+              {
+                "childId": "54c1-69ed-cf88-8ae0",
+                "childName": "Points limit",
+                "field": "51b2-306e-1021-d207",
+                "includeChildSelections": true,
+                "repeats": 1,
+                "roundUp": false,
+                "scope": "force",
+                "shared": true,
+                "value": 1000
+              }
+            ]
+          },
+          {"affects": "self.entries.forces.group.recursive.564e-fbc6-5266-3ea4", "field": "hidden", "type": "set", "value": true},
+          {
+            "field": "1219-19c6-90b9-db31",
+            "type": "increment",
+            "value": 1,
+            "repeats": [
+              {
+                "childId": "54c1-69ed-cf88-8ae0",
+                "childName": "Points limit",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "repeats": 1,
+                "roundUp": false,
+                "scope": "roster",
+                "shared": true,
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Allied Force",
+        "id": "e03f-8381-c301-88f1",
+        "hidden": false,
+        "readme": "THIS IS FOR ALLIED FORCES FOR MAIN FORCE ONLY",
+        "categoryLinks": [
+          {
+            "name": "HQ",
+            "id": "ba4c-14e1-c121-9803",
+            "hidden": false,
+            "targetId": "0923-1d5c-17e3-3598",
+            "constraints": [{"id": "de6a-064f-8983-4f86", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "min", "value": 1}]
+          },
+          {"name": "SUPPORT", "id": "6998-037f-22f4-606c", "hidden": false, "targetId": "26d3-3828-6b9d-607e"},
+          {"name": "ELITES", "id": "5d2b-62ee-d6a1-ac95", "hidden": false, "targetId": "a71a-4e72-fc7b-8ed2"},
+          {"name": "TROOPS", "id": "ba11-77a5-ef09-e190", "hidden": false, "targetId": "5a42-7fa6-5d70-ced1"},
+          {"name": "DEDICATED TRANSPORT", "id": "0749-7179-44bc-e82a", "hidden": false, "targetId": "c35d-9055-7b44-ef3d"},
+          {"name": "FAST ATTACKERS", "id": "5fea-ebb7-e9ee-230d", "hidden": false, "targetId": "7cde-854a-a8e3-4280"},
+          {"name": "LORDS OF WAR", "id": "17e8-b6ff-3920-54b4", "hidden": false, "targetId": "64a3-7b86-0262-5cb0"},
+          {"name": "HEAVY SUPPORT", "id": "4591-57a5-3faa-0508", "hidden": false, "targetId": "206d-ce5f-7228-edf5"},
+          {
+            "name": "RETINUE",
+            "id": "7ae6-5ad1-8992-1ec8",
+            "hidden": false,
+            "targetId": "6726-d136-0e5d-75ba",
+            "constraints": [{"id": "47ad-7221-afb3-c123", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 0}],
+            "modifiers": [
+              {
+                "field": "47ad-7221-afb3-c123",
+                "type": "increment",
+                "value": 1,
+                "repeats": [
+                  {
+                    "childId": "7266-2c3d-9c47-9965",
+                    "childName": "Praetor",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "scope": "force",
+                    "shared": true,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {"name": "Epic Hero", "id": "ce72-6195-4176-5032", "hidden": false, "targetId": "4f3a-f0f7-6647-348d"}
+        ],
+        "constraints": [
+          {
+            "id": "0959-597a-2ad1-c7e7",
+            "field": "51b2-306e-1021-d207",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "percentValue": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 25
+          },
+          {"id": "6516-0c5d-1a48-8bc4", "field": "82ae-1066-5107-6ae0", "includeChildSelections": true, "scope": "parent", "shared": true, "type": "max", "value": 1},
+          {
+            "id": "78b5-33e5-cb58-ecb5",
+            "field": "f759-1bc4-cb3a-f0d2",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "message": "You cannot have more than {value} Enhancements in your army.",
+            "scope": "force",
+            "shared": true,
+            "type": "max",
+            "value": 2
+          },
+          {"id": "10c2-c155-7ab7-1196", "field": "forces", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "max", "value": 1}
+        ],
+        "modifiers": [
+          {
+            "field": "6516-0c5d-1a48-8bc4",
+            "type": "increment",
+            "value": 1,
+            "repeats": [
+              {
+                "childId": "54c1-69ed-cf88-8ae0",
+                "childName": "Points limit",
+                "field": "51b2-306e-1021-d207",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "repeats": 1,
+                "roundUp": false,
+                "scope": "roster",
+                "shared": true,
+                "value": 4000
+              }
+            ]
+          },
+          {
+            "field": "78b5-33e5-cb58-ecb5",
+            "type": "increment",
+            "value": 2,
+            "repeats": [
+              {
+                "childId": "54c1-69ed-cf88-8ae0",
+                "childName": "Points limit",
+                "field": "51b2-306e-1021-d207",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "repeats": 1,
+                "roundUp": false,
+                "scope": "roster",
+                "shared": true,
+                "value": 4000
+              }
+            ]
+          },
+          {"affects": "self.entries.forces.group.recursive.564e-fbc6-5266-3ea4", "field": "hidden", "type": "set", "value": true},
+          {
+            "field": "error",
+            "type": "add",
+            "value": "**MUST HAVE 1 MAIN FORCE**",
+            "conditions": [
+              {
+                "childId": "5fc6-f77f-f5e1-b3bc",
+                "childName": "Main Force",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "10c2-c155-7ab7-1196",
+            "type": "increment",
+            "value": 1,
+            "repeats": [
+              {
+                "childId": "5fc6-f77f-f5e1-b3bc",
+                "childName": "Main Force",
+                "field": "51b2-306e-1021-d207",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "repeats": 1,
+                "roundUp": false,
+                "scope": "roster",
+                "shared": true,
+                "value": 2500
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "infoLinks": [{"name": "Remorsless", "id": "dd9b-931e-1ffd-f18c", "hidden": false, "targetId": "cc54-b1a6-90f9-ccbd", "type": "rule"}],
+    "sharedSelectionEntryGroups": [
+      {
+        "name": "Death Guard Detachments",
+        "id": "f60a-b834-8fd3-44b4",
+        "hidden": false,
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "a57d-f155-e1d8-5af2",
+                "childName": "Faction: Death Gaurd",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "The Reaping",
+            "id": "f503-1fce-1c53-d766",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "categoryLinks": [{"name": "Take and Hold", "id": "7729-ddf6-c1ae-96d8", "hidden": false, "primary": true, "targetId": "1cc1-f11a-4e8f-1bcc"}],
+            "constraints": [{"id": "fff2-e188-327f-d125", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+            "costs": [
+              {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
+              {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+              {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+              {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+              {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+              {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+              {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 1},
+              {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0}
+            ],
+            "profiles": [
+              {
+                "name": "The Reaping",
+                "id": "84ac-05cb-43a6-a8f7",
+                "hidden": false,
+                "typeId": "9cc3-6d83-4dd3-9b64",
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "Benefits\n- **Legion Veteran Squads** gain **TROOP**\n- **Legion Heavy Squads** gain **TROOP**\n- All **Charecter** and **Sergeant** models can take **rad grenades** for 10pts\n\n\nLimitations\n- No model can make an **advance move**\n- You can not put any units into **reserves**",
+                    "typeId": "9b8f-694b-e5e-b573"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Creeping Death",
+            "id": "8bb9-5541-1dfd-2d05",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "categoryLinks": [{"name": "Take and Hold", "id": "c11a-f02c-8179-76ad", "hidden": false, "primary": true, "targetId": "1cc1-f11a-4e8f-1bcc"}],
+            "constraints": [{"id": "b230-271e-ddc9-cc33", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+            "costs": [
+              {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
+              {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+              {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+              {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+              {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+              {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+              {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 1},
+              {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0}
+            ],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "d4b8-2b6d-8f77-fed4",
+                    "childName": "Traitor",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Creeping Death",
+                "id": "d75a-f3bb-d57e-4613",
+                "hidden": false,
+                "typeId": "9cc3-6d83-4dd3-9b64",
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "Benefits\n- All **friendly Death Guard** models in your **deployment zone** gain a **[Feel No Pain 6+]** against **shooting attacks**\n- **Grave Warden Terminators** gain **TROOPS**\n\n\nLimitations\n- You must include 1 **Siege Breaker** model in your army",
+                    "typeId": "9b8f-694b-e5e-b573"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
   }
 }

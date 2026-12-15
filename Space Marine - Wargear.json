@@ -654,7 +654,7 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "bd89-be41-8410-6b0e",
+                    "childId": "6cb1-70ad-e71e-218d",
                     "childName": "Hammerfall strike force",
                     "field": "selections",
                     "includeChildSelections": true,
@@ -1445,6 +1445,65 @@
             "characteristics": [{"name": "Description", "$text": "This model has a **Invulnerable Save 4+** against **shooting attacks**", "typeId": "9b8f-694b-e5e-b573"}]
           }
         ]
+      },
+      {
+        "name": "Storm Sheild",
+        "id": "de93-ad22-af63-a977",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [{"id": "e612-b417-b201-7261", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+        "modifiers": [{"affects": "self.entries.recursive.profiles.Unit", "field": "750a-a2ec-90d3-21fe", "scope": "model-self", "type": "increment", "value": 1}]
+      },
+      {
+        "name": "Haywire Mine",
+        "id": "8af6-889b-ff3d-c4fc",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Haywire Mine",
+            "id": "0a41-78c8-a09c-cd9c",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Once per battle, per unit; In your **shooting phase**, select up to 1 **visiable enemy** unit withing 6\" then roll 1D6 and on a 2+:\n- That unit suffers D3 **Mortal Wounds** or 2D3 if its a **Vehicle**",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Death totem",
+        "id": "bb01-c216-b761-ff95",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 6,
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Death totem",
+            "id": "a0a9-8b69-88b7-1994",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [{"name": "Description", "$text": "Models with this can re-roll **melee hit rolls** of 1", "typeId": "9b8f-694b-e5e-b573"}]
+          }
+        ]
+      },
+      {
+        "name": "Blizzard Sheild",
+        "id": "b18c-9934-1c8f-d7aa",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 6,
+        "type": "upgrade",
+        "modifiers": [{"affects": "profiles.Unit", "field": "55a7-5b54-c60d-11dc", "scope": "model-self", "type": "set", "value": "4+"}]
       }
     ],
     "sharedSelectionEntryGroups": [
@@ -1673,7 +1732,7 @@
                               {"childId": "9cfd-1c32-585f-7d5c", "childName": "Character", "field": "selections", "scope": "ancestor", "shared": true, "type": "notInstanceOf", "value": 1},
                               {"childId": "1b89-2a11-284b-ccaa", "childName": "Sergeant", "field": "selections", "scope": "ancestor", "shared": true, "type": "notInstanceOf", "value": 1},
                               {
-                                "childId": "1cda-9bee-2268-998c",
+                                "childId": "c4ff-6d25-ffbc-0d18",
                                 "childName": "Illrd Company Elite",
                                 "field": "selections",
                                 "includeChildSelections": true,
@@ -1909,7 +1968,7 @@
                             ],
                             "conditions": [
                               {
-                                "childId": "bd89-be41-8410-6b0e",
+                                "childId": "6cb1-70ad-e71e-218d",
                                 "childName": "Hammerfall strike force",
                                 "field": "selections",
                                 "includeChildSelections": true,

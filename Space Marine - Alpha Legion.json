@@ -8,22 +8,1857 @@
     "library": false,
     "revision": 1,
     "type": "catalogue",
-    "catalogueLinks": [{"name": "Space Marine - Standard", "id": "d55c-ed9d-3dbc-28bd", "targetId": "ee94-5436-b6ea-2c77", "type": "catalogue"}],
+    "catalogueLinks": [
+      {"name": "Space Marine - Standard", "id": "d55c-ed9d-3dbc-28bd", "targetId": "ee94-5436-b6ea-2c77", "type": "catalogue"},
+      {"name": "Space Marine - Dark Angels", "id": "7204-d6ea-3aec-1818", "targetId": "7e3b-51b6-ca3e-0e03", "type": "catalogue"},
+      {"name": "Space Marine - Emperor's Children", "id": "46e5-1415-5628-920c", "targetId": "e569-025c-cd33-9b8b", "type": "catalogue"}
+    ],
+    "categoryEntries": [
+      {
+        "name": "Rewards of Trechery",
+        "id": "3c80-e00d-b2e7-82ac",
+        "hidden": false,
+        "constraints": [{"id": "9852-bb34-76e2-1b93", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+        "modifiers": [
+          {
+            "field": "9852-bb34-76e2-1b93",
+            "type": "increment",
+            "value": 1,
+            "repeats": [
+              {
+                "childId": "8cce-9e9a-a752-1132",
+                "childName": "Master of the Legion",
+                "field": "selections",
+                "includeChildSelections": true,
+                "repeats": 1,
+                "roundUp": false,
+                "scope": "force",
+                "shared": true,
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "9852-bb34-76e2-1b93",
+            "type": "increment",
+            "value": 2,
+            "conditions": [
+              {
+                "childId": "506c-2b02-ab9c-f534",
+                "childName": "The Coild Of Hydra",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      }
+    ],
     "entryLinks": [
       {
-        "name": "Legion Cataphractii Centurion",
-        "id": "49bc-c4c7-0491-b876",
+        "name": "Detachment",
+        "id": "9a74-0d84-df37-d483",
         "hidden": false,
         "import": true,
-        "targetId": "e9e8-ad7f-d6d1-9f74",
+        "targetId": "9ada-e8da-ee88-f334",
         "type": "selectionEntry",
-        "infoLinks": [{"name": "Lies and Obfuscation", "id": "12ac-0fba-2372-dd6d", "hidden": false, "targetId": "1f4e-41fc-381e-f90f", "type": "rule"}],
-        "modifiers": [{"field": "category", "type": "add", "value": "6e7b-9fb7-e118-3d4c"}]
+        "entryLinks": [
+          {
+            "name": "Alpha Legion Detachments",
+            "id": "1d24-5dc6-1879-e284",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "1eca-8acf-e71d-363f",
+            "type": "selectionEntryGroup"
+          }
+        ]
       },
-      {"name": "Detachment", "id": "9a74-0d84-df37-d483", "hidden": false, "import": true, "targetId": "9ada-e8da-ee88-f334", "type": "selectionEntry"},
       {"name": "Legion Rule", "id": "1384-63ad-29d8-23de", "hidden": false, "import": true, "targetId": "b4a3-1392-2dd1-18af", "type": "selectionEntry"},
-      {"name": "Loyalty", "id": "eb47-cc2c-6105-a24e", "hidden": false, "import": true, "targetId": "d2f3-bec0-ce39-a6fe", "type": "selectionEntry"}
+      {"name": "Loyalty", "id": "eb47-cc2c-6105-a24e", "hidden": false, "import": true, "targetId": "d2f3-bec0-ce39-a6fe", "type": "selectionEntry"},
+      {
+        "name": "Rewards of Trechery",
+        "id": "e9ee-488f-8728-26e9",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 1,
+        "targetId": "971d-f316-2dc0-c70a",
+        "type": "selectionEntry"
+      },
+      {
+        "name": "Land Speeder Vengeance",
+        "id": "b55a-61fc-4d47-5422",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 3,
+        "targetId": "41ae-162f-aa5b-8144",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Rewards of Trechery", "id": "9770-acf3-d90f-3bb7", "hidden": false, "primary": false, "targetId": "3c80-e00d-b2e7-82ac"}],
+        "infoLinks": [{"name": "Lies and Obfuscation", "id": "9336-e8dd-1a5d-8a63", "hidden": false, "targetId": "1f4e-41fc-381e-f90f", "type": "rule"}],
+        "modifiers": [
+          {"field": "category", "type": "add", "value": "6e7b-9fb7-e118-3d4c"},
+          {"field": "category", "type": "remove", "value": "4827-bb51-0781-40b0"},
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "9419-9c5e-839e-e7c2",
+                "childName": "Dark Angels",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ravenwing Command Squad",
+        "id": "6986-7817-998c-c52b",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 3,
+        "targetId": "7727-9e7f-3d39-4346",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Rewards of Trechery", "id": "1b84-2f3f-2a73-6cbe", "hidden": false, "primary": false, "targetId": "3c80-e00d-b2e7-82ac"}],
+        "infoLinks": [{"name": "Lies and Obfuscation", "id": "eaa3-fc75-c7be-c60f", "hidden": false, "targetId": "1f4e-41fc-381e-f90f", "type": "rule"}],
+        "modifiers": [
+          {"field": "category", "type": "add", "value": "6e7b-9fb7-e118-3d4c"},
+          {"field": "category", "type": "remove", "value": "4827-bb51-0781-40b0"},
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "9419-9c5e-839e-e7c2",
+                "childName": "Dark Angels",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ravenwing Black Knights",
+        "id": "c6a6-84e2-2b1a-8982",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 3,
+        "targetId": "90b1-83b8-e79d-d4cf",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Rewards of Trechery", "id": "3274-4757-8bc4-20d2", "hidden": false, "primary": false, "targetId": "3c80-e00d-b2e7-82ac"}],
+        "infoLinks": [{"name": "Lies and Obfuscation", "id": "694f-17d5-77e3-7851", "hidden": false, "targetId": "1f4e-41fc-381e-f90f", "type": "rule"}],
+        "modifiers": [
+          {
+            "field": "9104-851d-59c5-2b28",
+            "type": "increment",
+            "value": 3,
+            "conditions": [
+              {
+                "childId": "79fb-a991-61b2-a432",
+                "childName": "The Seeker's Arrow",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "5a42-7fa6-5d70-ced1",
+            "conditions": [
+              {
+                "childId": "79fb-a991-61b2-a432",
+                "childName": "The Seeker's Arrow",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {"field": "category", "type": "add", "value": "6e7b-9fb7-e118-3d4c"},
+          {"field": "category", "type": "remove", "value": "4827-bb51-0781-40b0"},
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "9419-9c5e-839e-e7c2",
+                "childName": "Dark Angels",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Inner Circle Knights Cenobium",
+        "id": "d9bd-5866-9d51-7cbe",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 3,
+        "targetId": "d20f-d66e-0033-fb2e",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Rewards of Trechery", "id": "0dfa-2c11-66b2-a7fe", "hidden": false, "primary": false, "targetId": "3c80-e00d-b2e7-82ac"}],
+        "infoLinks": [{"name": "Lies and Obfuscation", "id": "1161-8f7c-ceed-49fc", "hidden": false, "targetId": "1f4e-41fc-381e-f90f", "type": "rule"}],
+        "modifiers": [
+          {"field": "category", "type": "add", "value": "6e7b-9fb7-e118-3d4c"},
+          {"field": "category", "type": "remove", "value": "4827-bb51-0781-40b0"},
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "9419-9c5e-839e-e7c2",
+                "childName": "Dark Angels",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Inner Circle Companions",
+        "id": "5350-dd1c-93d1-ff15",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 3,
+        "targetId": "7a8d-708e-3696-a8af",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Rewards of Trechery", "id": "2bb5-6466-f504-f227", "hidden": false, "primary": false, "targetId": "3c80-e00d-b2e7-82ac"}],
+        "infoLinks": [{"name": "Lies and Obfuscation", "id": "cebd-81b5-8c4f-499b", "hidden": false, "targetId": "1f4e-41fc-381e-f90f", "type": "rule"}],
+        "modifiers": [
+          {"field": "category", "type": "add", "value": "6e7b-9fb7-e118-3d4c"},
+          {"field": "category", "type": "remove", "value": "4827-bb51-0781-40b0"},
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "9419-9c5e-839e-e7c2",
+                "childName": "Dark Angels",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Dreadwing Interemptor Squad",
+        "id": "57bc-e88b-9254-adcd",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 3,
+        "targetId": "1fff-26f5-623e-dd8b",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Rewards of Trechery", "id": "ca0d-e89a-9bcd-3cc8", "hidden": false, "primary": false, "targetId": "3c80-e00d-b2e7-82ac"}],
+        "infoLinks": [{"name": "Lies and Obfuscation", "id": "4d3d-8caa-ff3d-a3f0", "hidden": false, "targetId": "1f4e-41fc-381e-f90f", "type": "rule"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "5a42-7fa6-5d70-ced1",
+            "conditions": [
+              {
+                "childId": "1727-4baa-6787-2dbb",
+                "childName": "The Eskaton Imperative",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "ee3c-f977-2159-96f1",
+            "type": "increment",
+            "value": 3,
+            "conditions": [
+              {
+                "childId": "1727-4baa-6787-2dbb",
+                "childName": "The Eskaton Imperative",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {"field": "category", "type": "add", "value": "6e7b-9fb7-e118-3d4c"},
+          {"field": "category", "type": "remove", "value": "4827-bb51-0781-40b0"},
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "9419-9c5e-839e-e7c2",
+                "childName": "Dark Angels",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Deathwing Terminator Squad",
+        "id": "c3bd-2040-3a52-a42f",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 3,
+        "targetId": "b5a0-0b7b-2f1e-9628",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Rewards of Trechery", "id": "2fea-4cec-2257-bd11", "hidden": false, "primary": false, "targetId": "3c80-e00d-b2e7-82ac"}],
+        "infoLinks": [{"name": "Lies and Obfuscation", "id": "41be-deab-8523-93fe", "hidden": false, "targetId": "1f4e-41fc-381e-f90f", "type": "rule"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "5a42-7fa6-5d70-ced1",
+            "conditions": [
+              {
+                "childId": "98f5-cee5-ba90-3197",
+                "childName": "The Unbroken Vow",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {"field": "hidden", "type": "set", "value": true},
+          {
+            "field": "f4f7-9892-6247-08cd",
+            "type": "increment",
+            "value": 3,
+            "conditions": [
+              {
+                "childId": "98f5-cee5-ba90-3197",
+                "childName": "The Unbroken Vow",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {"field": "category", "type": "add", "value": "6e7b-9fb7-e118-3d4c"},
+          {"field": "category", "type": "remove", "value": "4827-bb51-0781-40b0"},
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "9419-9c5e-839e-e7c2",
+                "childName": "Dark Angels",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Deathwing Knights",
+        "id": "c2b8-fa2c-9efc-86cd",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 3,
+        "targetId": "710e-f467-ebc2-de14",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Rewards of Trechery", "id": "65db-06a2-9e0d-c780", "hidden": false, "primary": false, "targetId": "3c80-e00d-b2e7-82ac"}],
+        "infoLinks": [{"name": "Lies and Obfuscation", "id": "133f-e258-fb50-c936", "hidden": false, "targetId": "1f4e-41fc-381e-f90f", "type": "rule"}],
+        "modifiers": [
+          {"field": "category", "type": "remove", "value": "4827-bb51-0781-40b0"},
+          {"field": "category", "type": "add", "value": "6e7b-9fb7-e118-3d4c"},
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "9419-9c5e-839e-e7c2",
+                "childName": "Dark Angels",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Deathwing Command Squad",
+        "id": "4f05-27b5-0aa9-6bb3",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 3,
+        "targetId": "d004-2386-799e-e695",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Rewards of Trechery", "id": "eec4-4237-5285-04b8", "hidden": false, "primary": false, "targetId": "3c80-e00d-b2e7-82ac"}],
+        "infoLinks": [{"name": "Lies and Obfuscation", "id": "1156-2db7-5074-cb1a", "hidden": false, "targetId": "1f4e-41fc-381e-f90f", "type": "rule"}],
+        "modifiers": [
+          {"field": "category", "type": "add", "value": "6e7b-9fb7-e118-3d4c"},
+          {"field": "category", "type": "remove", "value": "4827-bb51-0781-40b0"},
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "9419-9c5e-839e-e7c2",
+                "childName": "Dark Angels",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Deathwing Companion Detachment",
+        "id": "7bc7-6c2c-711c-dda9",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 3,
+        "targetId": "1795-d971-a9d4-76d6",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Rewards of Trechery", "id": "2e76-b5bc-8b54-51ed", "hidden": false, "primary": false, "targetId": "3c80-e00d-b2e7-82ac"}],
+        "infoLinks": [{"name": "Lies and Obfuscation", "id": "1f60-1e89-6d59-333d", "hidden": false, "targetId": "1f4e-41fc-381e-f90f", "type": "rule"}],
+        "modifiers": [
+          {"field": "category", "type": "add", "value": "6e7b-9fb7-e118-3d4c"},
+          {"field": "category", "type": "remove", "value": "4827-bb51-0781-40b0"},
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "9419-9c5e-839e-e7c2",
+                "childName": "Dark Angels",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ravenwing Darkshroud",
+        "id": "b85f-68eb-c7e8-2dbb",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 3,
+        "targetId": "2eea-73e9-d576-d979",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Rewards of Trechery", "id": "2829-2f65-684c-ccbb", "hidden": false, "primary": false, "targetId": "3c80-e00d-b2e7-82ac"}],
+        "infoLinks": [{"name": "Lies and Obfuscation", "id": "933f-d0eb-2b15-9fc1", "hidden": false, "targetId": "1f4e-41fc-381e-f90f", "type": "rule"}],
+        "modifiers": [
+          {"field": "category", "type": "add", "value": "6e7b-9fb7-e118-3d4c"},
+          {"field": "category", "type": "remove", "value": "4827-bb51-0781-40b0"},
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "9419-9c5e-839e-e7c2",
+                "childName": "Dark Angels",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ravenwing Dark Talon",
+        "id": "aa1b-ace2-117c-812c",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 3,
+        "targetId": "f465-5a14-47f7-8643",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Rewards of Trechery", "id": "7573-ca1e-49c1-9e88", "hidden": false, "primary": false, "targetId": "3c80-e00d-b2e7-82ac"}],
+        "infoLinks": [{"name": "Lies and Obfuscation", "id": "a237-3d18-82f8-5a7f", "hidden": false, "targetId": "1f4e-41fc-381e-f90f", "type": "rule"}],
+        "modifiers": [
+          {"field": "category", "type": "add", "value": "6e7b-9fb7-e118-3d4c"},
+          {"field": "category", "type": "remove", "value": "4827-bb51-0781-40b0"},
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "9419-9c5e-839e-e7c2",
+                "childName": "Dark Angels",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Nephilim Jetfighter",
+        "id": "330a-2ae1-ff8f-1e31",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 3,
+        "targetId": "329e-b0e5-4681-43e8",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Rewards of Trechery", "id": "6cdd-c729-11dc-9e0c", "hidden": false, "primary": false, "targetId": "3c80-e00d-b2e7-82ac"}],
+        "infoLinks": [{"name": "Lies and Obfuscation", "id": "5233-4512-7bcc-6323", "hidden": false, "targetId": "1f4e-41fc-381e-f90f", "type": "rule"}],
+        "modifiers": [
+          {"field": "category", "type": "add", "value": "6e7b-9fb7-e118-3d4c"},
+          {"field": "category", "type": "remove", "value": "4827-bb51-0781-40b0"},
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "9419-9c5e-839e-e7c2",
+                "childName": "Dark Angels",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Debaser",
+        "id": "de3a-c63a-86ae-0f8a",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 3,
+        "targetId": "1d90-f739-c52e-8ee7",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "Lies and Obfuscation", "id": "270e-4f5c-2f74-b423", "hidden": false, "targetId": "1f4e-41fc-381e-f90f", "type": "rule"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "45ce-d8bf-bf6b-bff2",
+                "childName": "Emperors Children",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
+          },
+          {"field": "category", "type": "add", "value": "6e7b-9fb7-e118-3d4c"},
+          {"field": "category", "type": "remove", "value": "dbe9-1730-a459-534c"}
+        ]
+      },
+      {
+        "name": "Flawless Blades",
+        "id": "4734-87b9-348b-1c80",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 3,
+        "targetId": "c378-f2da-4bf8-9c3e",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "Lies and Obfuscation", "id": "1add-0e19-8b5b-fc87", "hidden": false, "targetId": "1f4e-41fc-381e-f90f", "type": "rule"}],
+        "modifiers": [
+          {"field": "category", "type": "add", "value": "6e7b-9fb7-e118-3d4c"},
+          {"field": "category", "type": "remove", "value": "dbe9-1730-a459-534c"},
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "45ce-d8bf-bf6b-bff2",
+                "childName": "Emperors Children",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Infractors",
+        "id": "08a1-2b6b-845a-cafa",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 3,
+        "targetId": "9300-26f2-f6c2-0dee",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "Lies and Obfuscation", "id": "c40e-260f-f3c7-e4cf", "hidden": false, "targetId": "1f4e-41fc-381e-f90f", "type": "rule"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "45ce-d8bf-bf6b-bff2",
+                "childName": "Emperors Children",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
+          },
+          {"field": "category", "type": "add", "value": "6e7b-9fb7-e118-3d4c"},
+          {"field": "category", "type": "remove", "value": "dbe9-1730-a459-534c"}
+        ]
+      },
+      {
+        "name": "Noise Marines",
+        "id": "afb0-dfac-2326-311b",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 3,
+        "targetId": "8af1-f2c7-7f49-c6d0",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "Lies and Obfuscation", "id": "42e4-7306-72d9-4e39", "hidden": false, "targetId": "1f4e-41fc-381e-f90f", "type": "rule"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "9676-59e8-918e-8727",
+            "conditions": [
+              {
+                "childId": "1cda-9bee-2268-998c",
+                "childName": "Illrd Company Elite",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "5a42-7fa6-5d70-ced1",
+            "conditions": [
+              {
+                "childId": "1cda-9bee-2268-998c",
+                "childName": "Illrd Company Elite",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "remove",
+            "value": "206d-ce5f-7228-edf5",
+            "conditions": [
+              {
+                "childId": "1cda-9bee-2268-998c",
+                "childName": "Illrd Company Elite",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "45ce-d8bf-bf6b-bff2",
+                "childName": "Emperors Children",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
+          },
+          {"field": "category", "type": "add", "value": "6e7b-9fb7-e118-3d4c"},
+          {"field": "category", "type": "remove", "value": "dbe9-1730-a459-534c"}
+        ]
+      },
+      {
+        "name": "Tormentors",
+        "id": "4808-3a2b-dc9a-5fa6",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 3,
+        "targetId": "3134-bcd4-2f23-0f2d",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "Lies and Obfuscation", "id": "2f42-29d5-1534-0abf", "hidden": false, "targetId": "1f4e-41fc-381e-f90f", "type": "rule"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "45ce-d8bf-bf6b-bff2",
+                "childName": "Emperors Children",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
+          },
+          {"field": "category", "type": "add", "value": "6e7b-9fb7-e118-3d4c"},
+          {"field": "category", "type": "remove", "value": "dbe9-1730-a459-534c"}
+        ]
+      },
+      {
+        "name": "Legion Praetor",
+        "id": "21de-47ea-0296-6bb2",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 1,
+        "targetId": "f478-d629-d3e2-25cd",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "Lies and Obfuscation", "id": "66b5-26c0-4a4f-681e", "hidden": false, "targetId": "1f4e-41fc-381e-f90f", "type": "rule"}],
+        "modifiers": [{"field": "category", "type": "add", "value": "6e7b-9fb7-e118-3d4c"}]
+      }
     ],
-    "infoLinks": [{"name": "Lies and Obfuscation", "id": "7880-7793-5ea2-684f", "hidden": false, "targetId": "1f4e-41fc-381e-f90f", "type": "rule"}]
+    "forceEntries": [
+      {
+        "name": "Main Force",
+        "id": "55c1-5b99-3cde-1067",
+        "hidden": false,
+        "readme": "USE THIS TO BUILD YOUR HH 40K ARMIES OR ALLIED FORCES",
+        "sortIndex": 1,
+        "categoryLinks": [
+          {"name": "Configuration", "id": "8126-6756-91fb-e627", "hidden": false, "primary": false, "targetId": "4ac9-fd30-1e3d-b249"},
+          {"name": "PRIMARCH", "id": "b211-4cde-8cdf-f6b0", "hidden": false, "targetId": "8a4a-6f8f-bf5e-3b2a"},
+          {"name": "Epic Hero", "id": "fefe-1864-b84b-74ae", "hidden": false, "targetId": "4f3a-f0f7-6647-348d"},
+          {
+            "name": "HQ",
+            "id": "da10-b6db-3b9e-d705",
+            "hidden": false,
+            "targetId": "0923-1d5c-17e3-3598",
+            "constraints": [{"id": "3031-3766-91ff-3bb7", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "min", "value": 1}]
+          },
+          {"name": "SUPPORT", "id": "18db-1ff4-307c-839e", "hidden": false, "targetId": "26d3-3828-6b9d-607e"},
+          {"name": "ELITES", "id": "7aa6-bebf-70ed-134c", "hidden": false, "targetId": "a71a-4e72-fc7b-8ed2"},
+          {"name": "TROOPS", "id": "8406-235d-ae9c-af7c", "hidden": false, "targetId": "5a42-7fa6-5d70-ced1"},
+          {"name": "DEDICATED TRANSPORT", "id": "1fbc-70d4-63d2-37bb", "hidden": false, "targetId": "c35d-9055-7b44-ef3d"},
+          {
+            "name": "FAST ATTACKERS",
+            "id": "83f1-ec23-86d8-ed69",
+            "hidden": false,
+            "targetId": "7cde-854a-a8e3-4280",
+            "constraints": [{"id": "c7fa-71d9-25fa-243d", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "min", "value": 0}],
+            "modifiers": [
+              {
+                "field": "c7fa-71d9-25fa-243d",
+                "type": "increment",
+                "value": 1,
+                "conditions": [
+                  {
+                    "childId": "60c1-f8a0-be30-d9bf",
+                    "childName": "Headhunter Levithan",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ],
+                "repeats": [
+                  {
+                    "childId": "206d-ce5f-7228-edf5",
+                    "childName": "HEAVY SUPPORT",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "scope": "force",
+                    "shared": true,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {"name": "HEAVY SUPPORT", "id": "b3a2-b442-dd9d-b441", "hidden": false, "targetId": "206d-ce5f-7228-edf5"},
+          {
+            "name": "LORDS OF WAR",
+            "id": "9db1-9e28-1226-a996",
+            "hidden": false,
+            "targetId": "64a3-7b86-0262-5cb0",
+            "constraints": [
+              {
+                "id": "12cc-9ea9-3c7d-48ec",
+                "automatic": false,
+                "field": "51b2-306e-1021-d207",
+                "includeChildSelections": true,
+                "percentValue": true,
+                "scope": "force",
+                "shared": true,
+                "type": "max",
+                "value": 25
+              }
+            ]
+          },
+          {
+            "name": "RETINUE",
+            "id": "3994-66b6-3ca9-f630",
+            "hidden": false,
+            "targetId": "6726-d136-0e5d-75ba",
+            "constraints": [{"id": "ee8b-8fe1-4d99-3ce5", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 0}],
+            "modifiers": [
+              {
+                "field": "ee8b-8fe1-4d99-3ce5",
+                "type": "increment",
+                "value": 1,
+                "repeats": [
+                  {
+                    "childId": "8cce-9e9a-a752-1132",
+                    "childName": "Master of the Legion",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "scope": "force",
+                    "shared": true,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "constraints": [
+          {"id": "d155-3f4c-94c7-51af", "field": "82ae-1066-5107-6ae0", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 2},
+          {
+            "id": "9afd-ea31-30cc-edee",
+            "field": "f759-1bc4-cb3a-f0d2",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "message": "You cannot have more than {value} Enhancements in your army.",
+            "scope": "force",
+            "shared": true,
+            "type": "max",
+            "value": 2
+          },
+          {"id": "ebef-ca1e-1ca3-6915", "field": "51b2-306e-1021-d207", "includeChildSelections": true, "scope": "parent", "shared": true, "type": "max", "value": 0},
+          {"id": "ab0b-8f83-d8c7-b7bf", "field": "forces", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "max", "value": 1}
+        ],
+        "modifiers": [
+          {
+            "field": "d155-3f4c-94c7-51af",
+            "type": "increment",
+            "value": 1,
+            "repeats": [
+              {
+                "childId": "54c1-69ed-cf88-8ae0",
+                "childName": "Points limit",
+                "field": "51b2-306e-1021-d207",
+                "includeChildSelections": true,
+                "repeats": 1,
+                "roundUp": false,
+                "scope": "force",
+                "shared": true,
+                "value": 1000
+              }
+            ]
+          },
+          {
+            "field": "9afd-ea31-30cc-edee",
+            "type": "increment",
+            "value": 1,
+            "repeats": [
+              {
+                "childId": "54c1-69ed-cf88-8ae0",
+                "childName": "Points limit",
+                "field": "51b2-306e-1021-d207",
+                "includeChildSelections": true,
+                "repeats": 1,
+                "roundUp": false,
+                "scope": "force",
+                "shared": true,
+                "value": 1000
+              }
+            ]
+          },
+          {"affects": "self.entries.forces.group.recursive.564e-fbc6-5266-3ea4", "field": "hidden", "type": "set", "value": true},
+          {
+            "field": "ebef-ca1e-1ca3-6915",
+            "type": "increment",
+            "value": 1,
+            "repeats": [
+              {
+                "childId": "54c1-69ed-cf88-8ae0",
+                "childName": "Points limit",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "repeats": 1,
+                "roundUp": false,
+                "scope": "roster",
+                "shared": true,
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Allied Force",
+        "id": "e6dd-277a-2b53-d1e1",
+        "hidden": false,
+        "readme": "THIS IS FOR ALLIED FORCES FOR MAIN FORCE ONLY",
+        "categoryLinks": [
+          {
+            "name": "Epic Hero",
+            "id": "58ef-af03-9a39-d4f3",
+            "hidden": false,
+            "targetId": "4f3a-f0f7-6647-348d",
+            "constraints": [
+              {
+                "id": "d89c-532c-e6f7-2e04",
+                "automatic": false,
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "d89c-532c-e6f7-2e04",
+                "type": "increment",
+                "value": 1,
+                "repeats": [
+                  {
+                    "childId": "model",
+                    "childName": "model",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "scope": "4f3a-f0f7-6647-348d",
+                    "shared": true,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "HQ",
+            "id": "5917-5734-1870-923e",
+            "hidden": false,
+            "targetId": "0923-1d5c-17e3-3598",
+            "constraints": [
+              {"id": "3e96-f9f8-20aa-86d3", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "min", "value": 1},
+              {
+                "id": "0200-4a3c-72c5-df8f",
+                "automatic": false,
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "0200-4a3c-72c5-df8f",
+                "type": "increment",
+                "value": 1,
+                "repeats": [
+                  {
+                    "childId": "model",
+                    "childName": "model",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "scope": "0923-1d5c-17e3-3598",
+                    "shared": true,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "SUPPORT",
+            "id": "9b8a-73c9-095f-2ac2",
+            "hidden": false,
+            "targetId": "26d3-3828-6b9d-607e",
+            "constraints": [
+              {
+                "id": "3677-16b9-eea3-2285",
+                "automatic": false,
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "3677-16b9-eea3-2285",
+                "type": "increment",
+                "value": 1,
+                "repeats": [
+                  {
+                    "childId": "model",
+                    "childName": "model",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "scope": "26d3-3828-6b9d-607e",
+                    "shared": true,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "ELITES",
+            "id": "d170-4314-f6bc-e651",
+            "hidden": false,
+            "targetId": "a71a-4e72-fc7b-8ed2",
+            "constraints": [
+              {
+                "id": "0fff-c399-2c0e-3430",
+                "automatic": false,
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "0fff-c399-2c0e-3430",
+                "type": "increment",
+                "value": 1,
+                "repeats": [
+                  {
+                    "childId": "model",
+                    "childName": "model",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "scope": "a71a-4e72-fc7b-8ed2",
+                    "shared": true,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "TROOPS",
+            "id": "ebe3-630d-72e6-066c",
+            "hidden": false,
+            "targetId": "5a42-7fa6-5d70-ced1",
+            "constraints": [
+              {
+                "id": "3287-6993-5898-d4ca",
+                "automatic": false,
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "3287-6993-5898-d4ca",
+                "type": "increment",
+                "value": 1,
+                "repeats": [
+                  {
+                    "childId": "model",
+                    "childName": "model",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "scope": "5a42-7fa6-5d70-ced1",
+                    "shared": true,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "DEDICATED TRANSPORT",
+            "id": "6825-97bf-89cb-e5e7",
+            "hidden": false,
+            "targetId": "c35d-9055-7b44-ef3d",
+            "constraints": [
+              {
+                "id": "f1b1-5111-5ea0-c436",
+                "automatic": false,
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "f1b1-5111-5ea0-c436",
+                "type": "increment",
+                "value": 1,
+                "repeats": [
+                  {
+                    "childId": "model",
+                    "childName": "model",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "scope": "c35d-9055-7b44-ef3d",
+                    "shared": true,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "FAST ATTACKERS",
+            "id": "e4a6-e552-faf4-94d6",
+            "hidden": false,
+            "targetId": "7cde-854a-a8e3-4280",
+            "constraints": [
+              {
+                "id": "5d85-5a66-e701-f1e3",
+                "automatic": false,
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "5d85-5a66-e701-f1e3",
+                "type": "increment",
+                "value": 1,
+                "repeats": [
+                  {
+                    "childId": "model",
+                    "childName": "model",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "scope": "7cde-854a-a8e3-4280",
+                    "shared": true,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "HEAVY SUPPORT",
+            "id": "2124-033f-f6dc-5205",
+            "hidden": false,
+            "targetId": "206d-ce5f-7228-edf5",
+            "constraints": [
+              {
+                "id": "ba94-81e9-b53c-adad",
+                "automatic": false,
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "ba94-81e9-b53c-adad",
+                "type": "increment",
+                "value": 1,
+                "repeats": [
+                  {
+                    "childId": "model",
+                    "childName": "model",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "scope": "206d-ce5f-7228-edf5",
+                    "shared": true,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "RETINUE",
+            "id": "fee3-f41b-af8f-6ba4",
+            "hidden": false,
+            "targetId": "6726-d136-0e5d-75ba",
+            "constraints": [{"id": "637f-759a-3a0a-1c90", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 0}],
+            "modifiers": [
+              {
+                "field": "637f-759a-3a0a-1c90",
+                "type": "increment",
+                "value": 1,
+                "repeats": [
+                  {
+                    "childId": "8cce-9e9a-a752-1132",
+                    "childName": "Master of the Legion",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "scope": "force",
+                    "shared": true,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "constraints": [
+          {
+            "id": "f58c-fd10-fffd-d591",
+            "field": "51b2-306e-1021-d207",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "percentValue": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 25
+          },
+          {"id": "43d8-7f14-1a38-43e3", "field": "82ae-1066-5107-6ae0", "includeChildSelections": true, "scope": "parent", "shared": true, "type": "max", "value": 1},
+          {
+            "id": "178a-6e51-62b1-8e1b",
+            "field": "f759-1bc4-cb3a-f0d2",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "message": "You cannot have more than {value} Enhancements in your army.",
+            "scope": "force",
+            "shared": true,
+            "type": "max",
+            "value": 2
+          },
+          {"id": "2d28-e4a3-bca2-9f96", "field": "forces", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "max", "value": 1}
+        ],
+        "modifiers": [
+          {
+            "field": "43d8-7f14-1a38-43e3",
+            "type": "increment",
+            "value": 1,
+            "repeats": [
+              {
+                "childId": "54c1-69ed-cf88-8ae0",
+                "childName": "Points limit",
+                "field": "51b2-306e-1021-d207",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "repeats": 1,
+                "roundUp": false,
+                "scope": "roster",
+                "shared": true,
+                "value": 4000
+              }
+            ]
+          },
+          {
+            "field": "178a-6e51-62b1-8e1b",
+            "type": "increment",
+            "value": 2,
+            "repeats": [
+              {
+                "childId": "54c1-69ed-cf88-8ae0",
+                "childName": "Points limit",
+                "field": "51b2-306e-1021-d207",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "repeats": 1,
+                "roundUp": false,
+                "scope": "roster",
+                "shared": true,
+                "value": 4000
+              }
+            ]
+          },
+          {"affects": "self.entries.forces.group.recursive.564e-fbc6-5266-3ea4", "field": "hidden", "type": "set", "value": true},
+          {
+            "field": "error",
+            "type": "add",
+            "value": "**MUST HAVE 1 MAIN FORCE**",
+            "conditions": [
+              {
+                "childId": "55c1-5b99-3cde-1067",
+                "childName": "Main Force",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "2d28-e4a3-bca2-9f96",
+            "type": "increment",
+            "value": 1,
+            "repeats": [
+              {
+                "childId": "55c1-5b99-3cde-1067",
+                "childName": "Main Force",
+                "field": "51b2-306e-1021-d207",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "repeats": 1,
+                "roundUp": false,
+                "scope": "roster",
+                "shared": true,
+                "value": 2500
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "infoLinks": [{"name": "Lies and Obfuscation", "id": "7880-7793-5ea2-684f", "hidden": false, "targetId": "1f4e-41fc-381e-f90f", "type": "rule"}],
+    "sharedSelectionEntries": [
+      {
+        "name": "Rewards of Trechery",
+        "id": "971d-f316-2dc0-c70a",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 1,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Configuration", "id": "5b14-5e2f-bc3b-99ef", "hidden": false, "primary": true, "targetId": "4ac9-fd30-1e3d-b249"}],
+        "constraints": [
+          {"id": "5c30-2447-2f28-458c", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+          {"id": "81ed-ad59-7c38-bb0e", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
+          {"id": "801f-0acf-c5d8-cbb7", "field": "selections", "includeChildSelections": true, "scope": "self", "shared": true, "type": "max", "value": 1}
+        ],
+        "selectionEntries": [
+          {
+            "name": "Dark Angels",
+            "id": "9419-9c5e-839e-e7c2",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "type": "upgrade",
+            "constraints": [{"id": "2ab3-e226-ff31-967f", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}]
+          },
+          {
+            "name": "Emperors Children",
+            "id": "45ce-d8bf-bf6b-bff2",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 2,
+            "type": "upgrade",
+            "constraints": [{"id": "fb11-c071-8c86-7321", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}]
+          }
+        ]
+      }
+    ],
+    "sharedSelectionEntryGroups": [
+      {
+        "name": "Alpha Legion Detachments",
+        "id": "1eca-8acf-e71d-363f",
+        "hidden": false,
+        "selectionEntries": [
+          {
+            "name": "The Coils Of Hydra",
+            "id": "506c-2b02-ab9c-f534",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "categoryLinks": [{"name": "Disruption", "id": "3af1-0b7a-06b9-8f88", "hidden": false, "primary": true, "targetId": "ecf8-cf72-7d5b-1b5b"}],
+            "constraints": [{"id": "c12c-c037-c662-88b5", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+            "costs": [
+              {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
+              {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+              {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+              {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+              {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+              {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+              {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 1},
+              {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0}
+            ],
+            "profiles": [
+              {
+                "name": "The Coild Of Hydra",
+                "id": "29f4-9edb-9923-0868",
+                "hidden": false,
+                "typeId": "9cc3-6d83-4dd3-9b64",
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "Benefits\n-You can take up to 2 additional **Rewards of Treachery** units and all of them are immune to negative modifiers to their **leadership charecteristic** and **rolls** \n- All units gain +1 to hit the turn they are deployed.\n- You have no pts limit on **reserves** [Though still a pts limit for **deep strike**]\n\n\n\nLimitations\n-  All non-**Rewards of Treachery** units must start the game in reserves in this force\n- All **Rewards of Treachery** units must be deployed in the **deployment phase**",
+                    "typeId": "9b8f-694b-e5e-b573"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Headhunter Levithan",
+            "id": "60c1-f8a0-be30-d9bf",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "categoryLinks": [{"name": "Reconnaissance", "id": "cdd3-5d81-49f6-0c4f", "hidden": false, "primary": true, "targetId": "b4a7-5083-fe94-4d24"}],
+            "constraints": [{"id": "f746-6863-b125-ba74", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+            "costs": [
+              {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
+              {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+              {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+              {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+              {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+              {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+              {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2},
+              {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0}
+            ],
+            "profiles": [
+              {
+                "name": "Headhunter Levithan",
+                "id": "ab82-26f6-9ec3-5b00",
+                "hidden": false,
+                "typeId": "9cc3-6d83-4dd3-9b64",
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "Benefits\n- **Headhunter Kill teams** become **TROOPS** and **Compulsury Unit**\n- You get +2VP when a **Alpha Legion** unit destroys the **opponents warlord**\n- All **Infantry** units gain **[Feel No Pain 5+]** against ranged attacks while further then 12\" from **enemy units** in the first **battle-round**\n\n\nLimitations\n- All **vehicles** must begin the game in reserves\n- You must have more **Fast Attacker** then **Heavy Surpport** units",
+                    "typeId": "9b8f-694b-e5e-b573"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Dark Angels",
+        "id": "ab0e-a3f3-c5fd-c8dc",
+        "hidden": false,
+        "sortIndex": 1,
+        "entryLinks": [
+          {
+            "name": "Deathwing Knights",
+            "id": "3520-d834-48f9-f1af",
+            "hidden": false,
+            "import": true,
+            "targetId": "710e-f467-ebc2-de14",
+            "type": "selectionEntry",
+            "modifiers": [
+              {
+                "field": "category",
+                "type": "set-primary",
+                "value": "5a42-7fa6-5d70-ced1",
+                "conditions": [
+                  {
+                    "childId": "98f5-cee5-ba90-3197",
+                    "childName": "The Unbroken Vow",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "field": "9609-15ef-234c-ad93",
+                "type": "increment",
+                "value": 3,
+                "conditions": [
+                  {
+                    "childId": "98f5-cee5-ba90-3197",
+                    "childName": "The Unbroken Vow",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Deathwing Terminator Squad",
+            "id": "1d1a-79d7-e26a-3103",
+            "hidden": false,
+            "import": true,
+            "targetId": "b5a0-0b7b-2f1e-9628",
+            "type": "selectionEntry",
+            "modifiers": [
+              {
+                "field": "category",
+                "type": "set-primary",
+                "value": "5a42-7fa6-5d70-ced1",
+                "conditions": [
+                  {
+                    "childId": "98f5-cee5-ba90-3197",
+                    "childName": "The Unbroken Vow",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              },
+              {"field": "hidden", "type": "set", "value": true},
+              {
+                "field": "f4f7-9892-6247-08cd",
+                "type": "increment",
+                "value": 3,
+                "conditions": [
+                  {
+                    "childId": "98f5-cee5-ba90-3197",
+                    "childName": "The Unbroken Vow",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Dreadwing Interemptor Squad",
+            "id": "1474-8f0a-20d3-22dc",
+            "hidden": false,
+            "import": true,
+            "targetId": "1fff-26f5-623e-dd8b",
+            "type": "selectionEntry",
+            "modifiers": [
+              {
+                "field": "category",
+                "type": "set-primary",
+                "value": "5a42-7fa6-5d70-ced1",
+                "conditions": [
+                  {
+                    "childId": "1727-4baa-6787-2dbb",
+                    "childName": "The Eskaton Imperative",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "field": "ee3c-f977-2159-96f1",
+                "type": "increment",
+                "value": 3,
+                "conditions": [
+                  {
+                    "childId": "1727-4baa-6787-2dbb",
+                    "childName": "The Eskaton Imperative",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {"name": "Inner Circle Companions", "id": "ff56-23a6-6c01-8c87", "hidden": false, "import": true, "targetId": "7a8d-708e-3696-a8af", "type": "selectionEntry"},
+          {
+            "name": "Inner Circle Knights Cenobium",
+            "id": "e120-0442-55ff-f56b",
+            "hidden": false,
+            "import": true,
+            "targetId": "d20f-d66e-0033-fb2e",
+            "type": "selectionEntry"
+          },
+          {"name": "Deathwing Command Squad", "id": "5af0-013c-8eb9-da70", "hidden": false, "import": true, "targetId": "d004-2386-799e-e695", "type": "selectionEntry"},
+          {"name": "Ravenwing Command Squad", "id": "b2fa-1b0a-884c-35a9", "hidden": false, "import": true, "targetId": "7727-9e7f-3d39-4346", "type": "selectionEntry"},
+          {
+            "name": "Deathwing Companion Detachment",
+            "id": "9931-ff23-75a7-88ff",
+            "hidden": false,
+            "import": true,
+            "targetId": "1795-d971-a9d4-76d6",
+            "type": "selectionEntry"
+          },
+          {
+            "name": "Land Speeder Vengeance",
+            "id": "bb10-92f8-942c-613e",
+            "hidden": false,
+            "import": true,
+            "targetId": "41ae-162f-aa5b-8144",
+            "type": "selectionEntry",
+            "modifiers": [{"field": "hidden", "type": "set", "value": true}]
+          },
+          {"name": "Nephilim Jetfighter", "id": "5f1e-7b75-f892-5be4", "hidden": false, "import": true, "targetId": "329e-b0e5-4681-43e8", "type": "selectionEntry"},
+          {"name": "Ravenwing Dark Talon", "id": "23a6-f77f-b26b-7b8c", "hidden": false, "import": true, "targetId": "f465-5a14-47f7-8643", "type": "selectionEntry"},
+          {"name": "Ravenwing Darkshroud", "id": "ed70-cf8c-8236-2285", "hidden": false, "import": true, "targetId": "2eea-73e9-d576-d979", "type": "selectionEntry"},
+          {
+            "name": "Ravenwing Black Knights",
+            "id": "1d1e-2495-a02c-fcf6",
+            "hidden": false,
+            "import": true,
+            "targetId": "90b1-83b8-e79d-d4cf",
+            "type": "selectionEntry",
+            "modifiers": [
+              {
+                "field": "9104-851d-59c5-2b28",
+                "type": "increment",
+                "value": 3,
+                "conditions": [
+                  {
+                    "childId": "79fb-a991-61b2-a432",
+                    "childName": "The Seeker's Arrow",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "field": "category",
+                "type": "set-primary",
+                "value": "5a42-7fa6-5d70-ced1",
+                "conditions": [
+                  {
+                    "childId": "79fb-a991-61b2-a432",
+                    "childName": "The Seeker's Arrow",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Emperors Children",
+        "id": "a3d4-b821-369e-aecd",
+        "hidden": false,
+        "sortIndex": 2,
+        "entryLinks": [
+          {"name": "Flawless Blades", "id": "eadf-7af4-849a-e679", "hidden": false, "import": true, "targetId": "c378-f2da-4bf8-9c3e", "type": "selectionEntry"},
+          {"name": "Debaser", "id": "d32e-2edb-f1a4-6bc0", "hidden": false, "import": true, "targetId": "1d90-f739-c52e-8ee7", "type": "selectionEntry"},
+          {
+            "name": "Noise Marines",
+            "id": "6504-2a5d-e4c7-a0c4",
+            "hidden": false,
+            "import": true,
+            "targetId": "8af1-f2c7-7f49-c6d0",
+            "type": "selectionEntry",
+            "modifiers": [
+              {
+                "field": "category",
+                "type": "add",
+                "value": "9676-59e8-918e-8727",
+                "conditions": [
+                  {
+                    "childId": "1cda-9bee-2268-998c",
+                    "childName": "Illrd Company Elite",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "field": "category",
+                "type": "set-primary",
+                "value": "5a42-7fa6-5d70-ced1",
+                "conditions": [
+                  {
+                    "childId": "1cda-9bee-2268-998c",
+                    "childName": "Illrd Company Elite",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "field": "category",
+                "type": "remove",
+                "value": "206d-ce5f-7228-edf5",
+                "conditions": [
+                  {
+                    "childId": "1cda-9bee-2268-998c",
+                    "childName": "Illrd Company Elite",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {"name": "Infractors", "id": "04d4-253a-a74d-950b", "hidden": false, "import": true, "targetId": "9300-26f2-f6c2-0dee", "type": "selectionEntry"},
+          {"name": "Tormentors", "id": "b346-b5ad-0af3-138e", "hidden": false, "import": true, "targetId": "3134-bcd4-2f23-0f2d", "type": "selectionEntry"}
+        ]
+      }
+    ]
   }
 }

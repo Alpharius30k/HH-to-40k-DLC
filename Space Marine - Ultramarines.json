@@ -9,31 +9,1407 @@
     "revision": 1,
     "type": "catalogue",
     "catalogueLinks": [{"name": "Space Marine - Standard", "id": "823d-ca95-5eab-a58a", "targetId": "ee94-5436-b6ea-2c77", "type": "catalogue"}],
+    "categoryEntries": [
+      {"name": "Captin Titus", "id": "efdf-e912-c4f2-f1a3", "hidden": false},
+      {"name": "Cato Sicarius", "id": "f9f3-0b30-fbe6-e807", "hidden": false},
+      {"name": "Marnius Calgar", "id": "a129-fb9e-317b-46da", "hidden": false},
+      {"name": "Chief Librarian Tigrius", "id": "7da3-5b5e-1ff0-e4d5", "hidden": false}
+    ],
     "entryLinks": [
       {
-        "name": "Legion Cataphractii Centurion",
-        "id": "a5b1-34a8-6739-714c",
+        "name": "Detachment",
+        "id": "6fef-47d7-34be-8b44",
         "hidden": false,
         "import": true,
-        "targetId": "e9e8-ad7f-d6d1-9f74",
+        "targetId": "9ada-e8da-ee88-f334",
         "type": "selectionEntry",
-        "infoLinks": [{"name": "Strength of Wisdom", "id": "ced8-9201-2598-6521", "hidden": false, "targetId": "56a7-a486-77e6-01b3", "type": "rule"}],
-        "modifiers": [{"field": "category", "type": "add", "value": "3dc6-d243-9d6c-34b5"}]
+        "selectionEntryGroups": [
+          {
+            "name": "Ultramarine Detachments",
+            "id": "de80-8f9e-7050-e456",
+            "hidden": false,
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "3dc6-d243-9d6c-34b5",
+                    "childName": "Faction: Ultramarines",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Logos Lectora",
+                "id": "ff69-67d1-6064-fe19",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "categoryLinks": [{"name": "Priority Assets", "id": "a404-26e5-1b0e-7115", "hidden": false, "primary": true, "targetId": "0936-9767-1cc7-52ae"}],
+                "constraints": [{"id": "863a-e108-8724-f4d7", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "costs": [
+                  {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
+                  {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+                  {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+                  {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+                  {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+                  {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+                  {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 3},
+                  {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0}
+                ],
+                "profiles": [
+                  {
+                    "name": "Logos Lectora",
+                    "id": "a167-7ed3-5ab1-673f",
+                    "hidden": false,
+                    "typeId": "9cc3-6d83-4dd3-9b64",
+                    "typeName": "Abilities",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "$text": "Benefits:\n- At the start of each of your **command phases** you can select 1 **Logos Lectora Command**. You can not select the same one you did in your last turn. The effect applies to all **friendly Infantry Ultramarine** units until the start of your next turn.\n\n\nLimitations\n- You must bring 1 **Master of Signals** or **Legion Damocles Command Rhino**\n- You must bring 3 **Battleline** units\n- You can not place any Units in **reserves**, **deep strike** or **deploy** using **infiltrators** rule [They can still be set up in your **deployment zone** as if they didnt have the rule]",
+                        "typeId": "9b8f-694b-e5e-b573"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Full March!",
+                    "id": "0c63-a31f-911c-0217",
+                    "hidden": false,
+                    "typeId": "2fa3-1b6b-1ee7-d63b",
+                    "typeName": "Logos Lectora Commands",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "$text": "All units effected by this gain +2\" to their **movement charecteristic** but have -1 **BS** and **WS**",
+                        "typeId": "6b06-c359-1338-0be1"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Hold Fast",
+                    "id": "a842-1b97-d8f5-52f3",
+                    "hidden": false,
+                    "typeId": "2fa3-1b6b-1ee7-d63b",
+                    "typeName": "Logos Lectora Commands",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "$text": "Units effected by this gain +1 to **leadership charecteristic** (so a **Ld** 6+ goes to a **Ld** 5+) and can **re-roll ranged hit rolls** of 1 however they can not **advance** or **charge**",
+                        "typeId": "6b06-c359-1338-0be1"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Retribution Strike",
+                    "id": "afca-ad9f-2d86-aa24",
+                    "hidden": false,
+                    "typeId": "2fa3-1b6b-1ee7-d63b",
+                    "typeName": "Logos Lectora Commands",
+                    "characteristics": [{"name": "Description", "$text": "Units effected by this gain +1 to **WS** and **Charge rolls** but suffer -1**BS**", "typeId": "6b06-c359-1338-0be1"}]
+                  },
+                  {
+                    "name": "Re-group",
+                    "id": "28fa-5c80-bd06-4c8c",
+                    "hidden": false,
+                    "typeId": "2fa3-1b6b-1ee7-d63b",
+                    "typeName": "Logos Lectora Commands",
+                    "characteristics": [{"name": "Description", "$text": "Units effected by this can **re-roll leadership tests**", "typeId": "6b06-c359-1338-0be1"}]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
-      {"name": "Detachment", "id": "6fef-47d7-34be-8b44", "hidden": false, "import": true, "targetId": "9ada-e8da-ee88-f334", "type": "selectionEntry"},
       {"name": "Legion Rule", "id": "4876-ee74-053d-0a18", "hidden": false, "import": true, "targetId": "b4a3-1392-2dd1-18af", "type": "selectionEntry"},
       {"name": "Loyalty", "id": "80a3-fbda-2b75-dec2", "hidden": false, "import": true, "targetId": "d2f3-bec0-ce39-a6fe", "type": "selectionEntry"},
       {
-        "name": "Legion Praetor",
-        "id": "b574-7c84-9238-64e9",
+        "name": "Captin Titus",
+        "id": "bc03-7862-8a15-fda4",
         "hidden": false,
         "import": true,
-        "targetId": "f478-d629-d3e2-25cd",
-        "type": "selectionEntry",
-        "infoLinks": [{"name": "Strength of Wisdom", "id": "d90f-7051-5360-4779", "hidden": false, "targetId": "56a7-a486-77e6-01b3", "type": "rule"}],
-        "modifiers": [{"field": "category", "type": "add", "value": "3dc6-d243-9d6c-34b5"}]
+        "sortIndex": 1,
+        "targetId": "20ae-e06c-024c-341b",
+        "type": "selectionEntry"
+      },
+      {
+        "name": "Cato Sicarius",
+        "id": "28d9-04bb-6676-632c",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 1,
+        "targetId": "df1e-3199-cb5f-309f",
+        "type": "selectionEntry"
+      },
+      {
+        "name": "Marnius Calgar",
+        "id": "a1cd-f1c0-9bec-2c79",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 1,
+        "targetId": "59a2-a903-7340-a5df",
+        "type": "selectionEntry"
+      },
+      {
+        "name": "Chief Librarian Tigrius",
+        "id": "99b4-c6a5-0b2b-2f87",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 1,
+        "targetId": "0d12-3fe1-9f7d-feee",
+        "type": "selectionEntry"
       }
     ],
-    "infoLinks": [{"name": "Strength of Wisdom", "id": "b2af-98ee-58ff-30af", "hidden": false, "targetId": "56a7-a486-77e6-01b3", "type": "rule"}]
+    "forceEntries": [
+      {
+        "name": "Main Force",
+        "id": "529f-c4e7-9a9f-0590",
+        "hidden": false,
+        "readme": "USE THIS TO BUILD YOUR HH 40K ARMIES OR ALLIED FORCES",
+        "sortIndex": 1,
+        "categoryLinks": [
+          {"name": "Configuration", "id": "5cfe-1c43-4e50-b44c", "hidden": false, "primary": false, "targetId": "4ac9-fd30-1e3d-b249"},
+          {"name": "PRIMARCH", "id": "4594-2b56-8f51-acc2", "hidden": false, "targetId": "8a4a-6f8f-bf5e-3b2a"},
+          {"name": "Epic Hero", "id": "e635-7385-5649-3c4b", "hidden": false, "targetId": "4f3a-f0f7-6647-348d"},
+          {
+            "name": "HQ",
+            "id": "3375-734b-3d1a-7bde",
+            "hidden": false,
+            "targetId": "0923-1d5c-17e3-3598",
+            "constraints": [{"id": "80ff-4920-c17e-a9cf", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "min", "value": 1}]
+          },
+          {"name": "SUPPORT", "id": "7738-7b92-5ae8-2907", "hidden": false, "targetId": "26d3-3828-6b9d-607e"},
+          {"name": "ELITES", "id": "50e9-ea95-ea48-56bc", "hidden": false, "targetId": "a71a-4e72-fc7b-8ed2"},
+          {"name": "TROOPS", "id": "4faa-f72e-400c-483a", "hidden": false, "targetId": "5a42-7fa6-5d70-ced1"},
+          {"name": "DEDICATED TRANSPORT", "id": "5ca8-897f-bbc1-35c2", "hidden": false, "targetId": "c35d-9055-7b44-ef3d"},
+          {"name": "FAST ATTACKERS", "id": "7539-3c33-0ee7-cd01", "hidden": false, "targetId": "7cde-854a-a8e3-4280"},
+          {"name": "HEAVY SUPPORT", "id": "882a-d434-dccc-615e", "hidden": false, "targetId": "206d-ce5f-7228-edf5"},
+          {
+            "name": "LORDS OF WAR",
+            "id": "6dc2-9d71-04e9-6e88",
+            "hidden": false,
+            "targetId": "64a3-7b86-0262-5cb0",
+            "constraints": [
+              {
+                "id": "abab-0e32-66e1-341f",
+                "automatic": false,
+                "field": "51b2-306e-1021-d207",
+                "includeChildSelections": true,
+                "percentValue": true,
+                "scope": "force",
+                "shared": true,
+                "type": "max",
+                "value": 25
+              }
+            ]
+          },
+          {
+            "name": "RETINUE",
+            "id": "aa7b-5a3c-aa0e-f033",
+            "hidden": false,
+            "targetId": "6726-d136-0e5d-75ba",
+            "constraints": [{"id": "a4c2-f12e-685c-6b22", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 0}],
+            "modifiers": [
+              {
+                "field": "a4c2-f12e-685c-6b22",
+                "type": "increment",
+                "value": 1,
+                "repeats": [
+                  {
+                    "childId": "8cce-9e9a-a752-1132",
+                    "childName": "Master of the Legion",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "scope": "force",
+                    "shared": true,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "constraints": [
+          {"id": "0f97-def7-24eb-2956", "field": "82ae-1066-5107-6ae0", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 2},
+          {
+            "id": "f595-14d3-3ed5-8394",
+            "field": "f759-1bc4-cb3a-f0d2",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "message": "You cannot have more than {value} Enhancements in your army.",
+            "scope": "force",
+            "shared": true,
+            "type": "max",
+            "value": 2
+          },
+          {"id": "78d0-f6be-36c4-eeb9", "field": "51b2-306e-1021-d207", "includeChildSelections": true, "scope": "parent", "shared": true, "type": "max", "value": 0},
+          {"id": "3b30-d616-848d-e6bc", "field": "forces", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "max", "value": 1}
+        ],
+        "modifiers": [
+          {
+            "field": "0f97-def7-24eb-2956",
+            "type": "increment",
+            "value": 1,
+            "repeats": [
+              {
+                "childId": "54c1-69ed-cf88-8ae0",
+                "childName": "Points limit",
+                "field": "51b2-306e-1021-d207",
+                "includeChildSelections": true,
+                "repeats": 1,
+                "roundUp": false,
+                "scope": "force",
+                "shared": true,
+                "value": 1000
+              }
+            ]
+          },
+          {
+            "field": "f595-14d3-3ed5-8394",
+            "type": "increment",
+            "value": 1,
+            "repeats": [
+              {
+                "childId": "54c1-69ed-cf88-8ae0",
+                "childName": "Points limit",
+                "field": "51b2-306e-1021-d207",
+                "includeChildSelections": true,
+                "repeats": 1,
+                "roundUp": false,
+                "scope": "force",
+                "shared": true,
+                "value": 1000
+              }
+            ]
+          },
+          {"affects": "self.entries.forces.group.recursive.564e-fbc6-5266-3ea4", "field": "hidden", "type": "set", "value": true},
+          {
+            "field": "78d0-f6be-36c4-eeb9",
+            "type": "increment",
+            "value": 1,
+            "repeats": [
+              {
+                "childId": "54c1-69ed-cf88-8ae0",
+                "childName": "Points limit",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "repeats": 1,
+                "roundUp": false,
+                "scope": "roster",
+                "shared": true,
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Allied Force",
+        "id": "48b6-2646-3e85-1198",
+        "hidden": false,
+        "readme": "THIS IS FOR ALLIED FORCES FOR MAIN FORCE ONLY",
+        "categoryLinks": [
+          {
+            "name": "Epic Hero",
+            "id": "bc77-2fa6-83a6-0e68",
+            "hidden": false,
+            "targetId": "4f3a-f0f7-6647-348d",
+            "constraints": [
+              {
+                "id": "c78f-b90d-e401-8b49",
+                "automatic": false,
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "c78f-b90d-e401-8b49",
+                "type": "increment",
+                "value": 1,
+                "repeats": [
+                  {
+                    "childId": "model",
+                    "childName": "model",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "scope": "4f3a-f0f7-6647-348d",
+                    "shared": true,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "HQ",
+            "id": "2e18-ee6a-c478-8087",
+            "hidden": false,
+            "targetId": "0923-1d5c-17e3-3598",
+            "constraints": [
+              {"id": "1849-4df6-66ee-a4d0", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "min", "value": 1},
+              {
+                "id": "950c-b972-d486-e9ea",
+                "automatic": false,
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "950c-b972-d486-e9ea",
+                "type": "increment",
+                "value": 1,
+                "repeats": [
+                  {
+                    "childId": "model",
+                    "childName": "model",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "scope": "0923-1d5c-17e3-3598",
+                    "shared": true,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "SUPPORT",
+            "id": "b641-597d-f472-4c02",
+            "hidden": false,
+            "targetId": "26d3-3828-6b9d-607e",
+            "constraints": [
+              {
+                "id": "6be6-bf3c-ab42-ea82",
+                "automatic": false,
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "6be6-bf3c-ab42-ea82",
+                "type": "increment",
+                "value": 1,
+                "repeats": [
+                  {
+                    "childId": "model",
+                    "childName": "model",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "scope": "26d3-3828-6b9d-607e",
+                    "shared": true,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "ELITES",
+            "id": "2953-488f-9862-ddae",
+            "hidden": false,
+            "targetId": "a71a-4e72-fc7b-8ed2",
+            "constraints": [
+              {
+                "id": "282d-649a-ae23-9185",
+                "automatic": false,
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "282d-649a-ae23-9185",
+                "type": "increment",
+                "value": 1,
+                "repeats": [
+                  {
+                    "childId": "model",
+                    "childName": "model",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "scope": "a71a-4e72-fc7b-8ed2",
+                    "shared": true,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "TROOPS",
+            "id": "2475-3a2c-ec54-fcd1",
+            "hidden": false,
+            "targetId": "5a42-7fa6-5d70-ced1",
+            "constraints": [
+              {
+                "id": "a01c-f015-e0c0-9c3c",
+                "automatic": false,
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "a01c-f015-e0c0-9c3c",
+                "type": "increment",
+                "value": 1,
+                "repeats": [
+                  {
+                    "childId": "model",
+                    "childName": "model",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "scope": "5a42-7fa6-5d70-ced1",
+                    "shared": true,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "DEDICATED TRANSPORT",
+            "id": "5e2a-9d49-37c2-38a2",
+            "hidden": false,
+            "targetId": "c35d-9055-7b44-ef3d",
+            "constraints": [
+              {
+                "id": "397c-3333-0015-eda3",
+                "automatic": false,
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "397c-3333-0015-eda3",
+                "type": "increment",
+                "value": 1,
+                "repeats": [
+                  {
+                    "childId": "model",
+                    "childName": "model",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "scope": "c35d-9055-7b44-ef3d",
+                    "shared": true,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "FAST ATTACKERS",
+            "id": "9fcc-9f64-ea6a-af11",
+            "hidden": false,
+            "targetId": "7cde-854a-a8e3-4280",
+            "constraints": [
+              {
+                "id": "a5a4-0b3a-d5d5-79bc",
+                "automatic": false,
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "a5a4-0b3a-d5d5-79bc",
+                "type": "increment",
+                "value": 1,
+                "repeats": [
+                  {
+                    "childId": "model",
+                    "childName": "model",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "scope": "7cde-854a-a8e3-4280",
+                    "shared": true,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "HEAVY SUPPORT",
+            "id": "8113-9319-c367-950c",
+            "hidden": false,
+            "targetId": "206d-ce5f-7228-edf5",
+            "constraints": [
+              {
+                "id": "2f04-56d8-0aa5-eab7",
+                "automatic": false,
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "2f04-56d8-0aa5-eab7",
+                "type": "increment",
+                "value": 1,
+                "repeats": [
+                  {
+                    "childId": "model",
+                    "childName": "model",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "scope": "206d-ce5f-7228-edf5",
+                    "shared": true,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "RETINUE",
+            "id": "35f1-ab91-8e2e-2642",
+            "hidden": false,
+            "targetId": "6726-d136-0e5d-75ba",
+            "constraints": [{"id": "1419-cd10-f499-4b9d", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 0}],
+            "modifiers": [
+              {
+                "field": "1419-cd10-f499-4b9d",
+                "type": "increment",
+                "value": 1,
+                "repeats": [
+                  {
+                    "childId": "8cce-9e9a-a752-1132",
+                    "childName": "Master of the Legion",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "scope": "force",
+                    "shared": true,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "constraints": [
+          {
+            "id": "aa9c-17bc-7d46-ad31",
+            "field": "51b2-306e-1021-d207",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "percentValue": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 25
+          },
+          {"id": "726b-aecc-b411-3a3b", "field": "82ae-1066-5107-6ae0", "includeChildSelections": true, "scope": "parent", "shared": true, "type": "max", "value": 1},
+          {
+            "id": "36cf-ef2b-19e4-ce0a",
+            "field": "f759-1bc4-cb3a-f0d2",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "message": "You cannot have more than {value} Enhancements in your army.",
+            "scope": "force",
+            "shared": true,
+            "type": "max",
+            "value": 2
+          },
+          {"id": "ee0e-4672-a028-a701", "field": "forces", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "max", "value": 1}
+        ],
+        "modifiers": [
+          {
+            "field": "726b-aecc-b411-3a3b",
+            "type": "increment",
+            "value": 1,
+            "repeats": [
+              {
+                "childId": "54c1-69ed-cf88-8ae0",
+                "childName": "Points limit",
+                "field": "51b2-306e-1021-d207",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "repeats": 1,
+                "roundUp": false,
+                "scope": "roster",
+                "shared": true,
+                "value": 4000
+              }
+            ]
+          },
+          {
+            "field": "36cf-ef2b-19e4-ce0a",
+            "type": "increment",
+            "value": 2,
+            "repeats": [
+              {
+                "childId": "54c1-69ed-cf88-8ae0",
+                "childName": "Points limit",
+                "field": "51b2-306e-1021-d207",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "repeats": 1,
+                "roundUp": false,
+                "scope": "roster",
+                "shared": true,
+                "value": 4000
+              }
+            ]
+          },
+          {"affects": "self.entries.forces.group.recursive.564e-fbc6-5266-3ea4", "field": "hidden", "type": "set", "value": true},
+          {
+            "field": "error",
+            "type": "add",
+            "value": "**MUST HAVE 1 MAIN FORCE**",
+            "conditions": [
+              {
+                "childId": "529f-c4e7-9a9f-0590",
+                "childName": "Main Force",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "ee0e-4672-a028-a701",
+            "type": "increment",
+            "value": 1,
+            "repeats": [
+              {
+                "childId": "529f-c4e7-9a9f-0590",
+                "childName": "Main Force",
+                "field": "51b2-306e-1021-d207",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "repeats": 1,
+                "roundUp": false,
+                "scope": "roster",
+                "shared": true,
+                "value": 2500
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "infoLinks": [{"name": "Strength of Wisdom", "id": "b2af-98ee-58ff-30af", "hidden": false, "targetId": "56a7-a486-77e6-01b3", "type": "rule"}],
+    "profileTypes": [
+      {"name": "Logos Lectora Commands", "id": "2fa3-1b6b-1ee7-d63b", "hidden": false, "characteristicTypes": [{"name": "Description", "id": "6b06-c359-1338-0be1"}]}
+    ],
+    "sharedSelectionEntries": [
+      {
+        "name": "Captin Titus",
+        "id": "20ae-e06c-024c-341b",
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "categoryLinks": [
+          {"name": "Epic Hero", "id": "772c-6869-0249-98d3", "hidden": false, "primary": true, "targetId": "4f3a-f0f7-6647-348d"},
+          {"name": "HQ", "id": "973a-61ae-188a-1587", "hidden": false, "primary": false, "targetId": "0923-1d5c-17e3-3598"},
+          {"name": "Character", "id": "3fd4-3f31-a272-767c", "hidden": false, "primary": false, "targetId": "9cfd-1c32-585f-7d5c"},
+          {"name": "Infantry", "id": "f30d-c677-dad2-1d4d", "hidden": false, "primary": false, "targetId": "cf47-a0d7-7207-29dc"},
+          {"name": "Explosives", "id": "1fce-d490-a4ec-e03f", "hidden": false, "primary": false, "targetId": "e33d-891d-33aa-e9bf"},
+          {"name": "Faction: Ultramarines", "id": "a9a1-ff61-dca1-df4b", "hidden": false, "primary": false, "targetId": "3dc6-d243-9d6c-34b5"},
+          {"name": "Captin Titus", "id": "5ba9-5991-cb93-c0eb", "hidden": false, "primary": false, "targetId": "efdf-e912-c4f2-f1a3"},
+          {"name": "Loyalist", "id": "a7e7-76eb-7ee3-1af9", "hidden": false, "primary": false, "targetId": "7503-7430-7183-7162"},
+          {"name": "Master of the Legion", "id": "b3eb-fed9-1be3-ac58", "hidden": false, "primary": false, "targetId": "8cce-9e9a-a752-1132"}
+        ],
+        "constraints": [{"id": "eb3b-e70f-169a-86fc", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "max", "value": 1}],
+        "costs": [
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 115},
+          {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+          {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+          {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+          {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+          {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+          {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+          {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0}
+        ],
+        "entryLinks": [
+          {
+            "name": "Warlord",
+            "id": "346e-170e-ce79-6c76",
+            "hidden": false,
+            "import": true,
+            "targetId": "5d38-e929-b805-882f",
+            "type": "selectionEntry",
+            "constraints": [{"id": "5e33-3e25-8886-b978", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "max", "value": 1}],
+            "entryLinks": [{"name": "Warlord", "id": "25a0-7cbb-8ab4-bf26", "hidden": false, "import": true, "targetId": "5d38-e929-b805-882f", "type": "selectionEntry"}],
+            "infoLinks": [
+              {"name": "Leader", "id": "32e9-68b1-3faa-3e7d", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
+              {"name": "Strength of Wisdom", "id": "340c-888f-9970-18fc", "hidden": false, "targetId": "56a7-a486-77e6-01b3", "type": "rule"}
+            ]
+          }
+        ],
+        "infoLinks": [
+          {"name": "Feel No Pain 5+", "id": "ff6a-12b6-6646-86cd", "hidden": false, "targetId": "5e10-6d62-2624-80a8", "type": "rule"},
+          {"name": "Leader", "id": "c439-5074-949a-27d9", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
+          {"name": "Strength of Wisdom", "id": "5f1c-fe4a-e936-a930", "hidden": false, "targetId": "56a7-a486-77e6-01b3", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Honour of Ultramar",
+            "id": "c03b-7107-f9bc-e6c1",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "n the fight phase, when this model is destroyed, if this unit has not been selected to fight this phase, roll one D6:\n- On a 2+, do not remove this model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), this model is removed from the battlefield.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Press the Attack",
+            "id": "b6c2-e5e1-e8da-e8c5",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "This unit’s melee attacks have:\n\n\n- [Sustained Hits 1: non-Monster/Vehicle].\n- Or: If the attack is effected by **Strength of wisdom** [Sustained Hits 1].",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Righteous Fury",
+            "id": "2b4e-46af-e65c-8c98",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "(Once per battle, per army)\nIn the Fight phase, you can use this ability. If you do, this unit’s melee attacks have +1 S, and when this unit has fought:\n- This model heals D3 wounds.\n- Or: If this model destroyed an enemy model this phase, this model heals 2D3 wounds",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Leader",
+            "id": "2060-6380-e011-ec0c",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [{"name": "Description", "$text": "This model can be attached to the following units: \n", "typeId": "9b8f-694b-e5e-b573"}]
+          },
+          {
+            "name": "Captin Titus",
+            "id": "1367-8b95-c570-86d7",
+            "hidden": false,
+            "typeId": "c547-1836-d8a-ff4f",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "M", "$text": "6\"", "typeId": "e703-ecb6-5ce7-aec1"},
+              {"name": "T", "$text": "5", "typeId": "d29d-cf75-fc2d-34a4"},
+              {"name": "Sv", "$text": "3+", "typeId": "450-a17e-9d5e-29da"},
+              {"name": "W", "$text": "6", "typeId": "750a-a2ec-90d3-21fe"},
+              {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
+              {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
+              {"name": "InSv", "$text": "4+", "typeId": "55a7-5b54-c60d-11dc"},
+              {"name": "Base", "$text": "40mm", "typeId": "nr-base-size"},
+              {"name": "Transport Space", "$text": "1", "typeId": "066b-99aa-fbd6-9a44"}
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapons",
+            "id": "4ee7-be71-fe86-3056",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Bolt Pistol and Varients",
+                "id": "7df8-fecb-3ba6-d9b4",
+                "hidden": false,
+                "import": true,
+                "targetId": "1b33-80a7-5b26-d74d",
+                "type": "selectionEntryGroup",
+                "constraints": [
+                  {"id": "b948-def7-87fe-b1d9", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "fce4-b939-87bd-c21c", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              },
+              {
+                "name": "Fury of Titus",
+                "id": "c885-a16f-c00f-7f1e",
+                "hidden": false,
+                "import": true,
+                "targetId": "399b-7b86-ee31-05c4",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "ad50-3418-7e45-448c", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "78e2-97b0-b00f-fa87", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              },
+              {
+                "name": "Ultramar's Scorn",
+                "id": "2b4a-671a-9e00-33dd",
+                "hidden": false,
+                "import": true,
+                "targetId": "d4c6-a822-b6b8-302b",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "2ad5-3e7e-4f95-0d1f", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "5cfa-e182-3999-c532", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Cato Sicarius",
+        "id": "df1e-3199-cb5f-309f",
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "categoryLinks": [
+          {"name": "Epic Hero", "id": "2a10-7a73-802b-7a9d", "hidden": false, "primary": true, "targetId": "4f3a-f0f7-6647-348d"},
+          {"name": "HQ", "id": "62ca-54cc-4537-4f62", "hidden": false, "primary": false, "targetId": "0923-1d5c-17e3-3598"},
+          {"name": "Character", "id": "5323-8e4a-0b34-edbf", "hidden": false, "primary": false, "targetId": "9cfd-1c32-585f-7d5c"},
+          {"name": "Infantry", "id": "5b02-3219-0264-07c2", "hidden": false, "primary": false, "targetId": "cf47-a0d7-7207-29dc"},
+          {"name": "Explosives", "id": "e453-0ed1-3d9e-b242", "hidden": false, "primary": false, "targetId": "e33d-891d-33aa-e9bf"},
+          {"name": "Faction: Ultramarines", "id": "64a3-b70e-92ab-e0be", "hidden": false, "primary": false, "targetId": "3dc6-d243-9d6c-34b5"},
+          {"name": "Cato Sicarius", "id": "e4d8-50c7-7841-daca", "hidden": false, "primary": false, "targetId": "f9f3-0b30-fbe6-e807"},
+          {"name": "Loyalist", "id": "ea55-3413-724a-8539", "hidden": false, "primary": false, "targetId": "7503-7430-7183-7162"},
+          {"name": "Master of the Legion", "id": "d694-5c92-0e99-63c0", "hidden": false, "primary": false, "targetId": "8cce-9e9a-a752-1132"}
+        ],
+        "constraints": [{"id": "6ce8-95b7-2a38-b9da", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "max", "value": 1}],
+        "costs": [
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 115},
+          {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+          {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+          {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+          {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+          {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+          {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+          {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0}
+        ],
+        "entryLinks": [{"name": "Warlord", "id": "7c26-e879-a4b1-3079", "hidden": false, "import": true, "targetId": "5d38-e929-b805-882f", "type": "selectionEntry"}],
+        "infoLinks": [{"name": "Strength of Wisdom", "id": "fa80-b2e8-2a6c-c058", "hidden": false, "targetId": "56a7-a486-77e6-01b3", "type": "rule"}],
+        "modifiers": [
+          {
+            "field": "add-info",
+            "type": "add",
+            "value": "3342-2180-9c5d-925f",
+            "conditions": [
+              {
+                "childId": "a1cd-f1c0-9bec-2c79",
+                "childName": "Marnius Calgar",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "add-info",
+            "type": "add",
+            "value": "b4dd-3e1f-41cb-218f",
+            "conditions": [
+              {
+                "childId": "a1cd-f1c0-9bec-2c79",
+                "childName": "Marnius Calgar",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "remove",
+            "value": "0923-1d5c-17e3-3598",
+            "conditions": [
+              {
+                "childId": "a1cd-f1c0-9bec-2c79",
+                "childName": "Marnius Calgar",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "26d3-3828-6b9d-607e",
+            "conditions": [
+              {
+                "childId": "a1cd-f1c0-9bec-2c79",
+                "childName": "Marnius Calgar",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "remove",
+            "value": "8cce-9e9a-a752-1132",
+            "conditions": [
+              {
+                "childId": "a1cd-f1c0-9bec-2c79",
+                "childName": "Marnius Calgar",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Captain of the Honour Guard",
+            "id": "6067-d1c2-4e4e-e009",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "If your army includes a **Marneus Calgar** unit, replace this unit’s Leader ability with the Support ability (this unit can still be attached to the same units).",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Honour or Death",
+            "id": "4adb-668b-6cc6-7103",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "When you target this unit with the **Heroic Intervention stratagem**, that use is -1 **command point**",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Support",
+            "id": "d9dc-f7e0-cd49-e925",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [{"name": "Description", "$text": "This model can be attached to the following units: \n\n", "typeId": "9b8f-694b-e5e-b573"}],
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Leader",
+                "conditions": [
+                  {
+                    "childId": "a1cd-f1c0-9bec-2c79",
+                    "childName": "Marnius Calgar",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Knight Champion of Macragge",
+            "id": "1418-9690-04f2-87c0",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "(Once per phase, per army)\nIn your **opponent’s Movement phase**, when an enemy unit ends a move within 8\" of this unit, if this unit is **unengaged**, this unit can make a normal move of up to 6\".",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Cato Sicarius",
+            "id": "83e1-dd30-042d-93a1",
+            "hidden": false,
+            "typeId": "c547-1836-d8a-ff4f",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "M", "$text": "6\"", "typeId": "e703-ecb6-5ce7-aec1"},
+              {"name": "T", "$text": "5", "typeId": "d29d-cf75-fc2d-34a4"},
+              {"name": "Sv", "$text": "2+", "typeId": "450-a17e-9d5e-29da"},
+              {"name": "W", "$text": "5", "typeId": "750a-a2ec-90d3-21fe"},
+              {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
+              {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
+              {"name": "InSv", "$text": "4+", "typeId": "55a7-5b54-c60d-11dc"},
+              {"name": "Base", "$text": "40mm", "typeId": "nr-base-size"},
+              {"name": "Transport Space", "$text": "1", "typeId": "066b-99aa-fbd6-9a44"}
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapons",
+            "id": "fe88-f069-14a5-4ed6",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Artisan Plasma Pistol",
+                "id": "6968-e8c2-52ef-c4b0",
+                "hidden": false,
+                "import": true,
+                "targetId": "e73c-6fbf-0d1e-72fe",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "8453-4337-0271-74c0", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "e70b-ab23-2114-93a4", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              },
+              {
+                "name": "Talassarian Tempest Blade",
+                "id": "5268-9ef5-ba38-4165",
+                "hidden": false,
+                "import": true,
+                "targetId": "b2f1-d7ca-bcfc-77f4",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "7417-4b77-57cd-9735", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "bd0a-bf16-36fd-f2a5", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Marnius Calgar",
+        "id": "59a2-a903-7340-a5df",
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "categoryLinks": [
+          {"name": "Epic Hero", "id": "90bd-484d-a3cf-6335", "hidden": false, "primary": true, "targetId": "4f3a-f0f7-6647-348d"},
+          {"name": "HQ", "id": "a725-2f5a-e0ca-a31c", "hidden": false, "primary": false, "targetId": "0923-1d5c-17e3-3598"},
+          {"name": "Character", "id": "d9c7-020d-f9dc-87fc", "hidden": false, "primary": false, "targetId": "9cfd-1c32-585f-7d5c"},
+          {"name": "Infantry", "id": "e928-1dd1-a600-12f1", "hidden": false, "primary": false, "targetId": "cf47-a0d7-7207-29dc"},
+          {"name": "Indomitus", "id": "e6ae-3216-985d-e496", "hidden": false, "primary": false, "targetId": "27a7-2212-2016-d8be"},
+          {"name": "Terminator", "id": "13b9-fb8d-46a2-284d", "hidden": false, "primary": false, "targetId": "edeb-3881-fbe3-ab92"},
+          {"name": "Faction: Ultramarines", "id": "869f-94cd-7461-74cf", "hidden": false, "primary": false, "targetId": "3dc6-d243-9d6c-34b5"},
+          {"name": "Marnius Calgar", "id": "482b-ba44-b7b6-669b", "hidden": false, "primary": false, "targetId": "a129-fb9e-317b-46da"},
+          {"name": "Loyalist", "id": "350a-436f-1a6e-e284", "hidden": false, "primary": false, "targetId": "7503-7430-7183-7162"},
+          {"name": "Master of the Legion", "id": "52eb-51c4-4e52-e085", "hidden": false, "primary": false, "targetId": "8cce-9e9a-a752-1132"}
+        ],
+        "constraints": [{"id": "4e22-287c-a199-34b1", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "max", "value": 1}],
+        "costs": [
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 150},
+          {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+          {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+          {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+          {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+          {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+          {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+          {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0}
+        ],
+        "entryLinks": [{"name": "Warlord", "id": "23b7-6d06-6edb-3adf", "hidden": false, "import": true, "targetId": "5d38-e929-b805-882f", "type": "selectionEntry"}],
+        "infoLinks": [
+          {"name": "Strength of Wisdom", "id": "d1e0-dc0a-fa03-3c58", "hidden": false, "targetId": "56a7-a486-77e6-01b3", "type": "rule"},
+          {"name": "Leader", "id": "ada5-f834-cea7-8ea4", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
+          {"name": "Deep Strike", "id": "6020-dbfd-2d88-13ee", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Marnius Calgar",
+            "id": "2fc7-4234-9ff8-5479",
+            "hidden": false,
+            "typeId": "c547-1836-d8a-ff4f",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "M", "$text": "6\"", "typeId": "e703-ecb6-5ce7-aec1"},
+              {"name": "T", "$text": "6", "typeId": "d29d-cf75-fc2d-34a4"},
+              {"name": "Sv", "$text": "2+", "typeId": "450-a17e-9d5e-29da"},
+              {"name": "W", "$text": "6", "typeId": "750a-a2ec-90d3-21fe"},
+              {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
+              {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
+              {"name": "InSv", "$text": "4+", "typeId": "55a7-5b54-c60d-11dc"},
+              {"name": "Base", "$text": "50mm", "typeId": "nr-base-size"},
+              {"name": "Transport Space", "$text": "2", "typeId": "066b-99aa-fbd6-9a44"}
+            ]
+          },
+          {
+            "name": "Codex Adept",
+            "id": "83ec-8f8f-af57-ba8d",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [{"name": "Description", "$text": "This unit always benefits from **Strength of Wisdom**", "typeId": "9b8f-694b-e5e-b573"}]
+          },
+          {
+            "name": "Master Tactician",
+            "id": "9d83-0d1f-8525-b70f",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "In your **movement phase**, you can select 1 visible **friendly Ultramarine** unit withing 9\" of this model. That unit always benefits from **strength of Wisdom** unitl the start of your next **movement phase**.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Thunderhawk Insertion",
+            "id": "e01c-db13-c47e-61f5",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "In the **Declare Battle Formations** step you can pick 1 **TROOP** unit in your army. Give it **Deep Strike**.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapons",
+            "id": "2583-2ec9-ea58-40b3",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Gauntlets of ultramar",
+                "id": "a35c-0bad-2aa3-a77f",
+                "hidden": false,
+                "import": true,
+                "targetId": "bd83-f67e-36e6-f09a",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "2573-7199-47f0-1521", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "a1cc-8777-3995-c066", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Chief Librarian Tigrius",
+        "id": "0d12-3fe1-9f7d-feee",
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "categoryLinks": [
+          {"name": "Epic Hero", "id": "4215-9878-f926-4b5a", "hidden": false, "primary": true, "targetId": "4f3a-f0f7-6647-348d"},
+          {"name": "HQ", "id": "50a8-a40c-c333-e14e", "hidden": false, "primary": false, "targetId": "0923-1d5c-17e3-3598"},
+          {"name": "Character", "id": "bcbc-dc2f-f39c-047d", "hidden": false, "primary": false, "targetId": "9cfd-1c32-585f-7d5c"},
+          {"name": "Infantry", "id": "7fd2-e9b4-de06-c0b4", "hidden": false, "primary": false, "targetId": "cf47-a0d7-7207-29dc"},
+          {"name": "Explosives", "id": "6a40-dff2-e182-4a3d", "hidden": false, "primary": false, "targetId": "e33d-891d-33aa-e9bf"},
+          {"name": "Psyker", "id": "2fa8-158b-23f2-445b", "hidden": false, "primary": false, "targetId": "13bf-2bee-3ae0-b414"},
+          {"name": "Faction: Ultramarines", "id": "f6ba-8953-6734-68b4", "hidden": false, "primary": false, "targetId": "3dc6-d243-9d6c-34b5"},
+          {"name": "Chief Librarian Tigrius", "id": "9c55-65e6-2113-b144", "hidden": false, "primary": false, "targetId": "7da3-5b5e-1ff0-e4d5"},
+          {"name": "Loyalist", "id": "8048-f81e-28c6-15ea", "hidden": false, "primary": false, "targetId": "7503-7430-7183-7162"},
+          {"name": "Master of the Legion", "id": "da36-58ce-b812-e6d3", "hidden": false, "primary": false, "targetId": "8cce-9e9a-a752-1132"}
+        ],
+        "constraints": [{"id": "6123-493a-e82a-3d56", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "max", "value": 1}],
+        "costs": [
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 115},
+          {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+          {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+          {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+          {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+          {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+          {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+          {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0}
+        ],
+        "entryLinks": [
+          {"name": "Warlord", "id": "0488-16ff-17a3-a8e3", "hidden": false, "import": true, "sortIndex": 1, "targetId": "5d38-e929-b805-882f", "type": "selectionEntry"},
+          {
+            "name": "Emperor's Wraith",
+            "id": "f30e-afec-0afc-a332",
+            "hidden": false,
+            "import": true,
+            "targetId": "de57-078d-1323-37a2",
+            "type": "selectionEntry",
+            "constraints": [
+              {"id": "49f8-572b-cdf3-5692", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "4258-ec03-fd3a-f192", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ]
+          }
+        ],
+        "infoLinks": [
+          {"name": "Exalted Librarian (Psyker Level 3)", "id": "89d5-027f-d5f7-0b7c", "hidden": false, "targetId": "d60c-c80d-2c57-6b27", "type": "profile"},
+          {"name": "Leader", "id": "0be5-2cd0-856d-f5c6", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
+          {"name": "Strength of Wisdom", "id": "cc20-d490-05dd-11d7", "hidden": false, "targetId": "56a7-a486-77e6-01b3", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Hood of Hellfire",
+            "id": "aa8c-64fc-5272-e09e",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [{"name": "Description", "$text": "This unit has **[Feel No Pain 4+]** against **psychic attacks** and **mortal wounds**.", "typeId": "9b8f-694b-e5e-b573"}]
+          },
+          {
+            "name": "Leader",
+            "id": "618c-af29-a8c5-62a9",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [{"name": "Description", "$text": "This model can be attached to the following units:", "typeId": "9b8f-694b-e5e-b573"}]
+          },
+          {
+            "name": "Chief Librarian Tigurius",
+            "id": "0204-0082-8075-5b6a",
+            "hidden": false,
+            "typeId": "c547-1836-d8a-ff4f",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "M", "$text": "6\"", "typeId": "e703-ecb6-5ce7-aec1"},
+              {"name": "T", "$text": "5", "typeId": "d29d-cf75-fc2d-34a4"},
+              {"name": "Sv", "$text": "3+", "typeId": "450-a17e-9d5e-29da"},
+              {"name": "W", "$text": "5", "typeId": "750a-a2ec-90d3-21fe"},
+              {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
+              {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
+              {"name": "InSv", "$text": "4+", "typeId": "55a7-5b54-c60d-11dc"},
+              {"name": "Base", "$text": "40mm", "typeId": "nr-base-size"},
+              {"name": "Transport Space", "$text": "1", "typeId": "066b-99aa-fbd6-9a44"}
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapons",
+            "id": "6da2-3164-6523-c591",
+            "hidden": false,
+            "sortIndex": 2,
+            "entryLinks": [
+              {
+                "name": "Bolt Pistol and Varients",
+                "id": "a90e-eda7-7f62-485e",
+                "hidden": false,
+                "import": true,
+                "targetId": "1b33-80a7-5b26-d74d",
+                "type": "selectionEntryGroup",
+                "constraints": [
+                  {"id": "ea27-da0c-652f-ed87", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "5a6c-ffc1-7077-8a38", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              },
+              {
+                "name": "Rod of Tigarius",
+                "id": "5127-abb6-2039-90d9",
+                "hidden": false,
+                "import": true,
+                "targetId": "1ba2-37c6-82b2-f7c4",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "e24c-8ca4-0d7a-3869", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "a4cb-3bc9-da86-0576", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
   }
 }

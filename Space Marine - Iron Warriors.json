@@ -21,29 +21,13 @@
       {"name": "Heldrake", "id": "bbab-64a8-3a2b-5bdc", "hidden": false},
       {"name": "Maulerfiend", "id": "6eb7-6f7c-d928-3f26", "hidden": false},
       {"name": "Venomcrawler", "id": "b297-6663-f45c-1b6d", "hidden": false},
-      {"name": "Custom", "id": "1908-08d4-51d8-9f20", "hidden": false}
+      {"name": "Custom", "id": "1908-08d4-51d8-9f20", "hidden": false},
+      {"name": "Debaser", "id": "c33b-621d-7d01-a963", "hidden": false}
     ],
     "entryLinks": [
-      {
-        "name": "Legion Cataphractii Centurion",
-        "id": "d80b-8fd7-0003-a557",
-        "hidden": false,
-        "import": true,
-        "targetId": "e9e8-ad7f-d6d1-9f74",
-        "type": "selectionEntry"
-      },
       {"name": "Detachment", "id": "4868-e903-2925-19e5", "hidden": false, "import": true, "targetId": "9ada-e8da-ee88-f334", "type": "selectionEntry"},
       {"name": "Legion Rule", "id": "1800-aef6-3be4-8859", "hidden": false, "import": true, "targetId": "b4a3-1392-2dd1-18af", "type": "selectionEntry"},
       {"name": "Loyalty", "id": "29a8-f38c-4e6e-5f15", "hidden": false, "import": true, "targetId": "d2f3-bec0-ce39-a6fe", "type": "selectionEntry"},
-      {
-        "name": "Legion Terminator Cataphractii Squad",
-        "id": "c4c8-b5b7-fbe8-1609",
-        "hidden": false,
-        "import": true,
-        "targetId": "fafc-4fde-8ab5-6a14",
-        "type": "selectionEntry",
-        "modifiers": [{"affects": "self.entries", "field": "category", "scope": "parent", "type": "add", "value": "adc0-9d98-1048-380f"}]
-      },
       {
         "name": "Kravek Morne",
         "id": "c112-2356-3a5f-b6e2",
@@ -63,14 +47,6 @@
         "type": "selectionEntry"
       },
       {
-        "name": "Legion Cataphractii Command Squad",
-        "id": "a080-4369-20e3-e97b",
-        "hidden": false,
-        "import": true,
-        "targetId": "4613-c06d-eba3-d8ad",
-        "type": "selectionEntry"
-      },
-      {
         "name": "The 1st Defiler",
         "id": "851d-587b-8aa4-501a",
         "hidden": false,
@@ -79,20 +55,918 @@
         "targetId": "a706-2b51-dceb-903c",
         "type": "selectionEntry"
       },
-      {"name": "Defiler", "id": "019e-4bb6-1931-e766", "hidden": false, "import": true, "targetId": "3373-5e5e-b43f-ecf7", "type": "selectionEntry"},
+      {"name": "Defiler", "id": "019e-4bb6-1931-e766", "hidden": false, "import": true, "sortIndex": 2, "targetId": "3373-5e5e-b43f-ecf7", "type": "selectionEntry"},
       {
-        "name": "Legion Tactical Squad",
-        "id": "1367-4eb2-4caa-398e",
+        "name": "Forgefiend",
+        "id": "22fe-9b6b-bb22-d667",
         "hidden": false,
         "import": true,
-        "targetId": "4e82-b9c9-3689-9036",
-        "type": "selectionEntry",
-        "modifiers": [{"affects": "self.entries", "field": "category", "scope": "parent", "type": "add", "value": "adc0-9d98-1048-380f"}]
+        "sortIndex": 2,
+        "targetId": "e200-e7c2-e087-d830",
+        "type": "selectionEntry"
       },
-      {"name": "Forgefiend", "id": "22fe-9b6b-bb22-d667", "hidden": false, "import": true, "targetId": "e200-e7c2-e087-d830", "type": "selectionEntry"},
-      {"name": "Heldrake", "id": "170b-8885-71f7-1e45", "hidden": false, "import": true, "targetId": "32fe-8fb1-9c95-b543", "type": "selectionEntry"},
-      {"name": "Maulerfiend", "id": "2cc4-7ab9-6aa2-6783", "hidden": false, "import": true, "targetId": "13b7-fc64-3fb9-a7f5", "type": "selectionEntry"},
-      {"name": "Venomcrawler", "id": "0eb2-3f19-a3f0-855e", "hidden": false, "import": true, "targetId": "5ad3-c13d-f358-3762", "type": "selectionEntry"}
+      {"name": "Heldrake", "id": "170b-8885-71f7-1e45", "hidden": false, "import": true, "sortIndex": 2, "targetId": "32fe-8fb1-9c95-b543", "type": "selectionEntry"},
+      {
+        "name": "Maulerfiend",
+        "id": "2cc4-7ab9-6aa2-6783",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 2,
+        "targetId": "13b7-fc64-3fb9-a7f5",
+        "type": "selectionEntry"
+      },
+      {
+        "name": "Venomcrawler",
+        "id": "0eb2-3f19-a3f0-855e",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 2,
+        "targetId": "5ad3-c13d-f358-3762",
+        "type": "selectionEntry"
+      },
+      {"name": "Debaser", "id": "d3fd-6204-840d-d999", "hidden": false, "import": true, "sortIndex": 3, "targetId": "4c6c-c52a-adba-664f", "type": "selectionEntry"}
+    ],
+    "forceEntries": [
+      {
+        "name": "Main Force",
+        "id": "543f-ee32-bfba-a7ef",
+        "hidden": false,
+        "readme": "USE THIS TO BUILD YOUR HH 40K ARMIES OR ALLIED FORCES",
+        "sortIndex": 1,
+        "categoryLinks": [
+          {"name": "Configuration", "id": "eee4-2cd9-ce08-54be", "hidden": false, "primary": false, "targetId": "4ac9-fd30-1e3d-b249"},
+          {"name": "PRIMARCH", "id": "cf76-d33e-fac5-0ec9", "hidden": false, "targetId": "8a4a-6f8f-bf5e-3b2a"},
+          {
+            "name": "Epic Hero",
+            "id": "af2f-78c6-1a82-61cb",
+            "hidden": false,
+            "targetId": "4f3a-f0f7-6647-348d",
+            "constraints": [
+              {
+                "id": "6c3c-4bfa-b71b-e64a",
+                "automatic": false,
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "6c3c-4bfa-b71b-e64a",
+                "type": "increment",
+                "value": 1,
+                "repeats": [
+                  {
+                    "childId": "model",
+                    "childName": "model",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "scope": "4f3a-f0f7-6647-348d",
+                    "shared": true,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "HQ",
+            "id": "764e-e73f-62e8-31cc",
+            "hidden": false,
+            "targetId": "0923-1d5c-17e3-3598",
+            "constraints": [
+              {"id": "35ff-7b14-eac8-eca7", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "min", "value": 1},
+              {
+                "id": "2c54-a6ae-a6b7-d297",
+                "automatic": false,
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "2c54-a6ae-a6b7-d297",
+                "type": "increment",
+                "value": 1,
+                "repeats": [
+                  {
+                    "childId": "model",
+                    "childName": "model",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "scope": "0923-1d5c-17e3-3598",
+                    "shared": true,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "SUPPORT",
+            "id": "04a8-93fc-0750-29b5",
+            "hidden": false,
+            "targetId": "26d3-3828-6b9d-607e",
+            "constraints": [
+              {
+                "id": "ebc5-77ec-24d4-80e8",
+                "automatic": false,
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "ebc5-77ec-24d4-80e8",
+                "type": "increment",
+                "value": 1,
+                "repeats": [
+                  {
+                    "childId": "model",
+                    "childName": "model",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "scope": "26d3-3828-6b9d-607e",
+                    "shared": true,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "ELITES",
+            "id": "ec5a-82b2-0c51-1a27",
+            "hidden": false,
+            "targetId": "a71a-4e72-fc7b-8ed2",
+            "constraints": [
+              {
+                "id": "7038-628a-f9a7-0466",
+                "automatic": false,
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "7038-628a-f9a7-0466",
+                "type": "increment",
+                "value": 1,
+                "repeats": [
+                  {
+                    "childId": "model",
+                    "childName": "model",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "scope": "a71a-4e72-fc7b-8ed2",
+                    "shared": true,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "TROOPS",
+            "id": "8a69-1ac9-db3b-3482",
+            "hidden": false,
+            "targetId": "5a42-7fa6-5d70-ced1",
+            "constraints": [
+              {
+                "id": "92b0-ee93-8aef-4e75",
+                "automatic": false,
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "92b0-ee93-8aef-4e75",
+                "type": "increment",
+                "value": 1,
+                "repeats": [
+                  {
+                    "childId": "model",
+                    "childName": "model",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "scope": "5a42-7fa6-5d70-ced1",
+                    "shared": true,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "DEDICATED TRANSPORT",
+            "id": "65a3-a59f-e07b-eb84",
+            "hidden": false,
+            "targetId": "c35d-9055-7b44-ef3d",
+            "constraints": [
+              {
+                "id": "641b-d650-e115-bd1c",
+                "automatic": false,
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "641b-d650-e115-bd1c",
+                "type": "increment",
+                "value": 1,
+                "repeats": [
+                  {
+                    "childId": "model",
+                    "childName": "model",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "scope": "c35d-9055-7b44-ef3d",
+                    "shared": true,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "FAST ATTACKERS",
+            "id": "67bc-7756-9d9c-b195",
+            "hidden": false,
+            "targetId": "7cde-854a-a8e3-4280",
+            "constraints": [
+              {
+                "id": "b9ad-3b89-8df9-1e53",
+                "automatic": false,
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "b9ad-3b89-8df9-1e53",
+                "type": "increment",
+                "value": 1,
+                "repeats": [
+                  {
+                    "childId": "model",
+                    "childName": "model",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "scope": "7cde-854a-a8e3-4280",
+                    "shared": true,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "HEAVY SUPPORT",
+            "id": "d7e0-c5b2-6f62-ee2d",
+            "hidden": false,
+            "targetId": "206d-ce5f-7228-edf5",
+            "constraints": [
+              {
+                "id": "4c5a-9eef-1aff-be20",
+                "automatic": false,
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "4c5a-9eef-1aff-be20",
+                "type": "increment",
+                "value": 1,
+                "repeats": [
+                  {
+                    "childId": "model",
+                    "childName": "model",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "scope": "206d-ce5f-7228-edf5",
+                    "shared": true,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "LORDS OF WAR",
+            "id": "6dcc-824d-cef7-172e",
+            "hidden": false,
+            "targetId": "64a3-7b86-0262-5cb0",
+            "constraints": [
+              {
+                "id": "cbcb-7c1b-53ac-c1d9",
+                "automatic": false,
+                "field": "51b2-306e-1021-d207",
+                "includeChildSelections": true,
+                "percentValue": true,
+                "scope": "force",
+                "shared": true,
+                "type": "max",
+                "value": 25
+              }
+            ]
+          },
+          {
+            "name": "RETINUE",
+            "id": "cebd-7d90-0256-e371",
+            "hidden": false,
+            "targetId": "6726-d136-0e5d-75ba",
+            "constraints": [{"id": "8079-741f-fd2e-fa03", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 0}],
+            "modifiers": [
+              {
+                "field": "8079-741f-fd2e-fa03",
+                "type": "increment",
+                "value": 1,
+                "repeats": [
+                  {
+                    "childId": "8cce-9e9a-a752-1132",
+                    "childName": "Master of the Legion",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "scope": "force",
+                    "shared": true,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "constraints": [
+          {"id": "33c2-aa02-a5b9-2b3e", "field": "82ae-1066-5107-6ae0", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 2},
+          {
+            "id": "2d29-8566-c1d1-3946",
+            "field": "f759-1bc4-cb3a-f0d2",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "message": "You cannot have more than {value} Enhancements in your army.",
+            "scope": "force",
+            "shared": true,
+            "type": "max",
+            "value": 2
+          },
+          {"id": "04cb-7621-2e71-90c6", "field": "51b2-306e-1021-d207", "includeChildSelections": true, "scope": "parent", "shared": true, "type": "max", "value": 0},
+          {"id": "5764-1154-e603-e6dc", "field": "forces", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "max", "value": 1}
+        ],
+        "modifiers": [
+          {
+            "field": "33c2-aa02-a5b9-2b3e",
+            "type": "increment",
+            "value": 1,
+            "repeats": [
+              {
+                "childId": "54c1-69ed-cf88-8ae0",
+                "childName": "Points limit",
+                "field": "51b2-306e-1021-d207",
+                "includeChildSelections": true,
+                "repeats": 1,
+                "roundUp": false,
+                "scope": "force",
+                "shared": true,
+                "value": 1000
+              }
+            ]
+          },
+          {
+            "field": "2d29-8566-c1d1-3946",
+            "type": "increment",
+            "value": 1,
+            "repeats": [
+              {
+                "childId": "54c1-69ed-cf88-8ae0",
+                "childName": "Points limit",
+                "field": "51b2-306e-1021-d207",
+                "includeChildSelections": true,
+                "repeats": 1,
+                "roundUp": false,
+                "scope": "force",
+                "shared": true,
+                "value": 1000
+              }
+            ]
+          },
+          {"affects": "self.entries.forces.group.recursive.564e-fbc6-5266-3ea4", "field": "hidden", "type": "set", "value": true},
+          {
+            "field": "04cb-7621-2e71-90c6",
+            "type": "increment",
+            "value": 1,
+            "repeats": [
+              {
+                "childId": "54c1-69ed-cf88-8ae0",
+                "childName": "Points limit",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "repeats": 1,
+                "roundUp": false,
+                "scope": "roster",
+                "shared": true,
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Allied Force",
+        "id": "fcea-6b09-2185-4caa",
+        "hidden": false,
+        "readme": "THIS IS FOR ALLIED FORCES FOR MAIN FORCE ONLY",
+        "categoryLinks": [
+          {
+            "name": "Epic Hero",
+            "id": "a07f-e341-66ec-fcd6",
+            "hidden": false,
+            "targetId": "4f3a-f0f7-6647-348d",
+            "constraints": [
+              {
+                "id": "9127-d35c-cca3-0441",
+                "automatic": false,
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "9127-d35c-cca3-0441",
+                "type": "increment",
+                "value": 1,
+                "repeats": [
+                  {
+                    "childId": "model",
+                    "childName": "model",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "scope": "4f3a-f0f7-6647-348d",
+                    "shared": true,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "HQ",
+            "id": "29ae-edd2-c7f4-dfac",
+            "hidden": false,
+            "targetId": "0923-1d5c-17e3-3598",
+            "constraints": [
+              {"id": "e590-fe97-8e69-cb2a", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "min", "value": 1},
+              {
+                "id": "7051-226b-8cdb-6f46",
+                "automatic": false,
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "7051-226b-8cdb-6f46",
+                "type": "increment",
+                "value": 1,
+                "repeats": [
+                  {
+                    "childId": "model",
+                    "childName": "model",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "scope": "0923-1d5c-17e3-3598",
+                    "shared": true,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "SUPPORT",
+            "id": "839e-b645-9fb8-096d",
+            "hidden": false,
+            "targetId": "26d3-3828-6b9d-607e",
+            "constraints": [
+              {
+                "id": "96e0-0aa5-0421-b680",
+                "automatic": false,
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "96e0-0aa5-0421-b680",
+                "type": "increment",
+                "value": 1,
+                "repeats": [
+                  {
+                    "childId": "model",
+                    "childName": "model",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "scope": "26d3-3828-6b9d-607e",
+                    "shared": true,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "ELITES",
+            "id": "4331-b239-7a4a-8abc",
+            "hidden": false,
+            "targetId": "a71a-4e72-fc7b-8ed2",
+            "constraints": [
+              {
+                "id": "7b23-bc43-d8af-5b0e",
+                "automatic": false,
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "7b23-bc43-d8af-5b0e",
+                "type": "increment",
+                "value": 1,
+                "repeats": [
+                  {
+                    "childId": "model",
+                    "childName": "model",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "scope": "a71a-4e72-fc7b-8ed2",
+                    "shared": true,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "TROOPS",
+            "id": "bea8-1401-8272-332e",
+            "hidden": false,
+            "targetId": "5a42-7fa6-5d70-ced1",
+            "constraints": [
+              {
+                "id": "d79c-b111-6768-750c",
+                "automatic": false,
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "d79c-b111-6768-750c",
+                "type": "increment",
+                "value": 1,
+                "repeats": [
+                  {
+                    "childId": "model",
+                    "childName": "model",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "scope": "5a42-7fa6-5d70-ced1",
+                    "shared": true,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "DEDICATED TRANSPORT",
+            "id": "cd62-dd9b-1f66-454d",
+            "hidden": false,
+            "targetId": "c35d-9055-7b44-ef3d",
+            "constraints": [
+              {
+                "id": "b34c-30b2-0dc3-7469",
+                "automatic": false,
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "b34c-30b2-0dc3-7469",
+                "type": "increment",
+                "value": 1,
+                "repeats": [
+                  {
+                    "childId": "model",
+                    "childName": "model",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "scope": "c35d-9055-7b44-ef3d",
+                    "shared": true,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "FAST ATTACKERS",
+            "id": "bce8-ddc3-9f4d-ba34",
+            "hidden": false,
+            "targetId": "7cde-854a-a8e3-4280",
+            "constraints": [
+              {
+                "id": "cbb2-dba8-1296-bddd",
+                "automatic": false,
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "cbb2-dba8-1296-bddd",
+                "type": "increment",
+                "value": 1,
+                "repeats": [
+                  {
+                    "childId": "model",
+                    "childName": "model",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "scope": "7cde-854a-a8e3-4280",
+                    "shared": true,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "HEAVY SUPPORT",
+            "id": "c57a-8b29-7e6c-2988",
+            "hidden": false,
+            "targetId": "206d-ce5f-7228-edf5",
+            "constraints": [
+              {
+                "id": "0107-b9fc-f490-0468",
+                "automatic": false,
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "0107-b9fc-f490-0468",
+                "type": "increment",
+                "value": 1,
+                "repeats": [
+                  {
+                    "childId": "model",
+                    "childName": "model",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "scope": "206d-ce5f-7228-edf5",
+                    "shared": true,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "RETINUE",
+            "id": "2d96-da65-bf86-0365",
+            "hidden": false,
+            "targetId": "6726-d136-0e5d-75ba",
+            "constraints": [{"id": "694c-4f35-2707-1192", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 0}],
+            "modifiers": [
+              {
+                "field": "694c-4f35-2707-1192",
+                "type": "increment",
+                "value": 1,
+                "repeats": [
+                  {
+                    "childId": "8cce-9e9a-a752-1132",
+                    "childName": "Master of the Legion",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "scope": "force",
+                    "shared": true,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "constraints": [
+          {
+            "id": "fb7b-852b-cb62-e01d",
+            "field": "51b2-306e-1021-d207",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "percentValue": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 25
+          },
+          {"id": "7bc1-96af-27aa-3c8d", "field": "82ae-1066-5107-6ae0", "includeChildSelections": true, "scope": "parent", "shared": true, "type": "max", "value": 1},
+          {
+            "id": "2bf4-f826-2678-060f",
+            "field": "f759-1bc4-cb3a-f0d2",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "message": "You cannot have more than {value} Enhancements in your army.",
+            "scope": "force",
+            "shared": true,
+            "type": "max",
+            "value": 2
+          },
+          {"id": "ee5c-30da-e3ff-6e44", "field": "forces", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "max", "value": 1}
+        ],
+        "modifiers": [
+          {
+            "field": "7bc1-96af-27aa-3c8d",
+            "type": "increment",
+            "value": 1,
+            "repeats": [
+              {
+                "childId": "54c1-69ed-cf88-8ae0",
+                "childName": "Points limit",
+                "field": "51b2-306e-1021-d207",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "repeats": 1,
+                "roundUp": false,
+                "scope": "roster",
+                "shared": true,
+                "value": 4000
+              }
+            ]
+          },
+          {
+            "field": "2bf4-f826-2678-060f",
+            "type": "increment",
+            "value": 2,
+            "repeats": [
+              {
+                "childId": "54c1-69ed-cf88-8ae0",
+                "childName": "Points limit",
+                "field": "51b2-306e-1021-d207",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "repeats": 1,
+                "roundUp": false,
+                "scope": "roster",
+                "shared": true,
+                "value": 4000
+              }
+            ]
+          },
+          {"affects": "self.entries.forces.group.recursive.564e-fbc6-5266-3ea4", "field": "hidden", "type": "set", "value": true},
+          {
+            "field": "error",
+            "type": "add",
+            "value": "**MUST HAVE 1 MAIN FORCE**",
+            "conditions": [
+              {
+                "childId": "543f-ee32-bfba-a7ef",
+                "childName": "Main Force",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "ee5c-30da-e3ff-6e44",
+            "type": "increment",
+            "value": 1,
+            "repeats": [
+              {
+                "childId": "543f-ee32-bfba-a7ef",
+                "childName": "Main Force",
+                "field": "51b2-306e-1021-d207",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "repeats": 1,
+                "roundUp": false,
+                "scope": "roster",
+                "shared": true,
+                "value": 2500
+              }
+            ]
+          }
+        ]
+      }
     ],
     "sharedAssociations": [
       {
@@ -1558,7 +2432,7 @@
                     "type": "selectionEntry",
                     "constraints": [{"id": "62af-c90f-f1c5-4de1", "field": "selections", "includeChildSelections": true, "scope": "model-self", "shared": true, "type": "max", "value": 1}]
                   },
-                  {"name": "Hevay Reaper Autocannon", "id": "a087-bbce-47b8-4975", "hidden": false, "import": true, "targetId": "abea-12e3-0ae3-a1f1", "type": "selectionEntry"},
+                  {"name": "Heavy Reaper Autocannon", "id": "a087-bbce-47b8-4975", "hidden": false, "import": true, "targetId": "abea-12e3-0ae3-a1f1", "type": "selectionEntry"},
                   {
                     "name": "Heavy Flamer and Varients",
                     "id": "c109-dec5-db74-c9c9",
@@ -1589,7 +2463,7 @@
                     "constraints": [{"id": "1e03-20ce-4b8a-0431", "field": "selections", "includeChildSelections": true, "scope": "model-self", "shared": true, "type": "max", "value": 1}]
                   },
                   {"name": "Lascannon", "id": "ede9-7a29-c1ae-0d38", "hidden": false, "import": true, "targetId": "ad97-bfb9-744d-b8c3", "type": "selectionEntry"},
-                  {"name": "Hevay Reaper Autocannon", "id": "bace-ccb7-ab7b-e184", "hidden": false, "import": true, "targetId": "abea-12e3-0ae3-a1f1", "type": "selectionEntry"},
+                  {"name": "Heavy Reaper Autocannon", "id": "bace-ccb7-ab7b-e184", "hidden": false, "import": true, "targetId": "abea-12e3-0ae3-a1f1", "type": "selectionEntry"},
                   {"name": "Heavy Missile Launcher", "id": "82a1-4191-c71c-bb02", "hidden": false, "import": true, "targetId": "5c3a-efb6-ed62-153e", "type": "selectionEntry"}
                 ]
               }
@@ -2339,6 +3213,223 @@
                           {"id": "aff4-8cb5-3e7d-1507", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 2}
                         ]
                       }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Debaser",
+        "id": "4c6c-c52a-adba-664f",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "categoryLinks": [
+          {"name": "HEAVY SUPPORT", "id": "3b0e-cfa3-58b4-7c3a", "hidden": false, "primary": true, "targetId": "206d-ce5f-7228-edf5"},
+          {"name": "Vehicle", "id": "8300-7871-cb0b-6710", "hidden": false, "primary": false, "targetId": "dbd4-63-af05-998"},
+          {"name": "Walker", "id": "58a2-3045-6090-40e8", "hidden": false, "primary": false, "targetId": "6dda-e157-334d-e93a"},
+          {"name": "Daemon", "id": "767a-850f-f9ac-c069", "hidden": false, "primary": false, "targetId": "9c0e-7e25-4580-e439"},
+          {"name": "Faction: Emperor's Children", "id": "99c6-d5da-7fb0-4141", "hidden": false, "primary": false, "targetId": "dbe9-1730-a459-534c"},
+          {"name": "Traitor", "id": "8343-56ea-c313-5395", "hidden": false, "primary": false, "targetId": "4e5d-0bdd-3db1-ddf0"},
+          {"name": "Debaser", "id": "121e-bf8a-36de-c7fe", "hidden": false, "primary": false, "targetId": "c33b-621d-7d01-a963"}
+        ],
+        "constraints": [
+          {
+            "id": "aabf-0eda-3c7a-659a",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "percentValue": false,
+            "scope": "force",
+            "shared": true,
+            "type": "max",
+            "value": 3
+          }
+        ],
+        "costs": [
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 300},
+          {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+          {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+          {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+          {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+          {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+          {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+          {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0}
+        ],
+        "infoLinks": [
+          {
+            "name": "Deadly Demise",
+            "id": "a897-d533-e5a5-7d8e",
+            "hidden": false,
+            "targetId": "b68a-5ded-65ac-98c",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "append", "value": "D6"}]
+          },
+          {"name": "Flawless Execution", "id": "28e0-ed80-7e1e-d72f", "hidden": false, "targetId": "e1e6-46d7-d26b-d04c", "type": "rule"}
+        ],
+        "modifierGroups": [
+          {
+            "comment": "The 1st Defiler Ability",
+            "type": "and",
+            "conditions": [
+              {
+                "childId": "cd95-93b3-b8a2-8ccc",
+                "childName": "Master of Deamonic Arsenal",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {"affects": "self.entries.recursive.profiles.Ranged Weapons", "field": "94d-8a98-cf90-183e", "type": "decrement", "value": 1},
+              {"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "95d1-95f-45b4-11d6", "type": "decrement", "value": 1},
+              {"affects": "self.entries.recursive.profiles.Ranged Weapons", "field": "94d-8a98-cf90-183e", "type": "floor", "value": "2"},
+              {"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "95d1-95f-45b4-11d6", "type": "floor", "value": "2"}
+            ]
+          }
+        ],
+        "modifiers": [
+          {"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "95d1-95f-45b4-11d6", "type": "increment", "value": 1},
+          {"affects": "self.entries.recursive.profiles.Ranged Weapons", "field": "94d-8a98-cf90-183e", "type": "increment", "value": 1},
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "cd95-93b3-b8a2-8ccc",
+                "childName": "Master of Deamonic Arsenal",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Debaser",
+            "id": "8582-dc69-93a1-3aa6",
+            "hidden": false,
+            "typeId": "c547-1836-d8a-ff4f",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "M", "$text": "12\"", "typeId": "e703-ecb6-5ce7-aec1"},
+              {"name": "T", "$text": "11", "typeId": "d29d-cf75-fc2d-34a4"},
+              {"name": "Sv", "$text": "3+", "typeId": "450-a17e-9d5e-29da"},
+              {"name": "W", "$text": "18", "typeId": "750a-a2ec-90d3-21fe"},
+              {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
+              {"name": "OC", "$text": "5", "typeId": "bef7-942a-1a23-59f8"},
+              {"name": "InSv", "$text": "5+", "typeId": "55a7-5b54-c60d-11dc"},
+              {"name": "Base", "$text": "160mm", "typeId": "nr-base-size"},
+              {"name": "Transport Space", "$text": "-", "typeId": "066b-99aa-fbd6-9a44"}
+            ]
+          },
+          {
+            "name": "Scuttling Walker",
+            "id": "3631-3b92-5b1e-5a4d",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Each time this unit makes a Normal, Advance or Fall Back move, it can move through models (excluding ^^**Titanic**^^ models) and terrain features. When doing so, it can move within Engagement Range of enemy models, but cannot end that move within Engagement Range of them, and any Desperate Escape test is automatically passed.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Revel in Desecration",
+            "id": "d34d-7997-75c7-3f60",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Each time this model makes an attack that targets an enemy unit that is not below Half-strength, add 1 to the Hit roll.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapons",
+            "id": "b482-e76d-1caa-05ab",
+            "defaultSelectionEntryId": "none",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Shearing Claws",
+                "id": "e141-9b9a-4a4e-ca55",
+                "hidden": false,
+                "import": true,
+                "targetId": "7d58-5185-463c-33d1",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "9eb6-d841-e359-4405", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "d4a4-6ec8-544b-816b", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              },
+              {
+                "name": "Ultrasonic Disruptors",
+                "id": "2f8a-eab4-2187-ac0a",
+                "hidden": false,
+                "import": true,
+                "targetId": "3f36-7c7f-1227-17c9",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "6772-a860-19a0-630c", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "1dd1-d2ec-be32-d732", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              },
+              {
+                "name": "Death Wailer",
+                "id": "e4fc-81e6-7932-e48f",
+                "hidden": false,
+                "import": true,
+                "targetId": "9f98-bbfb-8e4c-b652",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "89b6-6414-238d-e400", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "9376-8ffe-1a5d-4388", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "2 Blastmasters",
+                "id": "205d-7870-43b4-3eba",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "b743-42da-a9f2-64ad", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "0dc8-3b7f-f2d5-7fd5", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "entryLinks": [
+                  {
+                    "name": "Blastmaster",
+                    "id": "c67d-3e6a-96ba-2c91",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "12d7-e20d-ad08-cbdf",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {"id": "b259-1c15-f3ad-9fa8", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2},
+                      {"id": "7956-8600-4aa3-75c8", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 2}
                     ]
                   }
                 ]

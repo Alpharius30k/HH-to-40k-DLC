@@ -43,7 +43,7 @@
               {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
               {"name": "D", "$text": "3", "typeId": "a354-c1c8-a745-f9e3"},
               {"name": "Keywords", "$text": "Close-Quarters, Lethal Hits", "typeId": "7f1b-8591-2fcf-d01c"},
-              {"name": "Weapon Type", "$text": "Pistol", "typeId": "d9da-56f2-8362-c7d8"}
+              {"name": "Weapon Type", "$text": "Las, Unquie", "typeId": "d9da-56f2-8362-c7d8"}
             ]
           }
         ]
@@ -530,10 +530,7 @@
         "hidden": false,
         "import": true,
         "type": "upgrade",
-        "infoLinks": [
-          {"name": "Devastating Wounds", "id": "65e2-597c-70d8-1711", "hidden": false, "targetId": "be1e-ac8e-1e2c-3528", "type": "rule"},
-          {"name": "Heavy", "id": "87ec-da64-b3bd-78ab", "hidden": true, "targetId": "1202-10a8-78e9-4c67", "type": "rule"}
-        ],
+        "infoLinks": [{"name": "Devastating Wounds", "id": "65e2-597c-70d8-1711", "hidden": false, "targetId": "be1e-ac8e-1e2c-3528", "type": "rule"}],
         "modifiers": [
           {
             "affects": "profiles.Ranged Weapons",
@@ -1377,7 +1374,7 @@
               {
                 "type": "and",
                 "conditions": [
-                  {"childId": "740a-892c-8958-defa", "childName": "Terminator", "field": "selections", "scope": "ancestor", "shared": true, "type": "notInstanceOf", "value": 1},
+                  {"childId": "edeb-3881-fbe3-ab92", "childName": "Terminator", "field": "selections", "scope": "ancestor", "shared": true, "type": "notInstanceOf", "value": 1},
                   {"childId": "cf47-a0d7-7207-29dc", "childName": "Infantry", "field": "selections", "scope": "ancestor", "shared": true, "type": "instanceOf", "value": 1}
                 ]
               }
@@ -6661,7 +6658,7 @@
               {"name": "AP", "$text": "-3", "typeId": "41a0-1301-112a-e2f2"},
               {"name": "D", "$text": "2", "typeId": "3254-9fe6-d824-513e"},
               {"name": "Keywords", "$text": "Cleave 1", "typeId": "893f-9000-ccf7-648e"},
-              {"name": "Weapon Type", "$text": "Power", "typeId": "ac37-f66f-253c-2d41"}
+              {"name": "Weapon Type", "$text": "Frost, Power", "typeId": "ac37-f66f-253c-2d41"}
             ]
           }
         ]
@@ -6707,7 +6704,7 @@
               {"name": "AP", "$text": "-4", "typeId": "41a0-1301-112a-e2f2"},
               {"name": "D", "$text": "1", "typeId": "3254-9fe6-d824-513e"},
               {"name": "Keywords", "$text": "Cleave 1", "typeId": "893f-9000-ccf7-648e"},
-              {"name": "Weapon Type", "$text": "Power", "typeId": "ac37-f66f-253c-2d41"}
+              {"name": "Weapon Type", "$text": "Frost, Power", "typeId": "ac37-f66f-253c-2d41"}
             ]
           }
         ]
@@ -6756,7 +6753,7 @@
               {"name": "AP", "$text": "-3", "typeId": "41a0-1301-112a-e2f2"},
               {"name": "D", "$text": "2", "typeId": "3254-9fe6-d824-513e"},
               {"name": "Keywords", "$text": "Twin-Linked, Cleave 1", "typeId": "893f-9000-ccf7-648e"},
-              {"name": "Weapon Type", "$text": "Power", "typeId": "ac37-f66f-253c-2d41"}
+              {"name": "Weapon Type", "$text": "Frost, Power", "typeId": "ac37-f66f-253c-2d41"}
             ]
           }
         ]
@@ -6802,7 +6799,7 @@
               {"name": "AP", "$text": "-4", "typeId": "41a0-1301-112a-e2f2"},
               {"name": "D", "$text": "2", "typeId": "3254-9fe6-d824-513e"},
               {"name": "Keywords", "$text": "Cleave 1", "typeId": "893f-9000-ccf7-648e"},
-              {"name": "Weapon Type", "$text": "Power", "typeId": "ac37-f66f-253c-2d41"}
+              {"name": "Weapon Type", "$text": "Frost, Power", "typeId": "ac37-f66f-253c-2d41"}
             ]
           }
         ]
@@ -7630,6 +7627,7 @@
         "import": true,
         "sortIndex": 19,
         "type": "upgrade",
+        "infoLinks": [{"name": "Twin-linked", "id": "2e13-8675-f653-a466", "hidden": false, "targetId": "cf93-ad4d-2f08-a79d", "type": "rule"}],
         "modifiers": [
           {
             "field": "hidden",
@@ -7662,8 +7660,8 @@
               {"name": "S", "$text": "4", "typeId": "ab33-d393-96ce-ccba"},
               {"name": "AP", "$text": "-3", "typeId": "41a0-1301-112a-e2f2"},
               {"name": "D", "$text": "2", "typeId": "3254-9fe6-d824-513e"},
-              {"name": "Keywords", "$text": "Twin-Linked, Shred", "typeId": "893f-9000-ccf7-648e"},
-              {"name": "Weapon Type", "$text": "", "typeId": "ac37-f66f-253c-2d41"}
+              {"name": "Keywords", "$text": "Twin-Linked", "typeId": "893f-9000-ccf7-648e"},
+              {"name": "Weapon Type", "$text": "Power", "typeId": "ac37-f66f-253c-2d41"}
             ]
           }
         ]
@@ -11846,7 +11844,7 @@
             "characteristics": [
               {"name": "Range", "$text": "18\"", "typeId": "9896-9419-16a1-92fc"},
               {"name": "A", "$text": "3", "typeId": "3bb-c35f-f54-fb08"},
-              {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
+              {"name": "BS", "$text": "2+", "typeId": "94d-8a98-cf90-183e"},
               {"name": "S", "$text": "10", "typeId": "2229-f494-25db-c5d3"},
               {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
               {"name": "D", "$text": "3", "typeId": "a354-c1c8-a745-f9e3"},
@@ -11863,7 +11861,7 @@
             "characteristics": [
               {"name": "Range", "$text": "18\"", "typeId": "9896-9419-16a1-92fc"},
               {"name": "A", "$text": "6", "typeId": "3bb-c35f-f54-fb08"},
-              {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
+              {"name": "BS", "$text": "2+", "typeId": "94d-8a98-cf90-183e"},
               {"name": "S", "$text": "6", "typeId": "2229-f494-25db-c5d3"},
               {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
               {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
@@ -12011,6 +12009,1819 @@
               {"name": "D", "$text": "2", "typeId": "3254-9fe6-d824-513e"},
               {"name": "Keywords", "$text": "", "typeId": "893f-9000-ccf7-648e"},
               {"name": "Weapon Type", "$text": "Power", "typeId": "ac37-f66f-253c-2d41"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Duelling sabre",
+        "id": "85b6-3554-bda6-1510",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 2,
+        "type": "upgrade",
+        "infoLinks": [{"name": "Precision", "id": "aa43-a713-56a7-f0a4", "hidden": false, "targetId": "9143-31ae-e0a6-6007", "type": "rule"}],
+        "profiles": [
+          {
+            "name": "Duelling sabre",
+            "id": "6a66-202d-2e24-8381",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+              {"name": "A", "$text": "4", "typeId": "2337-daa1-6682-b110"},
+              {"name": "WS", "$text": "3+", "typeId": "95d1-95f-45b4-11d6"},
+              {"name": "S", "$text": "5", "typeId": "ab33-d393-96ce-ccba"},
+              {"name": "AP", "$text": "-1", "typeId": "41a0-1301-112a-e2f2"},
+              {"name": "D", "$text": "1", "typeId": "3254-9fe6-d824-513e"},
+              {"name": "Keywords", "$text": "Precision", "typeId": "893f-9000-ccf7-648e"},
+              {"name": "Weapon Type", "$text": "Power", "typeId": "ac37-f66f-253c-2d41"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Sonic blaster",
+        "id": "2369-ff8c-431b-439e",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 4,
+        "type": "upgrade",
+        "infoLinks": [{"name": "Ignores Cover", "id": "8d04-5380-cfd8-ee9e", "hidden": false, "targetId": "4640-43e7-30b-215a", "type": "rule"}],
+        "profiles": [
+          {
+            "name": "Sonic blaster",
+            "id": "9a62-0b7f-ac43-5e52",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "18\"", "typeId": "9896-9419-16a1-92fc"},
+              {"name": "A", "$text": "3", "typeId": "3bb-c35f-f54-fb08"},
+              {"name": "BS", "$text": "2+", "typeId": "94d-8a98-cf90-183e"},
+              {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
+              {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
+              {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
+              {"name": "Keywords", "$text": "Ignores Cover", "typeId": "7f1b-8591-2fcf-d01c"},
+              {"name": "Weapon Type", "$text": "Sonic", "typeId": "d9da-56f2-8362-c7d8"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Fist of Dorn",
+        "id": "e6f7-92a2-311b-a524",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 7,
+        "type": "upgrade",
+        "infoLinks": [
+          {"name": "Devastating Wounds", "id": "2c5b-b2fd-8279-3de9", "hidden": false, "targetId": "be1e-ac8e-1e2c-3528", "type": "rule"},
+          {"name": "Cleave", "id": "0833-3a51-ec62-1325", "hidden": false, "targetId": "bf16-5d16-4725-f912", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Fist of Dorn",
+            "id": "2404-2565-cee0-3fd8",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+              {"name": "A", "$text": "5", "typeId": "2337-daa1-6682-b110"},
+              {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
+              {"name": "S", "$text": "10", "typeId": "ab33-d393-96ce-ccba"},
+              {"name": "AP", "$text": "-3", "typeId": "41a0-1301-112a-e2f2"},
+              {"name": "D", "$text": "3", "typeId": "3254-9fe6-d824-513e"},
+              {"name": "Keywords", "$text": "Cleave 1, Devastating Wounds", "typeId": "893f-9000-ccf7-648e"},
+              {"name": "Weapon Type", "$text": "Power, Unqiue", "typeId": "ac37-f66f-253c-2d41"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Dorn's Arrow",
+        "id": "a8db-1fbf-0c07-1d29",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 7,
+        "type": "upgrade",
+        "infoLinks": [
+          {"name": "Rapid Fire", "id": "131a-39ca-6f2a-3d72", "hidden": false, "targetId": "c5c8-8b58-b8b6-7786", "type": "rule"},
+          {"name": "Sustained Hits", "id": "5d3f-afb3-3903-38e5", "hidden": false, "targetId": "1897-c22c-9597-12b1", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Dorn's Arrow",
+            "id": "b17e-5f98-9cb5-d53d",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "24\"", "typeId": "9896-9419-16a1-92fc"},
+              {"name": "A", "$text": "2", "typeId": "3bb-c35f-f54-fb08"},
+              {"name": "BS", "$text": "2+", "typeId": "94d-8a98-cf90-183e"},
+              {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
+              {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
+              {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
+              {"name": "Keywords", "$text": "Rapid Fire 2, Sustained Hits 1", "typeId": "7f1b-8591-2fcf-d01c"},
+              {"name": "Weapon Type", "$text": "Bolter, Unqiue", "typeId": "d9da-56f2-8362-c7d8"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Fist of Retribution",
+        "id": "fbc7-829b-e30e-9a89",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 7,
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Fist of Retribution",
+            "id": "fed5-02cd-d83b-aa94",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+              {"name": "A", "$text": "5", "typeId": "2337-daa1-6682-b110"},
+              {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
+              {"name": "S", "$text": "8", "typeId": "ab33-d393-96ce-ccba"},
+              {"name": "AP", "$text": "-3", "typeId": "41a0-1301-112a-e2f2"},
+              {"name": "D", "$text": "3", "typeId": "3254-9fe6-d824-513e"},
+              {"name": "Keywords", "$text": "", "typeId": "893f-9000-ccf7-648e"},
+              {"name": "Weapon Type", "$text": "Power, Unqiue", "typeId": "ac37-f66f-253c-2d41"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Artificer Grav Gun",
+        "id": "0c58-e0d8-77d5-aed4",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [{"name": "Anti", "id": "2647-e4ae-036e-a304", "hidden": false, "targetId": "4111-82e3-9444-e942", "type": "rule"}],
+        "profiles": [
+          {
+            "name": "Artificer Grav Gun",
+            "id": "6e5b-8c5a-3a0e-4ee9",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "18\"", "typeId": "9896-9419-16a1-92fc"},
+              {"name": "A", "$text": "3", "typeId": "3bb-c35f-f54-fb08"},
+              {"name": "BS", "$text": "2+", "typeId": "94d-8a98-cf90-183e"},
+              {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
+              {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
+              {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
+              {"name": "Keywords", "$text": "Anti-Vehicle 2+", "typeId": "7f1b-8591-2fcf-d01c"},
+              {"name": "Weapon Type", "$text": "Graviton", "typeId": "d9da-56f2-8362-c7d8"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Hand of Defiance",
+        "id": "ea2c-1bc8-1483-2d44",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 7,
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Hand of Defiance",
+            "id": "534d-6726-f30c-690a",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+              {"name": "A", "$text": "5", "typeId": "2337-daa1-6682-b110"},
+              {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
+              {"name": "S", "$text": "12", "typeId": "ab33-d393-96ce-ccba"},
+              {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
+              {"name": "D", "$text": "2", "typeId": "3254-9fe6-d824-513e"},
+              {"name": "Keywords", "$text": "", "typeId": "893f-9000-ccf7-648e"},
+              {"name": "Weapon Type", "$text": "Power, Unqiue", "typeId": "ac37-f66f-253c-2d41"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Daemonic blades",
+        "id": "a565-48cd-4fff-a03e",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 2,
+        "type": "upgrade",
+        "infoLinks": [{"name": "Sustained Hits", "id": "2585-f6bb-a8a9-ae6c", "hidden": false, "targetId": "1897-c22c-9597-12b1", "type": "rule"}],
+        "profiles": [
+          {
+            "name": "➤ Daemonic blades - strike",
+            "id": "9d41-3656-54ef-1d07",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+              {"name": "A", "$text": "6", "typeId": "2337-daa1-6682-b110"},
+              {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
+              {"name": "S", "$text": "14", "typeId": "ab33-d393-96ce-ccba"},
+              {"name": "AP", "$text": "-3", "typeId": "41a0-1301-112a-e2f2"},
+              {"name": "D", "$text": "D6+1", "typeId": "3254-9fe6-d824-513e"},
+              {"name": "Keywords", "$text": "Sustained Hits 1", "typeId": "893f-9000-ccf7-648e"},
+              {"name": "Weapon Type", "$text": "Power, Unqiue", "typeId": "ac37-f66f-253c-2d41"}
+            ]
+          },
+          {
+            "name": "➤ Daemonic blades - sweep",
+            "id": "de4f-6312-2249-4ce5",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+              {"name": "A", "$text": "12", "typeId": "2337-daa1-6682-b110"},
+              {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
+              {"name": "S", "$text": "8", "typeId": "ab33-d393-96ce-ccba"},
+              {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
+              {"name": "D", "$text": "2", "typeId": "3254-9fe6-d824-513e"},
+              {"name": "Keywords", "$text": "Sustained Hits 1", "typeId": "893f-9000-ccf7-648e"},
+              {"name": "Weapon Type", "$text": "", "typeId": "ac37-f66f-253c-2d41"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Malefic lash",
+        "id": "49cc-f12c-b89b-7219",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 2,
+        "type": "upgrade",
+        "infoLinks": [{"name": "Sustained Hits", "id": "dabd-1922-470e-d080", "hidden": false, "targetId": "1897-c22c-9597-12b1", "type": "rule"}],
+        "profiles": [
+          {
+            "name": "Malefic lash",
+            "id": "77e8-e25a-f4a8-c9a8",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "12\"", "typeId": "9896-9419-16a1-92fc"},
+              {"name": "A", "$text": "6", "typeId": "3bb-c35f-f54-fb08"},
+              {"name": "BS", "$text": "2+", "typeId": "94d-8a98-cf90-183e"},
+              {"name": "S", "$text": "8", "typeId": "2229-f494-25db-c5d3"},
+              {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
+              {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
+              {"name": "Keywords", "$text": "Sustained Hits 1", "typeId": "7f1b-8591-2fcf-d01c"},
+              {"name": "Weapon Type", "$text": "Close-Combat, Unqiue", "typeId": "d9da-56f2-8362-c7d8"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Serpentine tail",
+        "id": "7955-5ed7-ea69-0089",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 2,
+        "type": "upgrade",
+        "infoLinks": [{"name": "Extra Attacks", "id": "2c5d-df04-be5a-24e8", "hidden": false, "targetId": "115b-79dc-f723-d761", "type": "rule"}],
+        "profiles": [
+          {
+            "name": "Serpentine tail",
+            "id": "6e1f-20c1-20d0-ab73",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+              {"name": "A", "$text": "6", "typeId": "2337-daa1-6682-b110"},
+              {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
+              {"name": "S", "$text": "6", "typeId": "ab33-d393-96ce-ccba"},
+              {"name": "AP", "$text": "-1", "typeId": "41a0-1301-112a-e2f2"},
+              {"name": "D", "$text": "1", "typeId": "3254-9fe6-d824-513e"},
+              {"name": "Keywords", "$text": "Extra Attacks", "typeId": "893f-9000-ccf7-648e"},
+              {"name": "Weapon Type", "$text": "Close-combat, Unqiue", "typeId": "ac37-f66f-253c-2d41"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Axiom",
+        "id": "ef20-6b13-186e-957f",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 10,
+        "type": "upgrade",
+        "infoLinks": [{"name": "Cleave", "id": "3edc-82e9-f105-85da", "hidden": false, "targetId": "bf16-5d16-4725-f912", "type": "rule"}],
+        "profiles": [
+          {
+            "name": "Axiom",
+            "id": "d800-ac9e-f704-e847",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+              {"name": "A", "$text": "5", "typeId": "2337-daa1-6682-b110"},
+              {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
+              {"name": "S", "$text": "8", "typeId": "ab33-d393-96ce-ccba"},
+              {"name": "AP", "$text": "-3", "typeId": "41a0-1301-112a-e2f2"},
+              {"name": "D", "$text": "2", "typeId": "3254-9fe6-d824-513e"},
+              {"name": "Keywords", "$text": "Cleave 1", "typeId": "893f-9000-ccf7-648e"},
+              {"name": "Weapon Type", "$text": "Power, Uniqiue", "typeId": "ac37-f66f-253c-2d41"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Gorgon's Wrath",
+        "id": "1c2e-b51e-f6b1-25fb",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 10,
+        "type": "upgrade",
+        "infoLinks": [{"name": "Sustained Hits", "id": "a30f-6d41-73e1-8bca", "hidden": false, "targetId": "1897-c22c-9597-12b1", "type": "rule"}],
+        "profiles": [
+          {
+            "name": "Gorgon's Wrath",
+            "id": "6098-5099-7282-b758",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "36\"", "typeId": "9896-9419-16a1-92fc"},
+              {"name": "A", "$text": "3", "typeId": "3bb-c35f-f54-fb08"},
+              {"name": "BS", "$text": "2+", "typeId": "94d-8a98-cf90-183e"},
+              {"name": "S", "$text": "6", "typeId": "2229-f494-25db-c5d3"},
+              {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
+              {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
+              {"name": "Keywords", "$text": "", "typeId": "7f1b-8591-2fcf-d01c"},
+              {"name": "Weapon Type", "$text": "Power, Uniquie", "typeId": "d9da-56f2-8362-c7d8"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Harrowhand",
+        "id": "7396-9c8f-ede8-aaa7",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 10,
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Harrowhand",
+            "id": "e9ec-ff31-bfbc-4b7c",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+              {"name": "A", "$text": "6", "typeId": "2337-daa1-6682-b110"},
+              {"name": "WS", "$text": "3+", "typeId": "95d1-95f-45b4-11d6"},
+              {"name": "S", "$text": "7", "typeId": "ab33-d393-96ce-ccba"},
+              {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
+              {"name": "D", "$text": "2", "typeId": "3254-9fe6-d824-513e"},
+              {"name": "Keywords", "$text": "", "typeId": "893f-9000-ccf7-648e"},
+              {"name": "Weapon Type", "$text": "Bolt, Uniquie", "typeId": "ac37-f66f-253c-2d41"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Medusan Manipuli",
+        "id": "cc55-eb83-59c3-da9a",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 10,
+        "type": "upgrade",
+        "infoLinks": [{"name": "Extra Attacks", "id": "3c2d-785c-2341-7a33", "hidden": false, "targetId": "115b-79dc-f723-d761", "type": "rule"}],
+        "profiles": [
+          {
+            "name": "Medusan Manipuli",
+            "id": "ff4b-b33c-61ec-78fb",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+              {"name": "A", "$text": "2", "typeId": "2337-daa1-6682-b110"},
+              {"name": "WS", "$text": "3+", "typeId": "95d1-95f-45b4-11d6"},
+              {"name": "S", "$text": "10", "typeId": "ab33-d393-96ce-ccba"},
+              {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
+              {"name": "D", "$text": "3", "typeId": "3254-9fe6-d824-513e"},
+              {"name": "Keywords", "$text": "Extra Attacks", "typeId": "893f-9000-ccf7-648e"},
+              {"name": "Weapon Type", "$text": "Servo, Uniquie", "typeId": "ac37-f66f-253c-2d41"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Hellspear",
+        "id": "5c40-390b-42a7-27a6",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "sortIndex": 8,
+        "type": "upgrade",
+        "categoryLinks": [
+          {"name": "Ranged Weapon", "id": "d6a6-4e8c-90a2-1822", "hidden": false, "primary": false, "targetId": "eeda-8544-a2f3-3fab"},
+          {"name": "Melee Weapon", "id": "baf0-9560-5d26-4f67", "hidden": false, "primary": false, "targetId": "ccdd-3987-11ed-90cd"}
+        ],
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0}],
+        "infoLinks": [
+          {"name": "Assault", "id": "8149-f046-7cae-f66b", "hidden": false, "targetId": "fc8a-8c24-bae9-cc1c", "type": "rule"},
+          {"name": "Sustained Hits", "id": "c293-f58b-e341-119c", "hidden": false, "targetId": "1897-c22c-9597-12b1", "type": "rule"},
+          {"name": "Extra Attacks", "id": "70df-fc84-db15-c912", "hidden": false, "targetId": "115b-79dc-f723-d761", "type": "rule"},
+          {"name": "Lance", "id": "ff32-dfda-3792-21a7", "hidden": false, "targetId": "2ebc-abdf-8129-6c57", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Hellspear",
+            "id": "97b2-90d7-b269-8def",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "12\"", "typeId": "9896-9419-16a1-92fc"},
+              {"name": "A", "$text": "1", "typeId": "3bb-c35f-f54-fb08"},
+              {"name": "BS", "$text": "2+", "typeId": "94d-8a98-cf90-183e"},
+              {"name": "S", "$text": "8", "typeId": "2229-f494-25db-c5d3"},
+              {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
+              {"name": "D", "$text": "3", "typeId": "a354-c1c8-a745-f9e3"},
+              {"name": "Keywords", "$text": "Assault, Sustained Hits D3", "typeId": "7f1b-8591-2fcf-d01c"},
+              {"name": "Weapon Type", "$text": "Power, Unqiue", "typeId": "d9da-56f2-8362-c7d8"}
+            ]
+          },
+          {
+            "name": "Hellspear",
+            "id": "da1b-258d-a680-c3ab",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+              {"name": "A", "$text": "1", "typeId": "2337-daa1-6682-b110"},
+              {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
+              {"name": "S", "$text": "8", "typeId": "ab33-d393-96ce-ccba"},
+              {"name": "AP", "$text": "-3", "typeId": "41a0-1301-112a-e2f2"},
+              {"name": "D", "$text": "3", "typeId": "3254-9fe6-d824-513e"},
+              {"name": "Keywords", "$text": "Extra Attacks, Lance, Sustained Hits D3", "typeId": "893f-9000-ccf7-648e"},
+              {"name": "Weapon Type", "$text": "Power, Unqiue", "typeId": "ac37-f66f-253c-2d41"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Herald's Talon",
+        "id": "ad18-aa6e-1d3d-3c4b",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "sortIndex": 8,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Melee Weapon", "id": "2377-322d-3888-03d5", "hidden": false, "primary": false, "targetId": "ccdd-3987-11ed-90cd"}],
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0}],
+        "infoLinks": [{"name": "Precision", "id": "b12d-ee77-337b-1d32", "hidden": false, "targetId": "9143-31ae-e0a6-6007", "type": "rule"}],
+        "profiles": [
+          {
+            "name": "Herald's Talon",
+            "id": "8917-1063-0998-4b14",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+              {"name": "A", "$text": "6", "typeId": "2337-daa1-6682-b110"},
+              {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
+              {"name": "S", "$text": "5", "typeId": "ab33-d393-96ce-ccba"},
+              {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
+              {"name": "D", "$text": "2", "typeId": "3254-9fe6-d824-513e"},
+              {"name": "Keywords", "$text": "Precision", "typeId": "893f-9000-ccf7-648e"},
+              {"name": "Weapon Type", "$text": "Power, Unqiue", "typeId": "ac37-f66f-253c-2d41"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Claws of Severax",
+        "id": "e695-137e-2091-cd00",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 19,
+        "type": "upgrade",
+        "infoLinks": [
+          {"name": "Sustained Hits", "id": "a463-dc72-b991-5254", "hidden": false, "targetId": "1897-c22c-9597-12b1", "type": "rule"},
+          {"name": "Twin-linked", "id": "dfd9-3c42-8431-c467", "hidden": false, "targetId": "cf93-ad4d-2f08-a79d", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Claws of Severax",
+            "id": "f274-962d-bf65-5b09",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+              {"name": "A", "$text": "7", "typeId": "2337-daa1-6682-b110"},
+              {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
+              {"name": "S", "$text": "5", "typeId": "ab33-d393-96ce-ccba"},
+              {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
+              {"name": "D", "$text": "2", "typeId": "3254-9fe6-d824-513e"},
+              {"name": "Keywords", "$text": "Sustained Hits 2: [non-**MONSTER**/**VEHICLE**], Twin-linked", "typeId": "893f-9000-ccf7-648e"},
+              {"name": "Weapon Type", "$text": "Power, Uniquie", "typeId": "ac37-f66f-253c-2d41"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Blackout",
+        "id": "9744-d6ea-4213-c88e",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 19,
+        "type": "upgrade",
+        "infoLinks": [
+          {"name": "Close-quarters", "id": "734b-054e-97b6-8525", "hidden": false, "targetId": "5238-5ad4-52f7-6eb4", "type": "rule"},
+          {"name": "Precision", "id": "f48f-730d-08ac-d981", "hidden": false, "targetId": "9143-31ae-e0a6-6007", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Blackout",
+            "id": "8c17-55be-55fb-331a",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "18\"", "typeId": "9896-9419-16a1-92fc"},
+              {"name": "A", "$text": "2", "typeId": "3bb-c35f-f54-fb08"},
+              {"name": "BS", "$text": "2+", "typeId": "94d-8a98-cf90-183e"},
+              {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
+              {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
+              {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
+              {"name": "Keywords", "$text": "Close-Quarters, Precision", "typeId": "7f1b-8591-2fcf-d01c"},
+              {"name": "Weapon Type", "$text": "Bolt", "typeId": "d9da-56f2-8362-c7d8"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Black Sword",
+        "id": "b3c4-eb1e-23a1-a702",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 7,
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Black Sword",
+            "id": "c3fc-e009-8ef0-0f1b",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+              {"name": "A", "$text": "4", "typeId": "2337-daa1-6682-b110"},
+              {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
+              {"name": "S", "$text": "7", "typeId": "ab33-d393-96ce-ccba"},
+              {"name": "AP", "$text": "-4", "typeId": "41a0-1301-112a-e2f2"},
+              {"name": "D", "$text": "5", "typeId": "3254-9fe6-d824-513e"},
+              {"name": "Keywords", "$text": "", "typeId": "893f-9000-ccf7-648e"},
+              {"name": "Weapon Type", "$text": "Power, Unquie", "typeId": "ac37-f66f-253c-2d41"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ferocity",
+        "id": "4a40-102b-4eb9-e2c3",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 7,
+        "type": "upgrade",
+        "constraints": [
+          {"id": "b13d-df16-2a45-3e63", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+          {"id": "8d88-f28a-0d71-578c", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+        ],
+        "infoLinks": [
+          {"name": "Devastating Wounds", "id": "9470-a068-3332-9c72", "hidden": false, "targetId": "be1e-ac8e-1e2c-3528", "type": "rule"},
+          {"name": "Anti", "id": "0217-1639-09c4-5f7b", "hidden": false, "targetId": "4111-82e3-9444-e942", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Ferocity",
+            "id": "efe3-5d2c-e36d-a37d",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "24\"", "typeId": "9896-9419-16a1-92fc"},
+              {"name": "A", "$text": "2", "typeId": "3bb-c35f-f54-fb08"},
+              {"name": "BS", "$text": "2+", "typeId": "94d-8a98-cf90-183e"},
+              {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
+              {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
+              {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
+              {"name": "Keywords", "$text": "Anti-Infantry 4+, Devastating Wounds", "typeId": "7f1b-8591-2fcf-d01c"},
+              {"name": "Weapon Type", "$text": "Bolt, Unqiue", "typeId": "d9da-56f2-8362-c7d8"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Sword of the High Marshals",
+        "id": "d78d-723e-886b-e945",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 7,
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "➤ Sword of the High Marshals - Sweep",
+            "id": "024c-376e-9e5d-75ba",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+              {"name": "A", "$text": "12", "typeId": "2337-daa1-6682-b110"},
+              {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
+              {"name": "S", "$text": "6", "typeId": "ab33-d393-96ce-ccba"},
+              {"name": "AP", "$text": "-3", "typeId": "41a0-1301-112a-e2f2"},
+              {"name": "D", "$text": "1", "typeId": "3254-9fe6-d824-513e"},
+              {"name": "Keywords", "$text": "", "typeId": "893f-9000-ccf7-648e"},
+              {"name": "Weapon Type", "$text": "Power, Unqiue", "typeId": "ac37-f66f-253c-2d41"}
+            ]
+          },
+          {
+            "name": "➤ Sword of the High Marshals - Strike",
+            "id": "8089-f442-4619-e2a0",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+              {"name": "A", "$text": "6", "typeId": "2337-daa1-6682-b110"},
+              {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
+              {"name": "S", "$text": "9", "typeId": "ab33-d393-96ce-ccba"},
+              {"name": "AP", "$text": "-3", "typeId": "41a0-1301-112a-e2f2"},
+              {"name": "D", "$text": "3", "typeId": "3254-9fe6-d824-513e"},
+              {"name": "Keywords", "$text": "", "typeId": "893f-9000-ccf7-648e"},
+              {"name": "Weapon Type", "$text": "Power, Unqiue", "typeId": "ac37-f66f-253c-2d41"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Artificer Crozius",
+        "id": "1cf4-b721-3b6e-77c6",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Artificer Crozius",
+            "id": "e61f-924b-5c10-b518",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+              {"name": "A", "$text": "6", "typeId": "2337-daa1-6682-b110"},
+              {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
+              {"name": "S", "$text": "6", "typeId": "ab33-d393-96ce-ccba"},
+              {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
+              {"name": "D", "$text": "2", "typeId": "3254-9fe6-d824-513e"},
+              {"name": "Keywords", "$text": "", "typeId": "893f-9000-ccf7-648e"},
+              {"name": "Weapon Type", "$text": "Power", "typeId": "ac37-f66f-253c-2d41"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Drach'nyen",
+        "id": "faf6-1264-2663-22ff",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "sortIndex": 16,
+        "type": "upgrade",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0}],
+        "infoLinks": [{"name": "Devastating Wounds", "id": "7094-ec62-c197-4d9a", "hidden": false, "targetId": "be1e-ac8e-1e2c-3528", "type": "rule"}],
+        "profiles": [
+          {
+            "name": "Drach'nyen",
+            "id": "c801-673b-30cb-062a",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+              {"name": "A", "$text": "8", "typeId": "2337-daa1-6682-b110"},
+              {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
+              {"name": "S", "$text": "14", "typeId": "ab33-d393-96ce-ccba"},
+              {"name": "AP", "$text": "-4", "typeId": "41a0-1301-112a-e2f2"},
+              {"name": "D", "$text": "3", "typeId": "3254-9fe6-d824-513e"},
+              {"name": "Keywords", "$text": "Devastating Wounds", "typeId": "893f-9000-ccf7-648e"},
+              {"name": "Weapon Type", "$text": "Courrupted, Power, Unqiue", "typeId": "ac37-f66f-253c-2d41"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Warmaster's Talon",
+        "id": "3776-fb32-fffc-d851",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 16,
+        "type": "upgrade",
+        "infoLinks": [
+          {"name": "Devastating Wounds", "id": "3619-7f98-8e66-3ac8", "hidden": false, "targetId": "be1e-ac8e-1e2c-3528", "type": "rule"},
+          {"name": "Twin-linked", "id": "6ff8-78dd-03eb-ca87", "hidden": false, "targetId": "cf93-ad4d-2f08-a79d", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Warmaster's Talon",
+            "id": "c300-b6ec-f8f7-23fa",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "24\"", "typeId": "9896-9419-16a1-92fc"},
+              {"name": "A", "$text": "3", "typeId": "3bb-c35f-f54-fb08"},
+              {"name": "BS", "$text": "2+", "typeId": "94d-8a98-cf90-183e"},
+              {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
+              {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
+              {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
+              {"name": "Keywords", "$text": "Twin-Linked", "typeId": "7f1b-8591-2fcf-d01c"},
+              {"name": "Weapon Type", "$text": "Bolt, Unqiue", "typeId": "d9da-56f2-8362-c7d8"}
+            ]
+          },
+          {
+            "name": "Warmaster's Talon",
+            "id": "2651-cf3d-aee7-e634",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+              {"name": "A", "$text": "6", "typeId": "2337-daa1-6682-b110"},
+              {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
+              {"name": "S", "$text": "7", "typeId": "ab33-d393-96ce-ccba"},
+              {"name": "AP", "$text": "-4", "typeId": "41a0-1301-112a-e2f2"},
+              {"name": "D", "$text": "3", "typeId": "3254-9fe6-d824-513e"},
+              {"name": "Keywords", "$text": "Twin-linked, Devastating Wounds", "typeId": "893f-9000-ccf7-648e"},
+              {"name": "Weapon Type", "$text": "Power, Unqiue", "typeId": "ac37-f66f-253c-2d41"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Foehammer",
+        "id": "4fe8-22ab-89a6-7beb",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 6,
+        "type": "upgrade",
+        "infoLinks": [
+          {"name": "Anti", "id": "c1ad-525c-8005-8a37", "hidden": false, "targetId": "4111-82e3-9444-e942", "type": "rule"},
+          {"name": "Assault", "id": "38df-be9f-b505-5124", "hidden": false, "targetId": "fc8a-8c24-bae9-cc1c", "type": "rule"},
+          {"name": "Precision", "id": "76bb-e255-9c48-d54d", "hidden": false, "targetId": "9143-31ae-e0a6-6007", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Foehammer",
+            "id": "445a-a018-3388-30d9",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "9\"", "typeId": "9896-9419-16a1-92fc"},
+              {"name": "A", "$text": "1", "typeId": "3bb-c35f-f54-fb08"},
+              {"name": "BS", "$text": "2+", "typeId": "94d-8a98-cf90-183e"},
+              {"name": "S", "$text": "10", "typeId": "2229-f494-25db-c5d3"},
+              {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
+              {"name": "D", "$text": "3", "typeId": "a354-c1c8-a745-f9e3"},
+              {"name": "Keywords", "$text": "Assault, Anti-monster/vehicle 3+", "typeId": "7f1b-8591-2fcf-d01c"},
+              {"name": "Weapon Type", "$text": "Power, Unqiue", "typeId": "d9da-56f2-8362-c7d8"}
+            ]
+          },
+          {
+            "name": "Foehammer",
+            "id": "5514-dbd9-b2d5-5369",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+              {"name": "A", "$text": "5", "typeId": "2337-daa1-6682-b110"},
+              {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
+              {"name": "S", "$text": "10", "typeId": "ab33-d393-96ce-ccba"},
+              {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
+              {"name": "D", "$text": "3", "typeId": "3254-9fe6-d824-513e"},
+              {"name": "Keywords", "$text": "Anti-monster/vehicle 3+, Precision", "typeId": "893f-9000-ccf7-648e"},
+              {"name": "Weapon Type", "$text": "Power, Unqiue", "typeId": "ac37-f66f-253c-2d41"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Axe Morkai",
+        "id": "82b4-24d2-ed0b-8981",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 6,
+        "type": "upgrade",
+        "infoLinks": [{"name": "Cleave", "id": "f324-4704-fbf1-f0cc", "hidden": false, "targetId": "bf16-5d16-4725-f912", "type": "rule"}],
+        "profiles": [
+          {
+            "name": "➤ Axe Morkai - Strike",
+            "id": "ccff-fdfd-d0ec-d23b",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+              {"name": "A", "$text": "6", "typeId": "2337-daa1-6682-b110"},
+              {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
+              {"name": "S", "$text": "10", "typeId": "ab33-d393-96ce-ccba"},
+              {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
+              {"name": "D", "$text": "3", "typeId": "3254-9fe6-d824-513e"},
+              {"name": "Keywords", "$text": "", "typeId": "893f-9000-ccf7-648e"},
+              {"name": "Weapon Type", "$text": "Corrupted, Unqiue", "typeId": "ac37-f66f-253c-2d41"}
+            ]
+          },
+          {
+            "name": "➤ Axe Morkai - Sweep",
+            "id": "0424-4172-7b39-dcf3",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+              {"name": "A", "$text": "10", "typeId": "2337-daa1-6682-b110"},
+              {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
+              {"name": "S", "$text": "6", "typeId": "ab33-d393-96ce-ccba"},
+              {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
+              {"name": "D", "$text": "1", "typeId": "3254-9fe6-d824-513e"},
+              {"name": "Keywords", "$text": "Cleave 1", "typeId": "893f-9000-ccf7-648e"},
+              {"name": "Weapon Type", "$text": "Corrupted, Unqiue", "typeId": "ac37-f66f-253c-2d41"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Tyrnak and Fenrir",
+        "id": "6d8c-91b3-e655-b19a",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 6,
+        "type": "upgrade",
+        "infoLinks": [{"name": "Extra Attacks", "id": "49b0-314c-4be9-3377", "hidden": false, "targetId": "115b-79dc-f723-d761", "type": "rule"}],
+        "profiles": [
+          {
+            "name": "Tyrnak and Fenrir",
+            "id": "0eda-9abe-3d64-ebdc",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+              {"name": "A", "$text": "6", "typeId": "2337-daa1-6682-b110"},
+              {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
+              {"name": "S", "$text": "5", "typeId": "ab33-d393-96ce-ccba"},
+              {"name": "AP", "$text": "-1", "typeId": "41a0-1301-112a-e2f2"},
+              {"name": "D", "$text": "1", "typeId": "3254-9fe6-d824-513e"},
+              {"name": "Keywords", "$text": "Extra Attacks", "typeId": "893f-9000-ccf7-648e"},
+              {"name": "Weapon Type", "$text": "Companion", "typeId": "ac37-f66f-253c-2d41"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Staff of the Stormcaller",
+        "id": "6c90-607b-98cb-784a",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 6,
+        "type": "upgrade",
+        "infoLinks": [
+          {"name": "Psychic", "id": "2d52-3e8c-b4cb-f259", "hidden": false, "targetId": "e9c4-2bb8-12ee-cd1b", "type": "rule"},
+          {"name": "Sustained Hits", "id": "c4f9-7507-3915-b1f9", "hidden": false, "targetId": "1897-c22c-9597-12b1", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Staff of the Stormcaller",
+            "id": "4de1-131b-712c-aaeb",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+              {"name": "A", "$text": "4", "typeId": "2337-daa1-6682-b110"},
+              {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
+              {"name": "S", "$text": "7", "typeId": "ab33-d393-96ce-ccba"},
+              {"name": "AP", "$text": "-1", "typeId": "41a0-1301-112a-e2f2"},
+              {"name": "D", "$text": "2", "typeId": "3254-9fe6-d824-513e"},
+              {"name": "Keywords", "$text": "Sustained Hits 2, Psychic", "typeId": "893f-9000-ccf7-648e"},
+              {"name": "Weapon Type", "$text": "Psychic", "typeId": "ac37-f66f-253c-2d41"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Frostfang",
+        "id": "d854-15ce-bec3-66fe",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 6,
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Frostfang",
+            "id": "b4f8-c06e-d4bb-2c2d",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+              {"name": "A", "$text": "8", "typeId": "2337-daa1-6682-b110"},
+              {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
+              {"name": "S", "$text": "6", "typeId": "ab33-d393-96ce-ccba"},
+              {"name": "AP", "$text": "-3", "typeId": "41a0-1301-112a-e2f2"},
+              {"name": "D", "$text": "2", "typeId": "3254-9fe6-d824-513e"},
+              {"name": "Keywords", "$text": "Sustained Hits 1", "typeId": "893f-9000-ccf7-648e"},
+              {"name": "Weapon Type", "$text": "Frost, Chain, Unqiue", "typeId": "ac37-f66f-253c-2d41"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Helfrost Cannon",
+        "id": "7132-58e7-1126-e86a",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 6,
+        "type": "upgrade",
+        "infoLinks": [{"name": "Torrent", "id": "f1c9-c347-1544-eda7", "hidden": false, "targetId": "5edf-d619-23e0-9b56", "type": "rule"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "29ef-671c-cd27-d137",
+                "childName": "Faction: Space Wolf",
+                "field": "selections",
+                "scope": "ancestor",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "➤ Helfrost Cannon - Dispersed",
+            "id": "5a59-91b5-7fb7-da21",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "12\"", "typeId": "9896-9419-16a1-92fc"},
+              {"name": "A", "$text": "3", "typeId": "3bb-c35f-f54-fb08"},
+              {"name": "BS", "$text": "-", "typeId": "94d-8a98-cf90-183e"},
+              {"name": "S", "$text": "6", "typeId": "2229-f494-25db-c5d3"},
+              {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
+              {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
+              {"name": "Keywords", "$text": "Torrent", "typeId": "7f1b-8591-2fcf-d01c"},
+              {"name": "Weapon Type", "$text": "Frost, Flame", "typeId": "d9da-56f2-8362-c7d8"}
+            ]
+          },
+          {
+            "name": "➤ Helfrost Cannon - Focused",
+            "id": "48b1-36f4-88b0-ff07",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "36\"", "typeId": "9896-9419-16a1-92fc"},
+              {"name": "A", "$text": "1", "typeId": "3bb-c35f-f54-fb08"},
+              {"name": "BS", "$text": "2+", "typeId": "94d-8a98-cf90-183e"},
+              {"name": "S", "$text": "10", "typeId": "2229-f494-25db-c5d3"},
+              {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
+              {"name": "D", "$text": "5", "typeId": "a354-c1c8-a745-f9e3"},
+              {"name": "Keywords", "$text": "\n", "typeId": "7f1b-8591-2fcf-d01c"},
+              {"name": "Weapon Type", "$text": "Frost", "typeId": "d9da-56f2-8362-c7d8"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Trueclaw",
+        "id": "96a5-861e-1ef9-940c",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 6,
+        "type": "upgrade",
+        "entryLinks": [
+          {
+            "name": "Heavy Flamer and Varients",
+            "id": "5500-8df4-8b1d-13c3",
+            "hidden": false,
+            "import": true,
+            "targetId": "593a-3255-07bd-ee1d",
+            "type": "selectionEntryGroup",
+            "constraints": [
+              {"id": "df3e-e23e-287e-6214", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "23e2-0b15-ee2a-be33", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
+            "entryLinks": [{"name": "Multi-melta", "id": "bdc3-9434-36e2-a71c", "hidden": false, "import": true, "targetId": "ae64-d971-0922-de15", "type": "selectionEntry"}],
+            "modifiers": [{"affects": "self.entries.recursive", "field": "51b2-306e-1021-d207", "type": "decrement", "value": 5}]
+          }
+        ],
+        "infoLinks": [{"name": "Lethal Hits", "id": "7f89-fe80-7c52-13df", "hidden": false, "targetId": "d1d1-611e-5191-1095", "type": "rule"}],
+        "profiles": [
+          {
+            "name": "Trueclaw",
+            "id": "5f15-167d-7292-46f7",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+              {"name": "A", "$text": "6", "typeId": "2337-daa1-6682-b110"},
+              {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
+              {"name": "S", "$text": "12", "typeId": "ab33-d393-96ce-ccba"},
+              {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
+              {"name": "D", "$text": "3", "typeId": "3254-9fe6-d824-513e"},
+              {"name": "Keywords", "$text": "Lethal Hits", "typeId": "893f-9000-ccf7-648e"},
+              {"name": "Weapon Type", "$text": "Power, Unquie", "typeId": "ac37-f66f-253c-2d41"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Murderclaws",
+        "id": "d9d1-4eda-24cf-3252",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 6,
+        "type": "upgrade",
+        "entryLinks": [
+          {
+            "name": "Heavy Flamer and Varients",
+            "id": "92a3-8102-75c6-a7ba",
+            "hidden": false,
+            "import": true,
+            "targetId": "593a-3255-07bd-ee1d",
+            "type": "selectionEntryGroup",
+            "constraints": [
+              {"id": "c30d-c32d-0112-405f", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "e076-6f4f-4501-dc6a", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ]
+          },
+          {
+            "name": "Combi-Bolter and Varients",
+            "id": "36ee-8027-2268-33f1",
+            "hidden": false,
+            "import": true,
+            "targetId": "330d-3d98-7a61-c9db",
+            "type": "selectionEntryGroup",
+            "constraints": [
+              {"id": "56f4-c390-8a8a-9a54", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "4b9c-776e-3fe7-72bd", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ]
+          }
+        ],
+        "infoLinks": [
+          {"name": "Sustained Hits", "id": "1d45-c2f8-529b-30cd", "hidden": false, "targetId": "1897-c22c-9597-12b1", "type": "rule"},
+          {"name": "Twin-linked", "id": "5d7a-5117-3227-136f", "hidden": false, "targetId": "cf93-ad4d-2f08-a79d", "type": "rule"}
+        ],
+        "modifiers": [{"affects": "entries.recursive", "field": "51b2-306e-1021-d207", "type": "decrement", "value": 5}],
+        "profiles": [
+          {
+            "name": "Murderclaws",
+            "id": "16cf-dae4-a9c6-8cda",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+              {"name": "A", "$text": "8", "typeId": "2337-daa1-6682-b110"},
+              {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
+              {"name": "S", "$text": "14", "typeId": "ab33-d393-96ce-ccba"},
+              {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
+              {"name": "D", "$text": "3", "typeId": "3254-9fe6-d824-513e"},
+              {"name": "Keywords", "$text": "Twin-Linked, Sustained Hits 1", "typeId": "893f-9000-ccf7-648e"},
+              {"name": "Weapon Type", "$text": "Frost, Unqiue", "typeId": "ac37-f66f-253c-2d41"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Helfrost Pistol",
+        "id": "65e3-f788-d942-0ef0",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 6,
+        "type": "upgrade",
+        "infoLinks": [
+          {"name": "Torrent", "id": "4df7-3f8a-ab26-0730", "hidden": false, "targetId": "5edf-d619-23e0-9b56", "type": "rule"},
+          {"name": "Close-quarters", "id": "8873-c44d-ee7b-4ab2", "hidden": false, "targetId": "5238-5ad4-52f7-6eb4", "type": "rule"}
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "29ef-671c-cd27-d137",
+                "childName": "Faction: Space Wolves",
+                "field": "selections",
+                "scope": "ancestor",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "➤ Helfrost Pistol - Dispersed",
+            "id": "1fa1-ebde-d372-de22",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "12\"", "typeId": "9896-9419-16a1-92fc"},
+              {"name": "A", "$text": "3", "typeId": "3bb-c35f-f54-fb08"},
+              {"name": "BS", "$text": "-", "typeId": "94d-8a98-cf90-183e"},
+              {"name": "S", "$text": "4", "typeId": "2229-f494-25db-c5d3"},
+              {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
+              {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
+              {"name": "Keywords", "$text": "Close-Quarters, Torrent", "typeId": "7f1b-8591-2fcf-d01c"},
+              {"name": "Weapon Type", "$text": "Frost, Flame", "typeId": "d9da-56f2-8362-c7d8"}
+            ]
+          },
+          {
+            "name": "➤ Helfrost Pistol - Focused",
+            "id": "8af0-ee19-32fd-0a0f",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "12\"", "typeId": "9896-9419-16a1-92fc"},
+              {"name": "A", "$text": "1", "typeId": "3bb-c35f-f54-fb08"},
+              {"name": "BS", "$text": "2+", "typeId": "94d-8a98-cf90-183e"},
+              {"name": "S", "$text": "6", "typeId": "2229-f494-25db-c5d3"},
+              {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
+              {"name": "D", "$text": "3", "typeId": "a354-c1c8-a745-f9e3"},
+              {"name": "Keywords", "$text": "Close-Quarters", "typeId": "7f1b-8591-2fcf-d01c"},
+              {"name": "Weapon Type", "$text": "Frost", "typeId": "d9da-56f2-8362-c7d8"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Tempest Hammer",
+        "id": "e6c7-e995-4bce-56f6",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 6,
+        "type": "upgrade",
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "29ef-671c-cd27-d137",
+                "childName": "Faction: Space Wolves",
+                "field": "selections",
+                "scope": "ancestor",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Tempest Hammer",
+            "id": "f205-904d-8466-3c5d",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+              {"name": "A", "$text": "3", "typeId": "2337-daa1-6682-b110"},
+              {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
+              {"name": "S", "$text": "8", "typeId": "ab33-d393-96ce-ccba"},
+              {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
+              {"name": "D", "$text": "3", "typeId": "3254-9fe6-d824-513e"},
+              {"name": "Keywords", "$text": "", "typeId": "893f-9000-ccf7-648e"},
+              {"name": "Weapon Type", "$text": "Frost, Power", "typeId": "ac37-f66f-253c-2d41"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Crozius Arcanum",
+        "id": "1f2e-b63f-544d-0f1a",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Crozius Arcanum",
+            "id": "23d8-a8f8-d1d4-69e1",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+              {"name": "A", "$text": "5", "typeId": "2337-daa1-6682-b110"},
+              {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
+              {"name": "S", "$text": "6", "typeId": "ab33-d393-96ce-ccba"},
+              {"name": "AP", "$text": "-1", "typeId": "41a0-1301-112a-e2f2"},
+              {"name": "D", "$text": "2", "typeId": "3254-9fe6-d824-513e"},
+              {"name": "Keywords", "$text": "", "typeId": "893f-9000-ccf7-648e"},
+              {"name": "Weapon Type", "$text": "Power", "typeId": "ac37-f66f-253c-2d41"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Bolt Carbine",
+        "id": "3ea2-c592-28a0-d59c",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {"name": "Rapid Fire", "id": "2c33-194f-1551-1a28", "hidden": false, "targetId": "c5c8-8b58-b8b6-7786", "type": "rule"},
+          {"name": "Assault", "id": "046e-ad8a-9593-1e10", "hidden": false, "targetId": "fc8a-8c24-bae9-cc1c", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Bolt Carbine",
+            "id": "d5b5-5959-64cf-62aa",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "24\"", "typeId": "9896-9419-16a1-92fc"},
+              {"name": "A", "$text": "3", "typeId": "3bb-c35f-f54-fb08"},
+              {"name": "BS", "$text": "2+", "typeId": "94d-8a98-cf90-183e"},
+              {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
+              {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
+              {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
+              {"name": "Keywords", "$text": "Rapid Fire 1, Assault", "typeId": "7f1b-8591-2fcf-d01c"},
+              {"name": "Weapon Type", "$text": "Bolt", "typeId": "d9da-56f2-8362-c7d8"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Anzuq",
+        "id": "0ea1-6ed6-0ca2-d159",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 5,
+        "type": "upgrade",
+        "infoLinks": [
+          {"name": "Devastating Wounds", "id": "d9ed-7db5-a39b-b6ee", "hidden": false, "targetId": "be1e-ac8e-1e2c-3528", "type": "rule"},
+          {"name": "Close-quarters", "id": "c9b3-58cf-59a5-0ce1", "hidden": false, "targetId": "5238-5ad4-52f7-6eb4", "type": "rule"},
+          {"name": "Anti", "id": "91de-97e3-8eff-ad2b", "hidden": false, "targetId": "4111-82e3-9444-e942", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Anzuq",
+            "id": "ca8f-7d3b-ad7b-91ff",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "18\"", "typeId": "9896-9419-16a1-92fc"},
+              {"name": "A", "$text": "2", "typeId": "3bb-c35f-f54-fb08"},
+              {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
+              {"name": "S", "$text": "4", "typeId": "2229-f494-25db-c5d3"},
+              {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
+              {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
+              {"name": "Keywords", "$text": "Devastating Wounds [Infantry], Close-Quarters, Anti-infantry 4+", "typeId": "7f1b-8591-2fcf-d01c"},
+              {"name": "Weapon Type", "$text": "Companion, Unqiue", "typeId": "d9da-56f2-8362-c7d8"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Moonfang",
+        "id": "dbde-ceb9-1287-a17f",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 5,
+        "type": "upgrade",
+        "infoLinks": [
+          {"name": "Devastating Wounds", "id": "4f49-1120-48e7-b97a", "hidden": false, "targetId": "be1e-ac8e-1e2c-3528", "type": "rule"},
+          {"name": "Precision", "id": "a252-747b-a3f8-017e", "hidden": false, "targetId": "9143-31ae-e0a6-6007", "type": "rule"},
+          {"name": "Anti", "id": "3b3f-42e3-6fbc-53e1", "hidden": false, "targetId": "4111-82e3-9444-e942", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Moonfang",
+            "id": "0df1-ffda-5584-4b2e",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+              {"name": "A", "$text": "6", "typeId": "2337-daa1-6682-b110"},
+              {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
+              {"name": "S", "$text": "6", "typeId": "ab33-d393-96ce-ccba"},
+              {"name": "AP", "$text": "-3", "typeId": "41a0-1301-112a-e2f2"},
+              {"name": "D", "$text": "2", "typeId": "3254-9fe6-d824-513e"},
+              {"name": "Keywords", "$text": "Anti-Character 5+, Devastating Wounds, Precision", "typeId": "893f-9000-ccf7-648e"},
+              {"name": "Weapon Type", "$text": "Power, Unqiue", "typeId": "ac37-f66f-253c-2d41"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Stormtooth",
+        "id": "8d32-d7ce-e28a-2f87",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 5,
+        "type": "upgrade",
+        "infoLinks": [
+          {"name": "Lance", "id": "b354-8dea-877b-fc33", "hidden": false, "targetId": "2ebc-abdf-8129-6c57", "type": "rule"},
+          {"name": "Anti", "id": "c3e6-0b97-567a-1a89", "hidden": false, "targetId": "4111-82e3-9444-e942", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Stormtooth",
+            "id": "dd99-ed96-0092-21d2",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+              {"name": "A", "$text": "6", "typeId": "2337-daa1-6682-b110"},
+              {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
+              {"name": "S", "$text": "7", "typeId": "ab33-d393-96ce-ccba"},
+              {"name": "AP", "$text": "-3", "typeId": "41a0-1301-112a-e2f2"},
+              {"name": "D", "$text": "2", "typeId": "3254-9fe6-d824-513e"},
+              {"name": "Keywords", "$text": "Anti-Monster/Vehicle 4+, Lance", "typeId": "893f-9000-ccf7-648e"},
+              {"name": "Weapon Type", "$text": "Power, Unquie", "typeId": "ac37-f66f-253c-2d41"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Runic Stave",
+        "id": "b52c-c1a9-b551-de66",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 6,
+        "type": "upgrade",
+        "infoLinks": [{"name": "Psychic", "id": "f99f-8ca8-950f-2325", "hidden": false, "targetId": "e9c4-2bb8-12ee-cd1b", "type": "rule"}],
+        "profiles": [
+          {
+            "name": "Runic Stave",
+            "id": "fc1e-bdeb-3e03-479d",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+              {"name": "A", "$text": "3", "typeId": "2337-daa1-6682-b110"},
+              {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
+              {"name": "S", "$text": "6", "typeId": "ab33-d393-96ce-ccba"},
+              {"name": "AP", "$text": "-1", "typeId": "41a0-1301-112a-e2f2"},
+              {"name": "D", "$text": "2", "typeId": "3254-9fe6-d824-513e"},
+              {"name": "Keywords", "$text": "Psychic", "typeId": "893f-9000-ccf7-648e"},
+              {"name": "Weapon Type", "$text": "Psychic", "typeId": "ac37-f66f-253c-2d41"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Stormfrag Auto-launcher",
+        "id": "7751-17b1-07f0-38cf",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 6,
+        "type": "upgrade",
+        "infoLinks": [
+          {"name": "Blast", "id": "b89f-b78c-311f-13a6", "hidden": false, "targetId": "6c1f-1cf7-ff25-c99e", "type": "rule"},
+          {"name": "Assault", "id": "6ce3-01eb-350f-4845", "hidden": false, "targetId": "fc8a-8c24-bae9-cc1c", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Stormfrag Auto-launcher",
+            "id": "1aa6-f880-6d23-6325",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "12\"", "typeId": "9896-9419-16a1-92fc"},
+              {"name": "A", "$text": "2", "typeId": "3bb-c35f-f54-fb08"},
+              {"name": "BS", "$text": "2+", "typeId": "94d-8a98-cf90-183e"},
+              {"name": "S", "$text": "4", "typeId": "2229-f494-25db-c5d3"},
+              {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
+              {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
+              {"name": "Keywords", "$text": "Blast 1, Assault", "typeId": "7f1b-8591-2fcf-d01c"},
+              {"name": "Weapon Type", "$text": "Explosive, Frost", "typeId": "d9da-56f2-8362-c7d8"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Wulfen Weapons",
+        "id": "13a0-85da-a021-9e9f",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 6,
+        "type": "upgrade",
+        "infoLinks": [{"name": "Sustained Hits", "id": "0a94-d42f-2b25-ad5a", "hidden": false, "targetId": "1897-c22c-9597-12b1", "type": "rule"}],
+        "profiles": [
+          {
+            "name": "Wulfen Weapons",
+            "id": "1783-d034-987f-a7ab",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+              {"name": "A", "$text": "3", "typeId": "2337-daa1-6682-b110"},
+              {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
+              {"name": "S", "$text": "6", "typeId": "ab33-d393-96ce-ccba"},
+              {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
+              {"name": "D", "$text": "2", "typeId": "3254-9fe6-d824-513e"},
+              {"name": "Keywords", "$text": "Sustained Hits 1", "typeId": "893f-9000-ccf7-648e"},
+              {"name": "Weapon Type", "$text": "Close-Combat", "typeId": "ac37-f66f-253c-2d41"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Great Wolf Claw",
+        "id": "0c80-4de2-e041-65fa",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 6,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Melee Weapon", "id": "0047-701f-ec7e-9343", "hidden": false, "primary": false, "targetId": "ccdd-3987-11ed-90cd"}],
+        "profiles": [
+          {
+            "name": "Great Wolf Claw",
+            "id": "bf31-da2b-2924-3420",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+              {"name": "A", "$text": "6", "typeId": "2337-daa1-6682-b110"},
+              {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
+              {"name": "S", "$text": "10", "typeId": "ab33-d393-96ce-ccba"},
+              {"name": "AP", "$text": "-3", "typeId": "41a0-1301-112a-e2f2"},
+              {"name": "D", "$text": "3", "typeId": "3254-9fe6-d824-513e"},
+              {"name": "Keywords", "$text": "", "typeId": "893f-9000-ccf7-648e"},
+              {"name": "Weapon Type", "$text": "Power", "typeId": "ac37-f66f-253c-2d41"}
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "In-Built weapon",
+            "id": "1b9e-d170-2f51-9e32",
+            "hidden": false,
+            "constraints": [
+              {"id": "715b-1928-ea30-0dee", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "aea7-ed51-7b72-e406", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
+            "entryLinks": [
+              {
+                "name": "Combi-Bolter and Varients",
+                "id": "0828-b078-fafa-d2b4",
+                "hidden": false,
+                "import": true,
+                "targetId": "330d-3d98-7a61-c9db",
+                "type": "selectionEntryGroup"
+              },
+              {
+                "name": "Heavy Flamer and Varients",
+                "id": "4701-46bf-4fbf-bcc2",
+                "hidden": false,
+                "import": true,
+                "targetId": "593a-3255-07bd-ee1d",
+                "type": "selectionEntryGroup"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Fenrisian Great Axe",
+        "id": "f0eb-9c31-423b-08e1",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 6,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Melee Weapon", "id": "6a85-aa6f-9729-bc9b", "hidden": false, "primary": false, "targetId": "ccdd-3987-11ed-90cd"}],
+        "profiles": [
+          {
+            "name": "➤ Fenrisian Great Axe - Sweep",
+            "id": "b2a1-da3c-417d-7741",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+              {"name": "A", "$text": "12", "typeId": "2337-daa1-6682-b110"},
+              {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
+              {"name": "S", "$text": "6", "typeId": "ab33-d393-96ce-ccba"},
+              {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
+              {"name": "D", "$text": "1", "typeId": "3254-9fe6-d824-513e"},
+              {"name": "Keywords", "$text": "", "typeId": "893f-9000-ccf7-648e"},
+              {"name": "Weapon Type", "$text": "Frost, Power", "typeId": "ac37-f66f-253c-2d41"}
+            ]
+          },
+          {
+            "name": "➤ Fenrisian Great Axe - Strike",
+            "id": "8685-4a27-80da-f92b",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+              {"name": "A", "$text": "6", "typeId": "2337-daa1-6682-b110"},
+              {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
+              {"name": "S", "$text": "10", "typeId": "ab33-d393-96ce-ccba"},
+              {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
+              {"name": "D", "$text": "D3+3", "typeId": "3254-9fe6-d824-513e"},
+              {"name": "Keywords", "$text": "", "typeId": "893f-9000-ccf7-648e"},
+              {"name": "Weapon Type", "$text": "Frost, Power", "typeId": "ac37-f66f-253c-2d41"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ultramar's Scorn",
+        "id": "d4c6-a822-b6b8-302b",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 13,
+        "type": "upgrade",
+        "infoLinks": [{"name": "Anti", "id": "b707-bc61-8148-2330", "hidden": false, "targetId": "4111-82e3-9444-e942", "type": "rule"}],
+        "profiles": [
+          {
+            "name": "Ultramar's Scorn",
+            "id": "2ce9-550c-83ed-5924",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+              {"name": "A", "$text": "8", "typeId": "2337-daa1-6682-b110"},
+              {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
+              {"name": "S", "$text": "5", "typeId": "ab33-d393-96ce-ccba"},
+              {"name": "AP", "$text": "-1", "typeId": "41a0-1301-112a-e2f2"},
+              {"name": "D", "$text": "2", "typeId": "3254-9fe6-d824-513e"},
+              {"name": "Keywords", "$text": "Anti-**non**-**monster**/**vehicle**", "typeId": "893f-9000-ccf7-648e"},
+              {"name": "Weapon Type", "$text": "Chain, Unqiue", "typeId": "ac37-f66f-253c-2d41"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Fury of Titus",
+        "id": "399b-7b86-ee31-05c4",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 13,
+        "type": "upgrade",
+        "infoLinks": [
+          {"name": "Heavy", "id": "6329-f139-b563-5da5", "hidden": false, "targetId": "1202-10a8-78e9-4c67", "type": "rule"},
+          {"name": "Assault", "id": "db4c-c2e2-5d01-8907", "hidden": false, "targetId": "fc8a-8c24-bae9-cc1c", "type": "rule"},
+          {"name": "Rapid Fire", "id": "0789-4318-aad4-a491", "hidden": false, "targetId": "c5c8-8b58-b8b6-7786", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Fury of Titus",
+            "id": "1e2b-dd02-eaa4-c456",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "24\"", "typeId": "9896-9419-16a1-92fc"},
+              {"name": "A", "$text": "2", "typeId": "3bb-c35f-f54-fb08"},
+              {"name": "BS", "$text": "2+", "typeId": "94d-8a98-cf90-183e"},
+              {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
+              {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
+              {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
+              {"name": "Keywords", "$text": "Assault, Rapid Fire 1, Heavy", "typeId": "7f1b-8591-2fcf-d01c"},
+              {"name": "Weapon Type", "$text": "Bolt, Unquie", "typeId": "d9da-56f2-8362-c7d8"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Talassarian Tempest Blade",
+        "id": "b2f1-d7ca-bcfc-77f4",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 13,
+        "type": "upgrade",
+        "infoLinks": [
+          {"name": "Sustained Hits", "id": "2444-7f14-bf2f-927d", "hidden": false, "targetId": "1897-c22c-9597-12b1", "type": "rule"},
+          {"name": "Devastating Wounds", "id": "fa09-a4a8-5681-6348", "hidden": false, "targetId": "be1e-ac8e-1e2c-3528", "type": "rule"},
+          {"name": "Precision", "id": "f3e4-4d11-dc60-1dff", "hidden": false, "targetId": "9143-31ae-e0a6-6007", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "➤ Talassarian Tempest Blade - Stike",
+            "id": "e125-9742-7d09-a535",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+              {"name": "A", "$text": "4", "typeId": "2337-daa1-6682-b110"},
+              {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
+              {"name": "S", "$text": "6", "typeId": "ab33-d393-96ce-ccba"},
+              {"name": "AP", "$text": "-3", "typeId": "41a0-1301-112a-e2f2"},
+              {"name": "D", "$text": "3", "typeId": "3254-9fe6-d824-513e"},
+              {"name": "Keywords", "$text": "Devastating Wounds", "typeId": "893f-9000-ccf7-648e"},
+              {"name": "Weapon Type", "$text": "Power, Unquie", "typeId": "ac37-f66f-253c-2d41"}
+            ]
+          },
+          {
+            "name": "➤ Talassarian Tempest Blade - Coup de Grace",
+            "id": "0f09-709c-a0f6-a630",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+              {"name": "A", "$text": "6", "typeId": "2337-daa1-6682-b110"},
+              {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
+              {"name": "S", "$text": "5", "typeId": "ab33-d393-96ce-ccba"},
+              {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
+              {"name": "D", "$text": "2", "typeId": "3254-9fe6-d824-513e"},
+              {"name": "Keywords", "$text": "Precision", "typeId": "893f-9000-ccf7-648e"},
+              {"name": "Weapon Type", "$text": "Power, Unquie", "typeId": "ac37-f66f-253c-2d41"}
+            ]
+          },
+          {
+            "name": "➤ Talassarian Tempest Blade - Sweep",
+            "id": "f5ed-9f6c-ab60-9a36",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+              {"name": "A", "$text": "9", "typeId": "2337-daa1-6682-b110"},
+              {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
+              {"name": "S", "$text": "5", "typeId": "ab33-d393-96ce-ccba"},
+              {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
+              {"name": "D", "$text": "1", "typeId": "3254-9fe6-d824-513e"},
+              {"name": "Keywords", "$text": "Sustained Hits 1", "typeId": "893f-9000-ccf7-648e"},
+              {"name": "Weapon Type", "$text": "Power, Unquie", "typeId": "ac37-f66f-253c-2d41"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Artisan Plasma Pistol",
+        "id": "e73c-6fbf-0d1e-72fe",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [{"name": "Close-quarters", "id": "30f1-adc8-9f95-b279", "hidden": false, "targetId": "5238-5ad4-52f7-6eb4", "type": "rule"}],
+        "profiles": [
+          {
+            "name": "Artisan Plasma Pistol",
+            "id": "e529-1146-077e-d244",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "12\"", "typeId": "9896-9419-16a1-92fc"},
+              {"name": "A", "$text": "1", "typeId": "3bb-c35f-f54-fb08"},
+              {"name": "BS", "$text": "2+", "typeId": "94d-8a98-cf90-183e"},
+              {"name": "S", "$text": "8", "typeId": "2229-f494-25db-c5d3"},
+              {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
+              {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
+              {"name": "Keywords", "$text": "Close-Quarters", "typeId": "7f1b-8591-2fcf-d01c"},
+              {"name": "Weapon Type", "$text": "Plasma, Unqiue", "typeId": "d9da-56f2-8362-c7d8"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Gauntlets of ultramar",
+        "id": "bd83-f67e-36e6-f09a",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 13,
+        "type": "upgrade",
+        "infoLinks": [
+          {"name": "Extra Attacks", "id": "9aa4-9390-9b68-730c", "hidden": false, "targetId": "115b-79dc-f723-d761", "type": "rule"},
+          {"name": "Close-quarters", "id": "2f44-df27-374f-a1de", "hidden": false, "targetId": "5238-5ad4-52f7-6eb4", "type": "rule"},
+          {"name": "Twin-linked", "id": "649b-8859-f1ad-1bd8", "hidden": false, "targetId": "cf93-ad4d-2f08-a79d", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Gauntlets of ultramar",
+            "id": "744f-9529-3bf7-2918",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "18\"", "typeId": "9896-9419-16a1-92fc"},
+              {"name": "A", "$text": "4", "typeId": "3bb-c35f-f54-fb08"},
+              {"name": "BS", "$text": "2+", "typeId": "94d-8a98-cf90-183e"},
+              {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
+              {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
+              {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
+              {"name": "Keywords", "$text": "Close-Quarters, Twin-Linked", "typeId": "7f1b-8591-2fcf-d01c"},
+              {"name": "Weapon Type", "$text": "Bolt, Unqiue", "typeId": "d9da-56f2-8362-c7d8"}
+            ]
+          },
+          {
+            "name": "Gauntlets of ultramar",
+            "id": "4ca8-22f0-a44e-c0e6",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+              {"name": "A", "$text": "6", "typeId": "2337-daa1-6682-b110"},
+              {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
+              {"name": "S", "$text": "10", "typeId": "ab33-d393-96ce-ccba"},
+              {"name": "AP", "$text": "-3", "typeId": "41a0-1301-112a-e2f2"},
+              {"name": "D", "$text": "3", "typeId": "3254-9fe6-d824-513e"},
+              {"name": "Keywords", "$text": "Twin-Linked", "typeId": "893f-9000-ccf7-648e"},
+              {"name": "Weapon Type", "$text": "Power, Unquie", "typeId": "ac37-f66f-253c-2d41"}
+            ]
+          },
+          {
+            "name": "Gauntlets of ultramar - Overhead Smash",
+            "id": "f5df-55be-ba1d-037f",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+              {"name": "A", "$text": "1", "typeId": "2337-daa1-6682-b110"},
+              {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
+              {"name": "S", "$text": "14", "typeId": "ab33-d393-96ce-ccba"},
+              {"name": "AP", "$text": "-3", "typeId": "41a0-1301-112a-e2f2"},
+              {"name": "D", "$text": "D3+3", "typeId": "3254-9fe6-d824-513e"},
+              {"name": "Keywords", "$text": "Extra Attacks, Twin-Linked", "typeId": "893f-9000-ccf7-648e"},
+              {"name": "Weapon Type", "$text": "Power, Unquie", "typeId": "ac37-f66f-253c-2d41"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Rod of Tigarius",
+        "id": "1ba2-37c6-82b2-f7c4",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 13,
+        "type": "upgrade",
+        "infoLinks": [{"name": "Psychic", "id": "22c7-5490-7704-7b66", "hidden": false, "targetId": "e9c4-2bb8-12ee-cd1b", "type": "rule"}],
+        "profiles": [
+          {
+            "name": "Rod of Tigarius",
+            "id": "c575-61b1-0db4-3f08",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+              {"name": "A", "$text": "5", "typeId": "2337-daa1-6682-b110"},
+              {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
+              {"name": "S", "$text": "7", "typeId": "ab33-d393-96ce-ccba"},
+              {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
+              {"name": "D", "$text": "2", "typeId": "3254-9fe6-d824-513e"},
+              {"name": "Keywords", "$text": "Psychic", "typeId": "893f-9000-ccf7-648e"},
+              {"name": "Weapon Type", "$text": "Psychic, Power", "typeId": "ac37-f66f-253c-2d41"}
             ]
           }
         ]
@@ -13244,6 +15055,44 @@
                 ]
               }
             ]
+          },
+          {
+            "name": "Tempest Hammer",
+            "id": "7093-3c81-c40f-e037",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 4,
+            "targetId": "e6c7-e995-4bce-56f6",
+            "type": "selectionEntry",
+            "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 15}],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [{"childId": "9cfd-1c32-585f-7d5c", "childName": "Character", "field": "selections", "scope": "ancestor", "shared": true, "type": "notInstanceOf", "value": 1}]
+                  }
+                ]
+              },
+              {
+                "affects": "profiles.Melee Weapons",
+                "field": "95d1-95f-45b4-11d6",
+                "type": "increment",
+                "value": 1,
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {"childId": "740a-892c-8958-defa", "childName": "Terminator", "field": "selections", "scope": "ancestor", "shared": true, "type": "notInstanceOf", "value": 1},
+                      {"childId": "cf47-a0d7-7207-29dc", "childName": "Infantry", "field": "selections", "scope": "ancestor", "shared": true, "type": "instanceOf", "value": 1}
+                    ]
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -13587,6 +15436,24 @@
             "targetId": "98ae-a3af-456d-cd99",
             "type": "selectionEntry",
             "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 2}]
+          },
+          {
+            "name": "Helfrost Pistol",
+            "id": "d30b-59e2-1379-7783",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 14,
+            "targetId": "65e3-f788-d942-0ef0",
+            "type": "selectionEntry",
+            "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 2}],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [{"childId": "9cfd-1c32-585f-7d5c", "childName": "Character", "field": "selections", "scope": "ancestor", "shared": true, "type": "notInstanceOf", "value": 1}]
+              }
+            ]
           }
         ]
       },
@@ -13613,6 +15480,15 @@
             "import": true,
             "sortIndex": 14,
             "targetId": "e342-c7a1-5bc5-d19e",
+            "type": "selectionEntry"
+          },
+          {
+            "name": "Helfrost Cannon",
+            "id": "8f33-0908-c96b-c06f",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 14,
+            "targetId": "7132-58e7-1126-e86a",
             "type": "selectionEntry"
           }
         ]
