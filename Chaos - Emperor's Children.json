@@ -310,7 +310,8 @@
           {"name": "S", "$text": "5", "typeId": "ab33-d393-96ce-ccba"},
           {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
           {"name": "D", "$text": "1", "typeId": "3254-9fe6-d824-513e"},
-          {"name": "Keywords", "typeId": "893f-9000-ccf7-648e"}
+          {"name": "Keywords", "typeId": "893f-9000-ccf7-648e"},
+          {"name": "Weapon Type", "$text": "", "typeId": "ac37-f66f-253c-2d41"}
         ]
       }
     ],
@@ -410,7 +411,8 @@
               {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
               {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "4+", "typeId": "55a7-5b54-c60d-11dc"},
-              {"name": "Base", "$text": "50mm", "typeId": "nr-base-size"}
+              {"name": "Base", "$text": "", "typeId": "nr-base-size"},
+              {"name": "Transport Space", "$text": "", "typeId": "066b-99aa-fbd6-9a44"}
             ]
           },
           {
@@ -476,7 +478,8 @@
                   {"name": "S", "$text": "8", "typeId": "ab33-d393-96ce-ccba"},
                   {"name": "AP", "$text": "-3", "typeId": "41a0-1301-112a-e2f2"},
                   {"name": "D", "$text": "3", "typeId": "3254-9fe6-d824-513e"},
-                  {"name": "Keywords", "$text": "Precision", "typeId": "893f-9000-ccf7-648e"}
+                  {"name": "Keywords", "$text": "Precision", "typeId": "893f-9000-ccf7-648e"},
+                  {"name": "Weapon Type", "$text": "", "typeId": "ac37-f66f-253c-2d41"}
                 ]
               }
             ]
@@ -506,7 +509,8 @@
                   {"name": "S", "$text": "4", "typeId": "ab33-d393-96ce-ccba"},
                   {"name": "AP", "$text": "-1", "typeId": "41a0-1301-112a-e2f2"},
                   {"name": "D", "$text": "1", "typeId": "3254-9fe6-d824-513e"},
-                  {"name": "Keywords", "$text": "Sustained Hits 1", "typeId": "893f-9000-ccf7-648e"}
+                  {"name": "Keywords", "$text": "Sustained Hits 1", "typeId": "893f-9000-ccf7-648e"},
+                  {"name": "Weapon Type", "$text": "", "typeId": "ac37-f66f-253c-2d41"}
                 ]
               }
             ]
@@ -639,7 +643,8 @@
               {"name": "LD", "$text": "5+", "typeId": "58d2-b879-49c7-43bc"},
               {"name": "OC", "$text": "6", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "4+", "typeId": "55a7-5b54-c60d-11dc"},
-              {"name": "Base", "$text": "130mm", "typeId": "nr-base-size"}
+              {"name": "Base", "$text": "", "typeId": "nr-base-size"},
+              {"name": "Transport Space", "$text": "", "typeId": "066b-99aa-fbd6-9a44"}
             ]
           },
           {
@@ -733,7 +738,8 @@
                   {"name": "S", "$text": "8", "typeId": "2229-f494-25db-c5d3"},
                   {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
                   {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
-                  {"name": "Keywords", "$text": "Sustained Hits 1", "typeId": "7f1b-8591-2fcf-d01c"}
+                  {"name": "Keywords", "$text": "Sustained Hits 1", "typeId": "7f1b-8591-2fcf-d01c"},
+                  {"name": "Weapon Type", "$text": "", "typeId": "d9da-56f2-8362-c7d8"}
                 ]
               }
             ]
@@ -763,7 +769,8 @@
                   {"name": "S", "$text": "6", "typeId": "ab33-d393-96ce-ccba"},
                   {"name": "AP", "$text": "-1", "typeId": "41a0-1301-112a-e2f2"},
                   {"name": "D", "$text": "1", "typeId": "3254-9fe6-d824-513e"},
-                  {"name": "Keywords", "$text": "Extra Attacks", "typeId": "893f-9000-ccf7-648e"}
+                  {"name": "Keywords", "$text": "Extra Attacks", "typeId": "893f-9000-ccf7-648e"},
+                  {"name": "Weapon Type", "$text": "", "typeId": "ac37-f66f-253c-2d41"}
                 ]
               }
             ]
@@ -793,7 +800,8 @@
                   {"name": "S", "$text": "14", "typeId": "ab33-d393-96ce-ccba"},
                   {"name": "AP", "$text": "-3", "typeId": "41a0-1301-112a-e2f2"},
                   {"name": "D", "$text": "D6+1", "typeId": "3254-9fe6-d824-513e"},
-                  {"name": "Keywords", "$text": "Sustained Hits 1", "typeId": "893f-9000-ccf7-648e"}
+                  {"name": "Keywords", "$text": "Sustained Hits 1", "typeId": "893f-9000-ccf7-648e"},
+                  {"name": "Weapon Type", "$text": "", "typeId": "ac37-f66f-253c-2d41"}
                 ]
               },
               {
@@ -809,7 +817,8 @@
                   {"name": "S", "$text": "8", "typeId": "ab33-d393-96ce-ccba"},
                   {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
                   {"name": "D", "$text": "2", "typeId": "3254-9fe6-d824-513e"},
-                  {"name": "Keywords", "$text": "Sustained Hits 1", "typeId": "893f-9000-ccf7-648e"}
+                  {"name": "Keywords", "$text": "Sustained Hits 1", "typeId": "893f-9000-ccf7-648e"},
+                  {"name": "Weapon Type", "$text": "", "typeId": "ac37-f66f-253c-2d41"}
                 ]
               }
             ]
@@ -1168,7 +1177,8 @@
               {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
               {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "4+", "typeId": "55a7-5b54-c60d-11dc"},
-              {"name": "Base", "$text": "40mm", "typeId": "nr-base-size"}
+              {"name": "Base", "$text": "", "typeId": "nr-base-size"},
+              {"name": "Transport Space", "$text": "", "typeId": "066b-99aa-fbd6-9a44"}
             ]
           },
           {
@@ -1299,7 +1309,8 @@
                       {"name": "S", "$text": "5", "typeId": "ab33-d393-96ce-ccba"},
                       {"name": "AP", "$text": "0", "typeId": "41a0-1301-112a-e2f2"},
                       {"name": "D", "$text": "1", "typeId": "3254-9fe6-d824-513e"},
-                      {"name": "Keywords", "$text": "", "typeId": "893f-9000-ccf7-648e"}
+                      {"name": "Keywords", "$text": "", "typeId": "893f-9000-ccf7-648e"},
+                      {"name": "Weapon Type", "$text": "", "typeId": "ac37-f66f-253c-2d41"}
                     ]
                   }
                 ],
@@ -1415,7 +1426,8 @@
                           {"name": "S", "$text": "4", "typeId": "ab33-d393-96ce-ccba"},
                           {"name": "AP", "$text": "-1", "typeId": "41a0-1301-112a-e2f2"},
                           {"name": "D", "$text": "1", "typeId": "3254-9fe6-d824-513e"},
-                          {"name": "Keywords", "$text": "Extra Attacks", "typeId": "893f-9000-ccf7-648e"}
+                          {"name": "Keywords", "$text": "Extra Attacks", "typeId": "893f-9000-ccf7-648e"},
+                          {"name": "Weapon Type", "$text": "", "typeId": "ac37-f66f-253c-2d41"}
                         ]
                       }
                     ],
@@ -1502,7 +1514,8 @@
                           {"name": "S", "$text": "7", "typeId": "ab33-d393-96ce-ccba"},
                           {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
                           {"name": "D", "$text": "2", "typeId": "3254-9fe6-d824-513e"},
-                          {"name": "Keywords", "$text": "Lance", "typeId": "893f-9000-ccf7-648e"}
+                          {"name": "Keywords", "$text": "Lance", "typeId": "893f-9000-ccf7-648e"},
+                          {"name": "Weapon Type", "$text": "", "typeId": "ac37-f66f-253c-2d41"}
                         ]
                       }
                     ],
@@ -1548,7 +1561,8 @@
                           {"name": "S", "$text": "5", "typeId": "ab33-d393-96ce-ccba"},
                           {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
                           {"name": "D", "$text": "2", "typeId": "3254-9fe6-d824-513e"},
-                          {"name": "Keywords", "$text": "Precision", "typeId": "893f-9000-ccf7-648e"}
+                          {"name": "Keywords", "$text": "Precision", "typeId": "893f-9000-ccf7-648e"},
+                          {"name": "Weapon Type", "$text": "", "typeId": "ac37-f66f-253c-2d41"}
                         ]
                       }
                     ],
@@ -1651,7 +1665,8 @@
               {"name": "S", "$text": "7", "typeId": "2229-f494-25db-c5d3"},
               {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
               {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
-              {"name": "Keywords", "$text": "Pistol", "typeId": "7f1b-8591-2fcf-d01c"}
+              {"name": "Keywords", "$text": "Pistol", "typeId": "7f1b-8591-2fcf-d01c"},
+              {"name": "Weapon Type", "$text": "", "typeId": "d9da-56f2-8362-c7d8"}
             ]
           },
           {
@@ -1667,7 +1682,8 @@
               {"name": "S", "$text": "8", "typeId": "2229-f494-25db-c5d3"},
               {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
               {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
-              {"name": "Keywords", "$text": "Hazardous, Pistol", "typeId": "7f1b-8591-2fcf-d01c"}
+              {"name": "Keywords", "$text": "Hazardous, Pistol", "typeId": "7f1b-8591-2fcf-d01c"},
+              {"name": "Weapon Type", "$text": "", "typeId": "d9da-56f2-8362-c7d8"}
             ]
           }
         ]
@@ -1708,7 +1724,8 @@
               {"name": "S", "$text": "8", "typeId": "ab33-d393-96ce-ccba"},
               {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
               {"name": "D", "$text": "2", "typeId": "3254-9fe6-d824-513e"},
-              {"name": "Keywords", "typeId": "893f-9000-ccf7-648e"}
+              {"name": "Keywords", "typeId": "893f-9000-ccf7-648e"},
+              {"name": "Weapon Type", "$text": "", "typeId": "ac37-f66f-253c-2d41"}
             ],
             "modifierGroups": [
               {
@@ -1779,7 +1796,8 @@
               {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
               {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
               {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
-              {"name": "Keywords", "$text": "Pistol", "typeId": "7f1b-8591-2fcf-d01c"}
+              {"name": "Keywords", "$text": "Pistol", "typeId": "7f1b-8591-2fcf-d01c"},
+              {"name": "Weapon Type", "$text": "", "typeId": "d9da-56f2-8362-c7d8"}
             ],
             "modifiers": [
               {
@@ -1839,7 +1857,8 @@
               {"name": "S", "$text": "4", "typeId": "ab33-d393-96ce-ccba"},
               {"name": "AP", "$text": "-1", "typeId": "41a0-1301-112a-e2f2"},
               {"name": "D", "$text": "1", "typeId": "3254-9fe6-d824-513e"},
-              {"name": "Keywords", "typeId": "893f-9000-ccf7-648e"}
+              {"name": "Keywords", "typeId": "893f-9000-ccf7-648e"},
+              {"name": "Weapon Type", "$text": "", "typeId": "ac37-f66f-253c-2d41"}
             ],
             "modifiers": [
               {
@@ -1887,7 +1906,8 @@
               {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
               {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
               {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
-              {"name": "Keywords", "$text": "Ignores Cover, Pistol", "typeId": "7f1b-8591-2fcf-d01c"}
+              {"name": "Keywords", "$text": "Ignores Cover, Pistol", "typeId": "7f1b-8591-2fcf-d01c"},
+              {"name": "Weapon Type", "$text": "", "typeId": "d9da-56f2-8362-c7d8"}
             ]
           }
         ]
@@ -2135,7 +2155,8 @@
               {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
               {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "4+", "typeId": "55a7-5b54-c60d-11dc"},
-              {"name": "Base", "$text": "40mm", "typeId": "nr-base-size"}
+              {"name": "Base", "$text": "", "typeId": "nr-base-size"},
+              {"name": "Transport Space", "$text": "", "typeId": "066b-99aa-fbd6-9a44"}
             ]
           },
           {
@@ -2258,7 +2279,8 @@
                           {"name": "S", "$text": "5", "typeId": "ab33-d393-96ce-ccba"},
                           {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
                           {"name": "D", "$text": "1", "typeId": "3254-9fe6-d824-513e"},
-                          {"name": "Keywords", "typeId": "893f-9000-ccf7-648e"}
+                          {"name": "Keywords", "typeId": "893f-9000-ccf7-648e"},
+                          {"name": "Weapon Type", "$text": "", "typeId": "ac37-f66f-253c-2d41"}
                         ]
                       }
                     ],
@@ -2347,7 +2369,8 @@
                               {"name": "S", "$text": "5", "typeId": "ab33-d393-96ce-ccba"},
                               {"name": "AP", "$text": "0", "typeId": "41a0-1301-112a-e2f2"},
                               {"name": "D", "$text": "1", "typeId": "3254-9fe6-d824-513e"},
-                              {"name": "Keywords", "$text": "", "typeId": "893f-9000-ccf7-648e"}
+                              {"name": "Keywords", "$text": "", "typeId": "893f-9000-ccf7-648e"},
+                              {"name": "Weapon Type", "$text": "", "typeId": "ac37-f66f-253c-2d41"}
                             ]
                           }
                         ],
@@ -2621,7 +2644,8 @@
               {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
               {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
-              {"name": "Base", "$text": "40mm", "typeId": "nr-base-size"}
+              {"name": "Base", "$text": "", "typeId": "nr-base-size"},
+              {"name": "Transport Space", "$text": "", "typeId": "066b-99aa-fbd6-9a44"}
             ]
           },
           {
@@ -2740,7 +2764,8 @@
                       {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
                       {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
                       {"name": "D", "$text": "D3", "typeId": "a354-c1c8-a745-f9e3"},
-                      {"name": "Keywords", "$text": "Psychic", "typeId": "7f1b-8591-2fcf-d01c"}
+                      {"name": "Keywords", "$text": "Psychic", "typeId": "7f1b-8591-2fcf-d01c"},
+                      {"name": "Weapon Type", "$text": "", "typeId": "d9da-56f2-8362-c7d8"}
                     ]
                   },
                   {
@@ -2756,7 +2781,8 @@
                       {"name": "S", "$text": "6", "typeId": "2229-f494-25db-c5d3"},
                       {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
                       {"name": "D", "$text": "D3", "typeId": "a354-c1c8-a745-f9e3"},
-                      {"name": "Keywords", "$text": "Devastating Wounds, Hazardous, Psychic", "typeId": "7f1b-8591-2fcf-d01c"}
+                      {"name": "Keywords", "$text": "Devastating Wounds, Hazardous, Psychic", "typeId": "7f1b-8591-2fcf-d01c"},
+                      {"name": "Weapon Type", "$text": "", "typeId": "d9da-56f2-8362-c7d8"}
                     ]
                   }
                 ],
@@ -2810,7 +2836,8 @@
                       {"name": "S", "$text": "6", "typeId": "ab33-d393-96ce-ccba"},
                       {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
                       {"name": "D", "$text": "D3", "typeId": "3254-9fe6-d824-513e"},
-                      {"name": "Keywords", "$text": "Psychic", "typeId": "893f-9000-ccf7-648e"}
+                      {"name": "Keywords", "$text": "Psychic", "typeId": "893f-9000-ccf7-648e"},
+                      {"name": "Weapon Type", "$text": "", "typeId": "ac37-f66f-253c-2d41"}
                     ]
                   }
                 ],
@@ -3096,7 +3123,8 @@
               {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
               {"name": "OC", "$text": "3", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "4+", "typeId": "55a7-5b54-c60d-11dc"},
-              {"name": "Base", "$text": "60mm", "typeId": "nr-base-size"}
+              {"name": "Base", "$text": "", "typeId": "nr-base-size"},
+              {"name": "Transport Space", "$text": "", "typeId": "066b-99aa-fbd6-9a44"}
             ]
           },
           {
@@ -3232,7 +3260,8 @@
               {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
               {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
               {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
-              {"name": "Keywords", "typeId": "7f1b-8591-2fcf-d01c"}
+              {"name": "Keywords", "typeId": "7f1b-8591-2fcf-d01c"},
+              {"name": "Weapon Type", "$text": "", "typeId": "d9da-56f2-8362-c7d8"}
             ]
           }
         ]
@@ -3262,7 +3291,8 @@
               {"name": "S", "$text": "8", "typeId": "ab33-d393-96ce-ccba"},
               {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
               {"name": "D", "$text": "3", "typeId": "3254-9fe6-d824-513e"},
-              {"name": "Keywords", "typeId": "893f-9000-ccf7-648e"}
+              {"name": "Keywords", "typeId": "893f-9000-ccf7-648e"},
+              {"name": "Weapon Type", "$text": "", "typeId": "ac37-f66f-253c-2d41"}
             ]
           },
           {
@@ -3278,7 +3308,8 @@
               {"name": "S", "$text": "6", "typeId": "ab33-d393-96ce-ccba"},
               {"name": "AP", "$text": "0", "typeId": "41a0-1301-112a-e2f2"},
               {"name": "D", "$text": "1", "typeId": "3254-9fe6-d824-513e"},
-              {"name": "Keywords", "typeId": "893f-9000-ccf7-648e"}
+              {"name": "Keywords", "typeId": "893f-9000-ccf7-648e"},
+              {"name": "Weapon Type", "$text": "", "typeId": "ac37-f66f-253c-2d41"}
             ]
           }
         ]
@@ -3543,7 +3574,8 @@
               {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
               {"name": "OC", "$text": "3", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "4+", "typeId": "55a7-5b54-c60d-11dc"},
-              {"name": "Base", "$text": "60mm", "typeId": "nr-base-size"}
+              {"name": "Base", "$text": "", "typeId": "nr-base-size"},
+              {"name": "Transport Space", "$text": "", "typeId": "066b-99aa-fbd6-9a44"}
             ]
           },
           {
@@ -3869,7 +3901,8 @@
               {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
               {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
-              {"name": "Base", "$text": "32mm", "typeId": "nr-base-size"}
+              {"name": "Base", "$text": "", "typeId": "nr-base-size"},
+              {"name": "Transport Space", "$text": "", "typeId": "066b-99aa-fbd6-9a44"}
             ]
           },
           {
@@ -4079,7 +4112,8 @@
                           {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
                           {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
                           {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
-                          {"name": "Keywords", "$text": "Precision", "typeId": "7f1b-8591-2fcf-d01c"}
+                          {"name": "Keywords", "$text": "Precision", "typeId": "7f1b-8591-2fcf-d01c"},
+                          {"name": "Weapon Type", "$text": "", "typeId": "d9da-56f2-8362-c7d8"}
                         ]
                       }
                     ]
@@ -4151,7 +4185,8 @@
                           {"name": "S", "$text": "7", "typeId": "2229-f494-25db-c5d3"},
                           {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
                           {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
-                          {"name": "Keywords", "$text": "Precision, Rapid Fire 1", "typeId": "7f1b-8591-2fcf-d01c"}
+                          {"name": "Keywords", "$text": "Precision, Rapid Fire 1", "typeId": "7f1b-8591-2fcf-d01c"},
+                          {"name": "Weapon Type", "$text": "", "typeId": "d9da-56f2-8362-c7d8"}
                         ]
                       },
                       {
@@ -4167,7 +4202,8 @@
                           {"name": "S", "$text": "8", "typeId": "2229-f494-25db-c5d3"},
                           {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
                           {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
-                          {"name": "Keywords", "$text": "Hazardous, Precision, Rapid Fire 1", "typeId": "7f1b-8591-2fcf-d01c"}
+                          {"name": "Keywords", "$text": "Hazardous, Precision, Rapid Fire 1", "typeId": "7f1b-8591-2fcf-d01c"},
+                          {"name": "Weapon Type", "$text": "", "typeId": "d9da-56f2-8362-c7d8"}
                         ]
                       }
                     ]
@@ -4237,7 +4273,8 @@
                           {"name": "S", "$text": "9", "typeId": "2229-f494-25db-c5d3"},
                           {"name": "AP", "$text": "-4", "typeId": "9ead-8a10-520-de15"},
                           {"name": "D", "$text": "D6", "typeId": "a354-c1c8-a745-f9e3"},
-                          {"name": "Keywords", "$text": "Melta 2, Precision", "typeId": "7f1b-8591-2fcf-d01c"}
+                          {"name": "Keywords", "$text": "Melta 2, Precision", "typeId": "7f1b-8591-2fcf-d01c"},
+                          {"name": "Weapon Type", "$text": "", "typeId": "d9da-56f2-8362-c7d8"}
                         ]
                       }
                     ]
@@ -4268,7 +4305,8 @@
               {"name": "S", "$text": "5", "typeId": "ab33-d393-96ce-ccba"},
               {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
               {"name": "D", "$text": "1", "typeId": "3254-9fe6-d824-513e"},
-              {"name": "Keywords", "typeId": "893f-9000-ccf7-648e"}
+              {"name": "Keywords", "typeId": "893f-9000-ccf7-648e"},
+              {"name": "Weapon Type", "$text": "", "typeId": "ac37-f66f-253c-2d41"}
             ],
             "modifiers": [
               {
@@ -4307,7 +4345,8 @@
               {"name": "S", "$text": "5", "typeId": "ab33-d393-96ce-ccba"},
               {"name": "AP", "$text": "0", "typeId": "41a0-1301-112a-e2f2"},
               {"name": "D", "$text": "1", "typeId": "3254-9fe6-d824-513e"},
-              {"name": "Keywords", "$text": "", "typeId": "893f-9000-ccf7-648e"}
+              {"name": "Keywords", "$text": "", "typeId": "893f-9000-ccf7-648e"},
+              {"name": "Weapon Type", "$text": "", "typeId": "ac37-f66f-253c-2d41"}
             ]
           }
         ]
@@ -4548,7 +4587,8 @@
               {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
               {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
-              {"name": "Base", "$text": "32mm", "typeId": "nr-base-size"}
+              {"name": "Base", "$text": "", "typeId": "nr-base-size"},
+              {"name": "Transport Space", "$text": "", "typeId": "066b-99aa-fbd6-9a44"}
             ]
           },
           {
@@ -4745,7 +4785,8 @@
                           {"name": "S", "$text": "5", "typeId": "ab33-d393-96ce-ccba"},
                           {"name": "AP", "$text": "-1", "typeId": "41a0-1301-112a-e2f2"},
                           {"name": "D", "$text": "1", "typeId": "3254-9fe6-d824-513e"},
-                          {"name": "Keywords", "$text": "Precision", "typeId": "893f-9000-ccf7-648e"}
+                          {"name": "Keywords", "$text": "Precision", "typeId": "893f-9000-ccf7-648e"},
+                          {"name": "Weapon Type", "$text": "", "typeId": "ac37-f66f-253c-2d41"}
                         ]
                       }
                     ]
@@ -5000,7 +5041,8 @@
               {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
               {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "5+", "typeId": "55a7-5b54-c60d-11dc"},
-              {"name": "Base", "$text": "40mm", "typeId": "nr-base-size"}
+              {"name": "Base", "$text": "", "typeId": "nr-base-size"},
+              {"name": "Transport Space", "$text": "", "typeId": "066b-99aa-fbd6-9a44"}
             ]
           },
           {
@@ -5076,7 +5118,8 @@
                       {"name": "S", "$text": "6", "typeId": "ab33-d393-96ce-ccba"},
                       {"name": "AP", "$text": "-3", "typeId": "41a0-1301-112a-e2f2"},
                       {"name": "D", "$text": "2", "typeId": "3254-9fe6-d824-513e"},
-                      {"name": "Keywords", "typeId": "893f-9000-ccf7-648e"}
+                      {"name": "Keywords", "typeId": "893f-9000-ccf7-648e"},
+                      {"name": "Weapon Type", "$text": "", "typeId": "ac37-f66f-253c-2d41"}
                     ]
                   }
                 ]
@@ -5566,7 +5609,8 @@
               {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
               {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "4+", "typeId": "55a7-5b54-c60d-11dc"},
-              {"name": "Base", "$text": "40mm", "typeId": "nr-base-size"}
+              {"name": "Base", "$text": "", "typeId": "nr-base-size"},
+              {"name": "Transport Space", "$text": "", "typeId": "066b-99aa-fbd6-9a44"}
             ]
           }
         ],
@@ -6391,7 +6435,8 @@
                               {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
                               {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
                               {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
-                              {"name": "Keywords", "$text": "Ignores Cover, Torrent", "typeId": "7f1b-8591-2fcf-d01c"}
+                              {"name": "Keywords", "$text": "Ignores Cover, Torrent", "typeId": "7f1b-8591-2fcf-d01c"},
+                              {"name": "Weapon Type", "$text": "", "typeId": "d9da-56f2-8362-c7d8"}
                             ]
                           }
                         ]
@@ -6422,7 +6467,8 @@
                               {"name": "S", "$text": "7", "typeId": "2229-f494-25db-c5d3"},
                               {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
                               {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
-                              {"name": "Keywords", "$text": "Devastating Wounds, Sustained Hits 1", "typeId": "7f1b-8591-2fcf-d01c"}
+                              {"name": "Keywords", "$text": "Devastating Wounds, Sustained Hits 1", "typeId": "7f1b-8591-2fcf-d01c"},
+                              {"name": "Weapon Type", "$text": "", "typeId": "d9da-56f2-8362-c7d8"}
                             ]
                           }
                         ]
@@ -6859,7 +6905,8 @@
               {"name": "S", "$text": "5", "typeId": "ab33-d393-96ce-ccba"},
               {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
               {"name": "D", "$text": "1", "typeId": "3254-9fe6-d824-513e"},
-              {"name": "Keywords", "$text": "Twin-linked", "typeId": "893f-9000-ccf7-648e"}
+              {"name": "Keywords", "$text": "Twin-linked", "typeId": "893f-9000-ccf7-648e"},
+              {"name": "Weapon Type", "$text": "", "typeId": "ac37-f66f-253c-2d41"}
             ],
             "modifiers": [
               {
@@ -6919,7 +6966,8 @@
               {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
               {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
               {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
-              {"name": "Keywords", "$text": "Rapid Fire 2", "typeId": "7f1b-8591-2fcf-d01c"}
+              {"name": "Keywords", "$text": "Rapid Fire 2", "typeId": "7f1b-8591-2fcf-d01c"},
+              {"name": "Weapon Type", "$text": "", "typeId": "d9da-56f2-8362-c7d8"}
             ]
           }
         ]
@@ -6961,7 +7009,8 @@
               {"name": "S", "$text": "8", "typeId": "ab33-d393-96ce-ccba"},
               {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
               {"name": "D", "$text": "2", "typeId": "3254-9fe6-d824-513e"},
-              {"name": "Keywords", "typeId": "893f-9000-ccf7-648e"}
+              {"name": "Keywords", "typeId": "893f-9000-ccf7-648e"},
+              {"name": "Weapon Type", "$text": "", "typeId": "ac37-f66f-253c-2d41"}
             ]
           }
         ]
@@ -7004,7 +7053,8 @@
               {"name": "S", "$text": "8", "typeId": "ab33-d393-96ce-ccba"},
               {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
               {"name": "D", "$text": "2", "typeId": "3254-9fe6-d824-513e"},
-              {"name": "Keywords", "$text": "Anti-VEHICLE 3+", "typeId": "893f-9000-ccf7-648e"}
+              {"name": "Keywords", "$text": "Anti-VEHICLE 3+", "typeId": "893f-9000-ccf7-648e"},
+              {"name": "Weapon Type", "$text": "", "typeId": "ac37-f66f-253c-2d41"}
             ]
           }
         ]
@@ -7050,7 +7100,8 @@
               {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
               {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
               {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
-              {"name": "Keywords", "$text": "Anti-INFANTRY 4+, Devastating Wounds, Rapid Fire 1", "typeId": "7f1b-8591-2fcf-d01c"}
+              {"name": "Keywords", "$text": "Anti-INFANTRY 4+, Devastating Wounds, Rapid Fire 1", "typeId": "7f1b-8591-2fcf-d01c"},
+              {"name": "Weapon Type", "$text": "", "typeId": "d9da-56f2-8362-c7d8"}
             ]
           }
         ]
@@ -7268,7 +7319,8 @@
               {"name": "LD", "$text": "7+", "typeId": "58d2-b879-49c7-43bc"},
               {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
-              {"name": "Base", "$text": "50mm", "typeId": "nr-base-size"}
+              {"name": "Base", "$text": "", "typeId": "nr-base-size"},
+              {"name": "Transport Space", "$text": "", "typeId": "066b-99aa-fbd6-9a44"}
             ]
           },
           {
@@ -7370,7 +7422,8 @@
                       {"name": "S", "$text": "5", "typeId": "ab33-d393-96ce-ccba"},
                       {"name": "AP", "$text": "-1", "typeId": "41a0-1301-112a-e2f2"},
                       {"name": "D", "$text": "2", "typeId": "3254-9fe6-d824-513e"},
-                      {"name": "Keywords", "typeId": "893f-9000-ccf7-648e"}
+                      {"name": "Keywords", "typeId": "893f-9000-ccf7-648e"},
+                      {"name": "Weapon Type", "$text": "", "typeId": "ac37-f66f-253c-2d41"}
                     ]
                   }
                 ]
@@ -7622,7 +7675,8 @@
               {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
               {"name": "OC", "$text": "5", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
-              {"name": "Base", "$text": "Hull", "typeId": "nr-base-size"}
+              {"name": "Base", "$text": "", "typeId": "nr-base-size"},
+              {"name": "Transport Space", "$text": "", "typeId": "066b-99aa-fbd6-9a44"}
             ]
           },
           {
@@ -7774,7 +7828,8 @@
                       {"name": "S", "$text": "8", "typeId": "ab33-d393-96ce-ccba"},
                       {"name": "AP", "$text": "0", "typeId": "41a0-1301-112a-e2f2"},
                       {"name": "D", "$text": "1", "typeId": "3254-9fe6-d824-513e"},
-                      {"name": "Keywords", "typeId": "893f-9000-ccf7-648e"}
+                      {"name": "Keywords", "typeId": "893f-9000-ccf7-648e"},
+                      {"name": "Weapon Type", "$text": "", "typeId": "ac37-f66f-253c-2d41"}
                     ]
                   }
                 ]
@@ -7828,7 +7883,8 @@
                       {"name": "S", "$text": "12", "typeId": "2229-f494-25db-c5d3"},
                       {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
                       {"name": "D", "$text": "D6+1", "typeId": "a354-c1c8-a745-f9e3"},
-                      {"name": "Keywords", "typeId": "7f1b-8591-2fcf-d01c"}
+                      {"name": "Keywords", "typeId": "7f1b-8591-2fcf-d01c"},
+                      {"name": "Weapon Type", "$text": "", "typeId": "d9da-56f2-8362-c7d8"}
                     ]
                   }
                 ]
@@ -7922,7 +7978,8 @@
               {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
               {"name": "AP", "$text": "0", "typeId": "9ead-8a10-520-de15"},
               {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
-              {"name": "Keywords", "$text": "Blast", "typeId": "7f1b-8591-2fcf-d01c"}
+              {"name": "Keywords", "$text": "Blast", "typeId": "7f1b-8591-2fcf-d01c"},
+              {"name": "Weapon Type", "$text": "", "typeId": "d9da-56f2-8362-c7d8"}
             ]
           }
         ]
@@ -7953,7 +8010,8 @@
               {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
               {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
               {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
-              {"name": "Keywords", "$text": "Sustained Hits 1, Twin-linked", "typeId": "7f1b-8591-2fcf-d01c"}
+              {"name": "Keywords", "$text": "Sustained Hits 1, Twin-linked", "typeId": "7f1b-8591-2fcf-d01c"},
+              {"name": "Weapon Type", "$text": "", "typeId": "d9da-56f2-8362-c7d8"}
             ]
           }
         ]
@@ -8276,7 +8334,8 @@
                   {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
                   {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
                   {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
-                  {"name": "Base", "$text": "40mm", "typeId": "nr-base-size"}
+                  {"name": "Base", "$text": "", "typeId": "nr-base-size"},
+                  {"name": "Transport Space", "$text": "", "typeId": "066b-99aa-fbd6-9a44"}
                 ]
               }
             ],
@@ -8361,7 +8420,8 @@
                               {"name": "S", "$text": "5", "typeId": "ab33-d393-96ce-ccba"},
                               {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
                               {"name": "D", "$text": "1", "typeId": "3254-9fe6-d824-513e"},
-                              {"name": "Keywords", "typeId": "893f-9000-ccf7-648e"}
+                              {"name": "Keywords", "typeId": "893f-9000-ccf7-648e"},
+                              {"name": "Weapon Type", "$text": "", "typeId": "ac37-f66f-253c-2d41"}
                             ]
                           }
                         ]
@@ -8397,7 +8457,8 @@
                               {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
                               {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
                               {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
-                              {"name": "Keywords", "$text": "Ignores Cover, Pistol", "typeId": "7f1b-8591-2fcf-d01c"}
+                              {"name": "Keywords", "$text": "Ignores Cover, Pistol", "typeId": "7f1b-8591-2fcf-d01c"},
+                              {"name": "Weapon Type", "$text": "", "typeId": "d9da-56f2-8362-c7d8"}
                             ]
                           }
                         ]
@@ -8526,7 +8587,8 @@
                       {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
                       {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
                       {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
-                      {"name": "Base", "$text": "40mm", "typeId": "nr-base-size"}
+                      {"name": "Base", "$text": "", "typeId": "nr-base-size"},
+                      {"name": "Transport Space", "$text": "", "typeId": "066b-99aa-fbd6-9a44"}
                     ]
                   }
                 ]
@@ -8591,7 +8653,8 @@
                       {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
                       {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
                       {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
-                      {"name": "Base", "$text": "40mm", "typeId": "nr-base-size"}
+                      {"name": "Base", "$text": "", "typeId": "nr-base-size"},
+                      {"name": "Transport Space", "$text": "", "typeId": "066b-99aa-fbd6-9a44"}
                     ]
                   }
                 ],
@@ -8643,7 +8706,8 @@
                           {"name": "S", "$text": "6", "typeId": "2229-f494-25db-c5d3"},
                           {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
                           {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
-                          {"name": "Keywords", "$text": "Ignores Cover", "typeId": "7f1b-8591-2fcf-d01c"}
+                          {"name": "Keywords", "$text": "Ignores Cover", "typeId": "7f1b-8591-2fcf-d01c"},
+                          {"name": "Weapon Type", "$text": "", "typeId": "d9da-56f2-8362-c7d8"}
                         ]
                       },
                       {
@@ -8659,7 +8723,8 @@
                           {"name": "S", "$text": "10", "typeId": "2229-f494-25db-c5d3"},
                           {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
                           {"name": "D", "$text": "3", "typeId": "a354-c1c8-a745-f9e3"},
-                          {"name": "Keywords", "$text": "Ignores Cover", "typeId": "7f1b-8591-2fcf-d01c"}
+                          {"name": "Keywords", "$text": "Ignores Cover", "typeId": "7f1b-8591-2fcf-d01c"},
+                          {"name": "Weapon Type", "$text": "", "typeId": "d9da-56f2-8362-c7d8"}
                         ]
                       }
                     ]
@@ -8707,7 +8772,8 @@
               {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
               {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
               {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
-              {"name": "Keywords", "$text": "Ignores Cover", "typeId": "7f1b-8591-2fcf-d01c"}
+              {"name": "Keywords", "$text": "Ignores Cover", "typeId": "7f1b-8591-2fcf-d01c"},
+              {"name": "Weapon Type", "$text": "", "typeId": "d9da-56f2-8362-c7d8"}
             ]
           }
         ]
@@ -8945,7 +9011,8 @@
               {"name": "LD", "$text": "7+", "typeId": "58d2-b879-49c7-43bc"},
               {"name": "OC", "$text": "0", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "5+", "typeId": "55a7-5b54-c60d-11dc"},
-              {"name": "Base", "$text": "120x92mm", "typeId": "nr-base-size"}
+              {"name": "Base", "$text": "", "typeId": "nr-base-size"},
+              {"name": "Transport Space", "$text": "", "typeId": "066b-99aa-fbd6-9a44"}
             ]
           }
         ],
@@ -9009,7 +9076,8 @@
                       {"name": "S", "$text": "7", "typeId": "ab33-d393-96ce-ccba"},
                       {"name": "AP", "$text": "-1", "typeId": "41a0-1301-112a-e2f2"},
                       {"name": "D", "$text": "2", "typeId": "3254-9fe6-d824-513e"},
-                      {"name": "Keywords", "$text": "Anti-FLY 2+, Devastating Wounds", "typeId": "893f-9000-ccf7-648e"}
+                      {"name": "Keywords", "$text": "Anti-FLY 2+, Devastating Wounds", "typeId": "893f-9000-ccf7-648e"},
+                      {"name": "Weapon Type", "$text": "", "typeId": "ac37-f66f-253c-2d41"}
                     ]
                   }
                 ]
@@ -9077,7 +9145,8 @@
                           {"name": "S", "$text": "6", "typeId": "2229-f494-25db-c5d3"},
                           {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
                           {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
-                          {"name": "Keywords", "$text": "Ignores Cover, Torrent", "typeId": "7f1b-8591-2fcf-d01c"}
+                          {"name": "Keywords", "$text": "Ignores Cover, Torrent", "typeId": "7f1b-8591-2fcf-d01c"},
+                          {"name": "Weapon Type", "$text": "", "typeId": "d9da-56f2-8362-c7d8"}
                         ]
                       }
                     ]
@@ -9107,7 +9176,8 @@
                           {"name": "S", "$text": "8", "typeId": "2229-f494-25db-c5d3"},
                           {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
                           {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
-                          {"name": "Keywords", "typeId": "7f1b-8591-2fcf-d01c"}
+                          {"name": "Keywords", "typeId": "7f1b-8591-2fcf-d01c"},
+                          {"name": "Weapon Type", "$text": "", "typeId": "d9da-56f2-8362-c7d8"}
                         ]
                       }
                     ]
@@ -9361,7 +9431,8 @@
               {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
               {"name": "OC", "$text": "3", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "5+", "typeId": "55a7-5b54-c60d-11dc"},
-              {"name": "Base", "$text": "120x92mm", "typeId": "nr-base-size"}
+              {"name": "Base", "$text": "", "typeId": "nr-base-size"},
+              {"name": "Transport Space", "$text": "", "typeId": "066b-99aa-fbd6-9a44"}
             ]
           },
           {
@@ -9435,7 +9506,8 @@
                       {"name": "S", "$text": "14", "typeId": "ab33-d393-96ce-ccba"},
                       {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
                       {"name": "D", "$text": "D6+1", "typeId": "3254-9fe6-d824-513e"},
-                      {"name": "Keywords", "typeId": "893f-9000-ccf7-648e"}
+                      {"name": "Keywords", "typeId": "893f-9000-ccf7-648e"},
+                      {"name": "Weapon Type", "$text": "", "typeId": "ac37-f66f-253c-2d41"}
                     ]
                   }
                 ]
@@ -9511,7 +9583,8 @@
                               {"name": "S", "$text": "9", "typeId": "2229-f494-25db-c5d3"},
                               {"name": "AP", "$text": "-4", "typeId": "9ead-8a10-520-de15"},
                               {"name": "D", "$text": "D6", "typeId": "a354-c1c8-a745-f9e3"},
-                              {"name": "Keywords", "$text": "Melta 2", "typeId": "7f1b-8591-2fcf-d01c"}
+                              {"name": "Keywords", "$text": "Melta 2", "typeId": "7f1b-8591-2fcf-d01c"},
+                              {"name": "Weapon Type", "$text": "", "typeId": "d9da-56f2-8362-c7d8"}
                             ]
                           }
                         ]
@@ -9543,7 +9616,8 @@
                           {"name": "S", "$text": "7", "typeId": "ab33-d393-96ce-ccba"},
                           {"name": "AP", "$text": "-1", "typeId": "41a0-1301-112a-e2f2"},
                           {"name": "D", "$text": "1", "typeId": "3254-9fe6-d824-513e"},
-                          {"name": "Keywords", "$text": "Extra Attacks", "typeId": "893f-9000-ccf7-648e"}
+                          {"name": "Keywords", "$text": "Extra Attacks", "typeId": "893f-9000-ccf7-648e"},
+                          {"name": "Weapon Type", "$text": "", "typeId": "ac37-f66f-253c-2d41"}
                         ]
                       }
                     ]
@@ -9806,7 +9880,8 @@
               {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
               {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
-              {"name": "Base", "$text": "Hull", "typeId": "nr-base-size"}
+              {"name": "Base", "$text": "", "typeId": "nr-base-size"},
+              {"name": "Transport Space", "$text": "", "typeId": "066b-99aa-fbd6-9a44"}
             ]
           },
           {
@@ -9933,7 +10008,8 @@
                       {"name": "S", "$text": "6", "typeId": "ab33-d393-96ce-ccba"},
                       {"name": "AP", "$text": "0", "typeId": "41a0-1301-112a-e2f2"},
                       {"name": "D", "$text": "1", "typeId": "3254-9fe6-d824-513e"},
-                      {"name": "Keywords", "typeId": "893f-9000-ccf7-648e"}
+                      {"name": "Keywords", "typeId": "893f-9000-ccf7-648e"},
+                      {"name": "Weapon Type", "$text": "", "typeId": "ac37-f66f-253c-2d41"}
                     ]
                   }
                 ]
@@ -10421,7 +10497,8 @@
               {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
               {"name": "OC", "$text": "5", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "4+", "typeId": "55a7-5b54-c60d-11dc"},
-              {"name": "Base", "$text": "100mm", "typeId": "nr-base-size"}
+              {"name": "Base", "$text": "", "typeId": "nr-base-size"},
+              {"name": "Transport Space", "$text": "", "typeId": "066b-99aa-fbd6-9a44"}
             ]
           },
           {
@@ -10509,7 +10586,8 @@
                   {"name": "S", "$text": "6", "typeId": "2229-f494-25db-c5d3"},
                   {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
                   {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
-                  {"name": "Keywords", "$text": "Assault", "typeId": "7f1b-8591-2fcf-d01c"}
+                  {"name": "Keywords", "$text": "Assault", "typeId": "7f1b-8591-2fcf-d01c"},
+                  {"name": "Weapon Type", "$text": "", "typeId": "d9da-56f2-8362-c7d8"}
                 ]
               }
             ]
@@ -10568,7 +10646,8 @@
                   {"name": "S", "$text": "9", "typeId": "2229-f494-25db-c5d3"},
                   {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
                   {"name": "D", "$text": "D3", "typeId": "a354-c1c8-a745-f9e3"},
-                  {"name": "Keywords", "$text": "Devastating Wounds, Psychic", "typeId": "7f1b-8591-2fcf-d01c"}
+                  {"name": "Keywords", "$text": "Devastating Wounds, Psychic", "typeId": "7f1b-8591-2fcf-d01c"},
+                  {"name": "Weapon Type", "$text": "", "typeId": "d9da-56f2-8362-c7d8"}
                 ]
               },
               {
@@ -10586,7 +10665,8 @@
                   {"name": "S", "$text": "9", "typeId": "2229-f494-25db-c5d3"},
                   {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
                   {"name": "D", "$text": "D3", "typeId": "a354-c1c8-a745-f9e3"},
-                  {"name": "Keywords", "$text": "Hazardous, Devastating Wounds, Psychic, Sustained Hits 3", "typeId": "7f1b-8591-2fcf-d01c"}
+                  {"name": "Keywords", "$text": "Hazardous, Devastating Wounds, Psychic, Sustained Hits 3", "typeId": "7f1b-8591-2fcf-d01c"},
+                  {"name": "Weapon Type", "$text": "", "typeId": "d9da-56f2-8362-c7d8"}
                 ]
               }
             ]
@@ -10641,7 +10721,8 @@
                   {"name": "S", "$text": "6", "typeId": "ab33-d393-96ce-ccba"},
                   {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
                   {"name": "D", "$text": "3", "typeId": "3254-9fe6-d824-513e"},
-                  {"name": "Keywords", "$text": "Devastating Wounds, Extra Attacks", "typeId": "893f-9000-ccf7-648e"}
+                  {"name": "Keywords", "$text": "Devastating Wounds, Extra Attacks", "typeId": "893f-9000-ccf7-648e"},
+                  {"name": "Weapon Type", "$text": "", "typeId": "ac37-f66f-253c-2d41"}
                 ]
               }
             ]
@@ -10693,7 +10774,8 @@
                   {"name": "S", "$text": "12", "typeId": "ab33-d393-96ce-ccba"},
                   {"name": "AP", "$text": "-3", "typeId": "41a0-1301-112a-e2f2"},
                   {"name": "D", "$text": "D6+2", "typeId": "3254-9fe6-d824-513e"},
-                  {"name": "Keywords", "$text": "Precision", "typeId": "893f-9000-ccf7-648e"}
+                  {"name": "Keywords", "$text": "Precision", "typeId": "893f-9000-ccf7-648e"},
+                  {"name": "Weapon Type", "$text": "", "typeId": "ac37-f66f-253c-2d41"}
                 ]
               }
             ]
@@ -10846,7 +10928,8 @@
               {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
               {"name": "OC", "$text": "5", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "4+", "typeId": "55a7-5b54-c60d-11dc"},
-              {"name": "Base", "$text": "100mm", "typeId": "nr-base-size"}
+              {"name": "Base", "$text": "", "typeId": "nr-base-size"},
+              {"name": "Transport Space", "$text": "", "typeId": "066b-99aa-fbd6-9a44"}
             ],
             "modifiers": [
               {
@@ -10939,7 +11022,8 @@
                       {"name": "S", "$text": "6", "typeId": "2229-f494-25db-c5d3"},
                       {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
                       {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
-                      {"name": "Keywords", "$text": "Devastating Wounds, Psychic", "typeId": "7f1b-8591-2fcf-d01c"}
+                      {"name": "Keywords", "$text": "Devastating Wounds, Psychic", "typeId": "7f1b-8591-2fcf-d01c"},
+                      {"name": "Weapon Type", "$text": "", "typeId": "d9da-56f2-8362-c7d8"}
                     ]
                   },
                   {
@@ -10955,7 +11039,8 @@
                       {"name": "S", "$text": "6", "typeId": "2229-f494-25db-c5d3"},
                       {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
                       {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
-                      {"name": "Keywords", "$text": "Devastating Wounds, Hazardous, Psychic", "typeId": "7f1b-8591-2fcf-d01c"}
+                      {"name": "Keywords", "$text": "Devastating Wounds, Hazardous, Psychic", "typeId": "7f1b-8591-2fcf-d01c"},
+                      {"name": "Weapon Type", "$text": "", "typeId": "d9da-56f2-8362-c7d8"}
                     ]
                   }
                 ]
@@ -10988,7 +11073,8 @@
                       {"name": "S", "$text": "6", "typeId": "ab33-d393-96ce-ccba"},
                       {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
                       {"name": "D", "$text": "3", "typeId": "3254-9fe6-d824-513e"},
-                      {"name": "Keywords", "$text": "Devastating Wounds, Extra Attacks", "typeId": "893f-9000-ccf7-648e"}
+                      {"name": "Keywords", "$text": "Devastating Wounds, Extra Attacks", "typeId": "893f-9000-ccf7-648e"},
+                      {"name": "Weapon Type", "$text": "", "typeId": "ac37-f66f-253c-2d41"}
                     ]
                   }
                 ]
@@ -11039,7 +11125,8 @@
                       {"name": "S", "$text": "8", "typeId": "ab33-d393-96ce-ccba"},
                       {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
                       {"name": "D", "$text": "3", "typeId": "3254-9fe6-d824-513e"},
-                      {"name": "Keywords", "typeId": "893f-9000-ccf7-648e"}
+                      {"name": "Keywords", "typeId": "893f-9000-ccf7-648e"},
+                      {"name": "Weapon Type", "$text": "", "typeId": "ac37-f66f-253c-2d41"}
                     ]
                   }
                 ]
@@ -11089,7 +11176,8 @@
                           {"name": "S", "$text": "6", "typeId": "2229-f494-25db-c5d3"},
                           {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
                           {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
-                          {"name": "Keywords", "$text": "Assault", "typeId": "7f1b-8591-2fcf-d01c"}
+                          {"name": "Keywords", "$text": "Assault", "typeId": "7f1b-8591-2fcf-d01c"},
+                          {"name": "Weapon Type", "$text": "", "typeId": "d9da-56f2-8362-c7d8"}
                         ]
                       }
                     ]
@@ -11117,7 +11205,8 @@
                           {"name": "S", "$text": "6", "typeId": "ab33-d393-96ce-ccba"},
                           {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
                           {"name": "D", "$text": "2", "typeId": "3254-9fe6-d824-513e"},
-                          {"name": "Keywords", "$text": "Extra Attacks", "typeId": "893f-9000-ccf7-648e"}
+                          {"name": "Keywords", "$text": "Extra Attacks", "typeId": "893f-9000-ccf7-648e"},
+                          {"name": "Weapon Type", "$text": "", "typeId": "ac37-f66f-253c-2d41"}
                         ]
                       }
                     ]
@@ -11239,7 +11328,8 @@
               {"name": "LD", "$text": "7+", "typeId": "58d2-b879-49c7-43bc"},
               {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "5+", "typeId": "55a7-5b54-c60d-11dc"},
-              {"name": "Base", "$text": "25mm", "typeId": "nr-base-size"}
+              {"name": "Base", "$text": "", "typeId": "nr-base-size"},
+              {"name": "Transport Space", "$text": "", "typeId": "066b-99aa-fbd6-9a44"}
             ],
             "modifiers": [
               {
@@ -11347,7 +11437,8 @@
                       {"name": "S", "$text": "4", "typeId": "ab33-d393-96ce-ccba"},
                       {"name": "AP", "$text": "-1", "typeId": "41a0-1301-112a-e2f2"},
                       {"name": "D", "$text": "1", "typeId": "3254-9fe6-d824-513e"},
-                      {"name": "Keywords", "$text": "Devastating Wounds", "typeId": "893f-9000-ccf7-648e"}
+                      {"name": "Keywords", "$text": "Devastating Wounds", "typeId": "893f-9000-ccf7-648e"},
+                      {"name": "Weapon Type", "$text": "", "typeId": "ac37-f66f-253c-2d41"}
                     ]
                   }
                 ]
@@ -11413,7 +11504,8 @@
                       {"name": "S", "$text": "4", "typeId": "ab33-d393-96ce-ccba"},
                       {"name": "AP", "$text": "-1", "typeId": "41a0-1301-112a-e2f2"},
                       {"name": "D", "$text": "1", "typeId": "3254-9fe6-d824-513e"},
-                      {"name": "Keywords", "$text": "Devastating Wounds", "typeId": "893f-9000-ccf7-648e"}
+                      {"name": "Keywords", "$text": "Devastating Wounds", "typeId": "893f-9000-ccf7-648e"},
+                      {"name": "Weapon Type", "$text": "", "typeId": "ac37-f66f-253c-2d41"}
                     ]
                   }
                 ]
@@ -11618,7 +11710,8 @@
                   {"name": "LD", "$text": "7+", "typeId": "58d2-b879-49c7-43bc"},
                   {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
                   {"name": "InSv", "$text": "5+", "typeId": "55a7-5b54-c60d-11dc"},
-                  {"name": "Base", "$text": "75x42mm", "typeId": "nr-base-size"}
+                  {"name": "Base", "$text": "", "typeId": "nr-base-size"},
+                  {"name": "Transport Space", "$text": "", "typeId": "066b-99aa-fbd6-9a44"}
                 ]
               }
             ],
@@ -11670,7 +11763,8 @@
                       {"name": "S", "$text": "5", "typeId": "ab33-d393-96ce-ccba"},
                       {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
                       {"name": "D", "$text": "2", "typeId": "3254-9fe6-d824-513e"},
-                      {"name": "Keywords", "$text": "Devastating Wounds", "typeId": "893f-9000-ccf7-648e"}
+                      {"name": "Keywords", "$text": "Devastating Wounds", "typeId": "893f-9000-ccf7-648e"},
+                      {"name": "Weapon Type", "$text": "", "typeId": "ac37-f66f-253c-2d41"}
                     ]
                   }
                 ]
@@ -11703,7 +11797,8 @@
                   {"name": "LD", "$text": "7+", "typeId": "58d2-b879-49c7-43bc"},
                   {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
                   {"name": "InSv", "$text": "5+", "typeId": "55a7-5b54-c60d-11dc"},
-                  {"name": "Base", "$text": "75x42mm", "typeId": "nr-base-size"}
+                  {"name": "Base", "$text": "", "typeId": "nr-base-size"},
+                  {"name": "Transport Space", "$text": "", "typeId": "066b-99aa-fbd6-9a44"}
                 ]
               }
             ],
@@ -11755,7 +11850,8 @@
                       {"name": "S", "$text": "5", "typeId": "ab33-d393-96ce-ccba"},
                       {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
                       {"name": "D", "$text": "2", "typeId": "3254-9fe6-d824-513e"},
-                      {"name": "Keywords", "$text": "Devastating Wounds", "typeId": "893f-9000-ccf7-648e"}
+                      {"name": "Keywords", "$text": "Devastating Wounds", "typeId": "893f-9000-ccf7-648e"},
+                      {"name": "Weapon Type", "$text": "", "typeId": "ac37-f66f-253c-2d41"}
                     ]
                   }
                 ]
@@ -11924,7 +12020,8 @@
                   {"name": "LD", "$text": "7+", "typeId": "58d2-b879-49c7-43bc"},
                   {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
                   {"name": "InSv", "$text": "5+", "typeId": "55a7-5b54-c60d-11dc"},
-                  {"name": "Base", "$text": "60x35.5mm", "typeId": "nr-base-size"}
+                  {"name": "Base", "$text": "", "typeId": "nr-base-size"},
+                  {"name": "Transport Space", "$text": "", "typeId": "066b-99aa-fbd6-9a44"}
                 ],
                 "modifiers": [
                   {
@@ -11997,7 +12094,8 @@
                       {"name": "S", "$text": "4", "typeId": "ab33-d393-96ce-ccba"},
                       {"name": "AP", "$text": "0", "typeId": "41a0-1301-112a-e2f2"},
                       {"name": "D", "$text": "1", "typeId": "3254-9fe6-d824-513e"},
-                      {"name": "Keywords", "$text": "Extra Attacks, Lethal Hits", "typeId": "893f-9000-ccf7-648e"}
+                      {"name": "Keywords", "$text": "Extra Attacks, Lethal Hits", "typeId": "893f-9000-ccf7-648e"},
+                      {"name": "Weapon Type", "$text": "", "typeId": "ac37-f66f-253c-2d41"}
                     ]
                   }
                 ]
@@ -12049,7 +12147,8 @@
                       {"name": "S", "$text": "4", "typeId": "ab33-d393-96ce-ccba"},
                       {"name": "AP", "$text": "-1", "typeId": "41a0-1301-112a-e2f2"},
                       {"name": "D", "$text": "1", "typeId": "3254-9fe6-d824-513e"},
-                      {"name": "Keywords", "$text": "Devastating Wounds", "typeId": "893f-9000-ccf7-648e"}
+                      {"name": "Keywords", "$text": "Devastating Wounds", "typeId": "893f-9000-ccf7-648e"},
+                      {"name": "Weapon Type", "$text": "", "typeId": "ac37-f66f-253c-2d41"}
                     ]
                   }
                 ]
@@ -12122,7 +12221,8 @@
                   {"name": "LD", "$text": "7+", "typeId": "58d2-b879-49c7-43bc"},
                   {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
                   {"name": "InSv", "$text": "5+", "typeId": "55a7-5b54-c60d-11dc"},
-                  {"name": "Base", "$text": "60x35.5mm", "typeId": "nr-base-size"}
+                  {"name": "Base", "$text": "", "typeId": "nr-base-size"},
+                  {"name": "Transport Space", "$text": "", "typeId": "066b-99aa-fbd6-9a44"}
                 ],
                 "modifiers": [
                   {
@@ -12195,7 +12295,8 @@
                       {"name": "S", "$text": "4", "typeId": "ab33-d393-96ce-ccba"},
                       {"name": "AP", "$text": "0", "typeId": "41a0-1301-112a-e2f2"},
                       {"name": "D", "$text": "1", "typeId": "3254-9fe6-d824-513e"},
-                      {"name": "Keywords", "$text": "Extra Attacks, Lethal Hits", "typeId": "893f-9000-ccf7-648e"}
+                      {"name": "Keywords", "$text": "Extra Attacks, Lethal Hits", "typeId": "893f-9000-ccf7-648e"},
+                      {"name": "Weapon Type", "$text": "", "typeId": "ac37-f66f-253c-2d41"}
                     ]
                   }
                 ]
@@ -12247,7 +12348,8 @@
                       {"name": "S", "$text": "4", "typeId": "ab33-d393-96ce-ccba"},
                       {"name": "AP", "$text": "-1", "typeId": "41a0-1301-112a-e2f2"},
                       {"name": "D", "$text": "1", "typeId": "3254-9fe6-d824-513e"},
-                      {"name": "Keywords", "$text": "Devastating Wounds", "typeId": "893f-9000-ccf7-648e"}
+                      {"name": "Keywords", "$text": "Devastating Wounds", "typeId": "893f-9000-ccf7-648e"},
+                      {"name": "Weapon Type", "$text": "", "typeId": "ac37-f66f-253c-2d41"}
                     ]
                   }
                 ]
@@ -13685,7 +13787,8 @@
               {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
               {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
-              {"name": "Base", "$text": "40mm", "typeId": "nr-base-size"}
+              {"name": "Base", "$text": "", "typeId": "nr-base-size"},
+              {"name": "Transport Space", "$text": "", "typeId": "066b-99aa-fbd6-9a44"}
             ]
           },
           {
@@ -14104,7 +14207,8 @@
               {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
               {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "4+", "typeId": "55a7-5b54-c60d-11dc"},
-              {"name": "Base", "$text": "40mm", "typeId": "nr-base-size"}
+              {"name": "Base", "$text": "", "typeId": "nr-base-size"},
+              {"name": "Transport Space", "$text": "", "typeId": "066b-99aa-fbd6-9a44"}
             ]
           },
           {
@@ -14514,7 +14618,8 @@
               {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
               {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "5+", "typeId": "55a7-5b54-c60d-11dc"},
-              {"name": "Base", "$text": "40mm", "typeId": "nr-base-size"}
+              {"name": "Base", "$text": "", "typeId": "nr-base-size"},
+              {"name": "Transport Space", "$text": "", "typeId": "066b-99aa-fbd6-9a44"}
             ]
           },
           {
@@ -14796,7 +14901,8 @@
               {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
               {"name": "OC", "$text": "5", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "5+", "typeId": "55a7-5b54-c60d-11dc"},
-              {"name": "Base", "$text": "160mm", "typeId": "nr-base-size"}
+              {"name": "Base", "$text": "", "typeId": "nr-base-size"},
+              {"name": "Transport Space", "$text": "", "typeId": "066b-99aa-fbd6-9a44"}
             ]
           },
           {
@@ -14887,7 +14993,8 @@
                       {"name": "S", "$text": "16", "typeId": "ab33-d393-96ce-ccba"},
                       {"name": "AP", "$text": "-3", "typeId": "41a0-1301-112a-e2f2"},
                       {"name": "D", "$text": "D6+1", "typeId": "3254-9fe6-d824-513e"},
-                      {"name": "Keywords", "$text": "Precision", "typeId": "893f-9000-ccf7-648e"}
+                      {"name": "Keywords", "$text": "Precision", "typeId": "893f-9000-ccf7-648e"},
+                      {"name": "Weapon Type", "$text": "", "typeId": "ac37-f66f-253c-2d41"}
                     ]
                   },
                   {
@@ -14903,7 +15010,8 @@
                       {"name": "S", "$text": "6", "typeId": "ab33-d393-96ce-ccba"},
                       {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
                       {"name": "D", "$text": "1", "typeId": "3254-9fe6-d824-513e"},
-                      {"name": "Keywords", "typeId": "893f-9000-ccf7-648e"}
+                      {"name": "Keywords", "typeId": "893f-9000-ccf7-648e"},
+                      {"name": "Weapon Type", "$text": "", "typeId": "ac37-f66f-253c-2d41"}
                     ]
                   }
                 ]
@@ -14982,7 +15090,8 @@
                           {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
                           {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
                           {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
-                          {"name": "Keywords", "$text": "Blast", "typeId": "7f1b-8591-2fcf-d01c"}
+                          {"name": "Keywords", "$text": "Blast", "typeId": "7f1b-8591-2fcf-d01c"},
+                          {"name": "Weapon Type", "$text": "", "typeId": "d9da-56f2-8362-c7d8"}
                         ]
                       },
                       {
@@ -14998,7 +15107,8 @@
                           {"name": "S", "$text": "10", "typeId": "2229-f494-25db-c5d3"},
                           {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
                           {"name": "D", "$text": "D6+1", "typeId": "a354-c1c8-a745-f9e3"},
-                          {"name": "Keywords", "typeId": "7f1b-8591-2fcf-d01c"}
+                          {"name": "Keywords", "typeId": "7f1b-8591-2fcf-d01c"},
+                          {"name": "Weapon Type", "$text": "", "typeId": "d9da-56f2-8362-c7d8"}
                         ]
                       }
                     ]
@@ -15043,7 +15153,8 @@
                           {"name": "S", "$text": "10", "typeId": "2229-f494-25db-c5d3"},
                           {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
                           {"name": "D", "$text": "3", "typeId": "a354-c1c8-a745-f9e3"},
-                          {"name": "Keywords", "$text": "Blast", "typeId": "7f1b-8591-2fcf-d01c"}
+                          {"name": "Keywords", "$text": "Blast", "typeId": "7f1b-8591-2fcf-d01c"},
+                          {"name": "Weapon Type", "$text": "", "typeId": "d9da-56f2-8362-c7d8"}
                         ]
                       }
                     ]
@@ -15073,7 +15184,8 @@
                           {"name": "S", "$text": "12", "typeId": "2229-f494-25db-c5d3"},
                           {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
                           {"name": "D", "$text": "3", "typeId": "a354-c1c8-a745-f9e3"},
-                          {"name": "Keywords", "$text": "Blast", "typeId": "7f1b-8591-2fcf-d01c"}
+                          {"name": "Keywords", "$text": "Blast", "typeId": "7f1b-8591-2fcf-d01c"},
+                          {"name": "Weapon Type", "$text": "", "typeId": "d9da-56f2-8362-c7d8"}
                         ]
                       }
                     ]
@@ -15151,7 +15263,8 @@
                           {"name": "S", "$text": "7", "typeId": "2229-f494-25db-c5d3"},
                           {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
                           {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
-                          {"name": "Keywords", "$text": "Ignores Cover, Torrent", "typeId": "7f1b-8591-2fcf-d01c"}
+                          {"name": "Keywords", "$text": "Ignores Cover, Torrent", "typeId": "7f1b-8591-2fcf-d01c"},
+                          {"name": "Weapon Type", "$text": "", "typeId": "d9da-56f2-8362-c7d8"}
                         ]
                       }
                     ]
@@ -15203,7 +15316,8 @@
                               {"name": "S", "$text": "6", "typeId": "2229-f494-25db-c5d3"},
                               {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
                               {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
-                              {"name": "Keywords", "typeId": "7f1b-8591-2fcf-d01c"}
+                              {"name": "Keywords", "typeId": "7f1b-8591-2fcf-d01c"},
+                              {"name": "Weapon Type", "$text": "", "typeId": "d9da-56f2-8362-c7d8"}
                             ]
                           }
                         ]
@@ -15246,7 +15360,8 @@
                               {"name": "S", "$text": "9", "typeId": "2229-f494-25db-c5d3"},
                               {"name": "AP", "$text": "-4", "typeId": "9ead-8a10-520-de15"},
                               {"name": "D", "$text": "D6", "typeId": "a354-c1c8-a745-f9e3"},
-                              {"name": "Keywords", "$text": "Melta 2", "typeId": "7f1b-8591-2fcf-d01c"}
+                              {"name": "Keywords", "$text": "Melta 2", "typeId": "7f1b-8591-2fcf-d01c"},
+                              {"name": "Weapon Type", "$text": "", "typeId": "d9da-56f2-8362-c7d8"}
                             ]
                           }
                         ]
@@ -15289,7 +15404,8 @@
               {"name": "S", "$text": "12", "typeId": "ab33-d393-96ce-ccba"},
               {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
               {"name": "D", "$text": "2", "typeId": "3254-9fe6-d824-513e"},
-              {"name": "Keywords", "$text": "Extra Attacks, Sustained Hits 2", "typeId": "893f-9000-ccf7-648e"}
+              {"name": "Keywords", "$text": "Extra Attacks, Sustained Hits 2", "typeId": "893f-9000-ccf7-648e"},
+              {"name": "Weapon Type", "$text": "", "typeId": "ac37-f66f-253c-2d41"}
             ]
           }
         ]
@@ -15332,7 +15448,8 @@
               {"name": "S", "$text": "9", "typeId": "2229-f494-25db-c5d3"},
               {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
               {"name": "D", "$text": "3", "typeId": "a354-c1c8-a745-f9e3"},
-              {"name": "Keywords", "$text": "Devastating Wounds, Sustained Hits 1", "typeId": "7f1b-8591-2fcf-d01c"}
+              {"name": "Keywords", "$text": "Devastating Wounds, Sustained Hits 1", "typeId": "7f1b-8591-2fcf-d01c"},
+              {"name": "Weapon Type", "$text": "", "typeId": "d9da-56f2-8362-c7d8"}
             ]
           }
         ]
@@ -15371,7 +15488,8 @@
               {"name": "S", "$text": "12", "typeId": "2229-f494-25db-c5d3"},
               {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
               {"name": "D", "$text": "D6+1", "typeId": "a354-c1c8-a745-f9e3"},
-              {"name": "Keywords", "typeId": "7f1b-8591-2fcf-d01c"}
+              {"name": "Keywords", "typeId": "7f1b-8591-2fcf-d01c"},
+              {"name": "Weapon Type", "$text": "", "typeId": "d9da-56f2-8362-c7d8"}
             ]
           }
         ]
@@ -21263,7 +21381,8 @@
                       {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
                       {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
                       {"name": "D", "$text": "D3", "typeId": "a354-c1c8-a745-f9e3"},
-                      {"name": "Keywords", "$text": "Psychic", "typeId": "7f1b-8591-2fcf-d01c"}
+                      {"name": "Keywords", "$text": "Psychic", "typeId": "7f1b-8591-2fcf-d01c"},
+                      {"name": "Weapon Type", "$text": "", "typeId": "d9da-56f2-8362-c7d8"}
                     ]
                   },
                   {
@@ -21279,7 +21398,8 @@
                       {"name": "S", "$text": "6", "typeId": "2229-f494-25db-c5d3"},
                       {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
                       {"name": "D", "$text": "D3", "typeId": "a354-c1c8-a745-f9e3"},
-                      {"name": "Keywords", "$text": "Devastating Wounds, Hazardous, Psychic", "typeId": "7f1b-8591-2fcf-d01c"}
+                      {"name": "Keywords", "$text": "Devastating Wounds, Hazardous, Psychic", "typeId": "7f1b-8591-2fcf-d01c"},
+                      {"name": "Weapon Type", "$text": "", "typeId": "d9da-56f2-8362-c7d8"}
                     ]
                   }
                 ],
@@ -21324,7 +21444,8 @@
                       {"name": "S", "$text": "4", "typeId": "2229-f494-25db-c5d3"},
                       {"name": "AP", "$text": "0", "typeId": "9ead-8a10-520-de15"},
                       {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
-                      {"name": "Keywords", "$text": "Precision", "typeId": "7f1b-8591-2fcf-d01c"}
+                      {"name": "Keywords", "$text": "Precision", "typeId": "7f1b-8591-2fcf-d01c"},
+                      {"name": "Weapon Type", "$text": "", "typeId": "d9da-56f2-8362-c7d8"}
                     ]
                   }
                 ],
@@ -21371,7 +21492,8 @@
                       {"name": "S", "$text": "6", "typeId": "2229-f494-25db-c5d3"},
                       {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
                       {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
-                      {"name": "Keywords", "$text": "Ignores Cover", "typeId": "7f1b-8591-2fcf-d01c"}
+                      {"name": "Keywords", "$text": "Ignores Cover", "typeId": "7f1b-8591-2fcf-d01c"},
+                      {"name": "Weapon Type", "$text": "", "typeId": "d9da-56f2-8362-c7d8"}
                     ]
                   },
                   {
@@ -21387,7 +21509,8 @@
                       {"name": "S", "$text": "10", "typeId": "2229-f494-25db-c5d3"},
                       {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
                       {"name": "D", "$text": "3", "typeId": "a354-c1c8-a745-f9e3"},
-                      {"name": "Keywords", "$text": "Ignores Cover", "typeId": "7f1b-8591-2fcf-d01c"}
+                      {"name": "Keywords", "$text": "Ignores Cover", "typeId": "7f1b-8591-2fcf-d01c"},
+                      {"name": "Weapon Type", "$text": "", "typeId": "d9da-56f2-8362-c7d8"}
                     ]
                   }
                 ],
@@ -21432,7 +21555,8 @@
                       {"name": "S", "$text": "4", "typeId": "2229-f494-25db-c5d3"},
                       {"name": "AP", "$text": "0", "typeId": "9ead-8a10-520-de15"},
                       {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
-                      {"name": "Keywords", "$text": "Rapid Fire 2", "typeId": "7f1b-8591-2fcf-d01c"}
+                      {"name": "Keywords", "$text": "Rapid Fire 2", "typeId": "7f1b-8591-2fcf-d01c"},
+                      {"name": "Weapon Type", "$text": "", "typeId": "d9da-56f2-8362-c7d8"}
                     ]
                   }
                 ],
@@ -21481,7 +21605,8 @@
                       {"name": "S", "$text": "4", "typeId": "2229-f494-25db-c5d3"},
                       {"name": "AP", "$text": "0", "typeId": "9ead-8a10-520-de15"},
                       {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
-                      {"name": "Keywords", "$text": "Anti-Infantry 4+, Devastating Wounds, Rapid Fire 1", "typeId": "7f1b-8591-2fcf-d01c"}
+                      {"name": "Keywords", "$text": "Anti-Infantry 4+, Devastating Wounds, Rapid Fire 1", "typeId": "7f1b-8591-2fcf-d01c"},
+                      {"name": "Weapon Type", "$text": "", "typeId": "d9da-56f2-8362-c7d8"}
                     ]
                   }
                 ],
@@ -21548,7 +21673,8 @@
                       {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
                       {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
                       {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
-                      {"name": "Keywords", "$text": "Ignores Cover, Torrent", "typeId": "7f1b-8591-2fcf-d01c"}
+                      {"name": "Keywords", "$text": "Ignores Cover, Torrent", "typeId": "7f1b-8591-2fcf-d01c"},
+                      {"name": "Weapon Type", "$text": "", "typeId": "d9da-56f2-8362-c7d8"}
                     ]
                   }
                 ],
@@ -21597,7 +21723,8 @@
                       {"name": "S", "$text": "7", "typeId": "2229-f494-25db-c5d3"},
                       {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
                       {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
-                      {"name": "Keywords", "$text": "Precision, Rapid Fire 1", "typeId": "7f1b-8591-2fcf-d01c"}
+                      {"name": "Keywords", "$text": "Precision, Rapid Fire 1", "typeId": "7f1b-8591-2fcf-d01c"},
+                      {"name": "Weapon Type", "$text": "", "typeId": "d9da-56f2-8362-c7d8"}
                     ]
                   },
                   {
@@ -21613,7 +21740,8 @@
                       {"name": "S", "$text": "8", "typeId": "2229-f494-25db-c5d3"},
                       {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
                       {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
-                      {"name": "Keywords", "$text": "Hazardous, Precision, Rapid Fire 1", "typeId": "7f1b-8591-2fcf-d01c"}
+                      {"name": "Keywords", "$text": "Hazardous, Precision, Rapid Fire 1", "typeId": "7f1b-8591-2fcf-d01c"},
+                      {"name": "Weapon Type", "$text": "", "typeId": "d9da-56f2-8362-c7d8"}
                     ]
                   }
                 ],
@@ -21679,7 +21807,8 @@
                       {"name": "S", "$text": "7", "typeId": "2229-f494-25db-c5d3"},
                       {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
                       {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
-                      {"name": "Keywords", "$text": "Devastating Wounds, Sustained Hits 1", "typeId": "7f1b-8591-2fcf-d01c"}
+                      {"name": "Keywords", "$text": "Devastating Wounds, Sustained Hits 1", "typeId": "7f1b-8591-2fcf-d01c"},
+                      {"name": "Weapon Type", "$text": "", "typeId": "d9da-56f2-8362-c7d8"}
                     ]
                   }
                 ],
@@ -21724,7 +21853,8 @@
                       {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
                       {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
                       {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
-                      {"name": "Keywords", "$text": "Ignores Cover", "typeId": "7f1b-8591-2fcf-d01c"}
+                      {"name": "Keywords", "$text": "Ignores Cover", "typeId": "7f1b-8591-2fcf-d01c"},
+                      {"name": "Weapon Type", "$text": "", "typeId": "d9da-56f2-8362-c7d8"}
                     ]
                   }
                 ],
@@ -21783,7 +21913,8 @@
                       {"name": "S", "$text": "7", "typeId": "2229-f494-25db-c5d3"},
                       {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
                       {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
-                      {"name": "Keywords", "$text": "Pistol", "typeId": "7f1b-8591-2fcf-d01c"}
+                      {"name": "Keywords", "$text": "Pistol", "typeId": "7f1b-8591-2fcf-d01c"},
+                      {"name": "Weapon Type", "$text": "", "typeId": "d9da-56f2-8362-c7d8"}
                     ]
                   },
                   {
@@ -21799,7 +21930,8 @@
                       {"name": "S", "$text": "8", "typeId": "2229-f494-25db-c5d3"},
                       {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
                       {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
-                      {"name": "Keywords", "$text": "Hazardous, Pistol", "typeId": "7f1b-8591-2fcf-d01c"}
+                      {"name": "Keywords", "$text": "Hazardous, Pistol", "typeId": "7f1b-8591-2fcf-d01c"},
+                      {"name": "Weapon Type", "$text": "", "typeId": "d9da-56f2-8362-c7d8"}
                     ]
                   }
                 ],
@@ -21845,7 +21977,8 @@
                       {"name": "S", "$text": "4", "typeId": "2229-f494-25db-c5d3"},
                       {"name": "AP", "$text": "0", "typeId": "9ead-8a10-520-de15"},
                       {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
-                      {"name": "Keywords", "$text": "Pistol", "typeId": "7f1b-8591-2fcf-d01c"}
+                      {"name": "Keywords", "$text": "Pistol", "typeId": "7f1b-8591-2fcf-d01c"},
+                      {"name": "Weapon Type", "$text": "", "typeId": "d9da-56f2-8362-c7d8"}
                     ]
                   }
                 ],
@@ -21894,7 +22027,8 @@
                       {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
                       {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
                       {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
-                      {"name": "Keywords", "$text": "Ignores Cover, Pistol", "typeId": "7f1b-8591-2fcf-d01c"}
+                      {"name": "Keywords", "$text": "Ignores Cover, Pistol", "typeId": "7f1b-8591-2fcf-d01c"},
+                      {"name": "Weapon Type", "$text": "", "typeId": "d9da-56f2-8362-c7d8"}
                     ]
                   }
                 ],
@@ -21949,7 +22083,8 @@
                       {"name": "S", "$text": "6", "typeId": "ab33-d393-96ce-ccba"},
                       {"name": "AP", "$text": "-3", "typeId": "41a0-1301-112a-e2f2"},
                       {"name": "D", "$text": "2", "typeId": "3254-9fe6-d824-513e"},
-                      {"name": "Keywords", "typeId": "893f-9000-ccf7-648e"}
+                      {"name": "Keywords", "typeId": "893f-9000-ccf7-648e"},
+                      {"name": "Weapon Type", "$text": "", "typeId": "ac37-f66f-253c-2d41"}
                     ]
                   }
                 ],
@@ -22013,7 +22148,8 @@
                       {"name": "S", "$text": "8", "typeId": "ab33-d393-96ce-ccba"},
                       {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
                       {"name": "D", "$text": "2", "typeId": "3254-9fe6-d824-513e"},
-                      {"name": "Keywords", "$text": "Anti-Vehicle 3+", "typeId": "893f-9000-ccf7-648e"}
+                      {"name": "Keywords", "$text": "Anti-Vehicle 3+", "typeId": "893f-9000-ccf7-648e"},
+                      {"name": "Weapon Type", "$text": "", "typeId": "ac37-f66f-253c-2d41"}
                     ]
                   }
                 ],
@@ -22058,7 +22194,8 @@
                       {"name": "S", "$text": "4", "typeId": "ab33-d393-96ce-ccba"},
                       {"name": "AP", "$text": "0", "typeId": "41a0-1301-112a-e2f2"},
                       {"name": "D", "$text": "1", "typeId": "3254-9fe6-d824-513e"},
-                      {"name": "Keywords", "typeId": "893f-9000-ccf7-648e"}
+                      {"name": "Keywords", "typeId": "893f-9000-ccf7-648e"},
+                      {"name": "Weapon Type", "$text": "", "typeId": "ac37-f66f-253c-2d41"}
                     ]
                   }
                 ],
@@ -22104,7 +22241,8 @@
                       {"name": "S", "$text": "4", "typeId": "ab33-d393-96ce-ccba"},
                       {"name": "AP", "$text": "-1", "typeId": "41a0-1301-112a-e2f2"},
                       {"name": "D", "$text": "1", "typeId": "3254-9fe6-d824-513e"},
-                      {"name": "Keywords", "$text": "Precision", "typeId": "893f-9000-ccf7-648e"}
+                      {"name": "Keywords", "$text": "Precision", "typeId": "893f-9000-ccf7-648e"},
+                      {"name": "Weapon Type", "$text": "", "typeId": "ac37-f66f-253c-2d41"}
                     ],
                     "modifiers": [
                       {
@@ -22208,7 +22346,8 @@
                       {"name": "S", "$text": "6", "typeId": "ab33-d393-96ce-ccba"},
                       {"name": "AP", "$text": "-1", "typeId": "41a0-1301-112a-e2f2"},
                       {"name": "D", "$text": "D3", "typeId": "3254-9fe6-d824-513e"},
-                      {"name": "Keywords", "$text": "Psychic", "typeId": "893f-9000-ccf7-648e"}
+                      {"name": "Keywords", "$text": "Psychic", "typeId": "893f-9000-ccf7-648e"},
+                      {"name": "Weapon Type", "$text": "", "typeId": "ac37-f66f-253c-2d41"}
                     ]
                   }
                 ],
@@ -22254,7 +22393,8 @@
                       {"name": "S", "$text": "5", "typeId": "ab33-d393-96ce-ccba"},
                       {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
                       {"name": "D", "$text": "2", "typeId": "3254-9fe6-d824-513e"},
-                      {"name": "Keywords", "$text": "Precision", "typeId": "893f-9000-ccf7-648e"}
+                      {"name": "Keywords", "$text": "Precision", "typeId": "893f-9000-ccf7-648e"},
+                      {"name": "Weapon Type", "$text": "", "typeId": "ac37-f66f-253c-2d41"}
                     ],
                     "modifiers": [
                       {
@@ -22317,7 +22457,8 @@
                       {"name": "S", "$text": "5", "typeId": "ab33-d393-96ce-ccba"},
                       {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
                       {"name": "D", "$text": "1", "typeId": "3254-9fe6-d824-513e"},
-                      {"name": "Keywords", "$text": "Twin-linked", "typeId": "893f-9000-ccf7-648e"}
+                      {"name": "Keywords", "$text": "Twin-linked", "typeId": "893f-9000-ccf7-648e"},
+                      {"name": "Weapon Type", "$text": "", "typeId": "ac37-f66f-253c-2d41"}
                     ]
                   }
                 ],
@@ -22363,7 +22504,8 @@
                       {"name": "S", "$text": "7", "typeId": "ab33-d393-96ce-ccba"},
                       {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
                       {"name": "D", "$text": "2", "typeId": "3254-9fe6-d824-513e"},
-                      {"name": "Keywords", "$text": "Lance", "typeId": "893f-9000-ccf7-648e"}
+                      {"name": "Keywords", "$text": "Lance", "typeId": "893f-9000-ccf7-648e"},
+                      {"name": "Weapon Type", "$text": "", "typeId": "ac37-f66f-253c-2d41"}
                     ]
                   }
                 ],
@@ -22408,7 +22550,8 @@
                       {"name": "S", "$text": "8", "typeId": "ab33-d393-96ce-ccba"},
                       {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
                       {"name": "D", "$text": "2", "typeId": "3254-9fe6-d824-513e"},
-                      {"name": "Keywords", "typeId": "893f-9000-ccf7-648e"}
+                      {"name": "Keywords", "typeId": "893f-9000-ccf7-648e"},
+                      {"name": "Weapon Type", "$text": "", "typeId": "ac37-f66f-253c-2d41"}
                     ]
                   }
                 ],
@@ -22453,7 +22596,8 @@
                       {"name": "S", "$text": "5", "typeId": "ab33-d393-96ce-ccba"},
                       {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
                       {"name": "D", "$text": "1", "typeId": "3254-9fe6-d824-513e"},
-                      {"name": "Keywords", "typeId": "893f-9000-ccf7-648e"}
+                      {"name": "Keywords", "typeId": "893f-9000-ccf7-648e"},
+                      {"name": "Weapon Type", "$text": "", "typeId": "ac37-f66f-253c-2d41"}
                     ]
                   }
                 ],
@@ -22499,7 +22643,8 @@
                       {"name": "S", "$text": "4", "typeId": "ab33-d393-96ce-ccba"},
                       {"name": "AP", "$text": "-1", "typeId": "41a0-1301-112a-e2f2"},
                       {"name": "D", "$text": "1", "typeId": "3254-9fe6-d824-513e"},
-                      {"name": "Keywords", "$text": "Extra Attacks", "typeId": "893f-9000-ccf7-648e"}
+                      {"name": "Keywords", "$text": "Extra Attacks", "typeId": "893f-9000-ccf7-648e"},
+                      {"name": "Weapon Type", "$text": "", "typeId": "ac37-f66f-253c-2d41"}
                     ]
                   }
                 ],

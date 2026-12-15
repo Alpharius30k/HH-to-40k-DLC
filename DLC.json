@@ -1,0 +1,1897 @@
+{
+  "catalogue": {
+    "name": "DLC",
+    "id": "a69a-67a1-3b4f-3cbc",
+    "battleScribeVersion": "2.03",
+    "gameSystemId": "sys-352e-adc2-7639-d610",
+    "gameSystemRevision": 18,
+    "library": true,
+    "revision": 1,
+    "type": "catalogue",
+    "categoryEntries": [
+      {"name": "DLC", "id": "6e27-cd9d-7c91-9d2c", "hidden": false},
+      {
+        "name": "Nemeroth",
+        "id": "a83c-97a5-0b03-9950",
+        "hidden": false,
+        "constraints": [{"id": "aea0-e377-e2d7-12af", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "max", "value": 1}]
+      },
+      {"name": "Warboss Grimskull", "id": "aa19-2295-f122-0377", "hidden": false},
+      {"name": "Sky-Slasher Swarms", "id": "b564-dd0a-7085-b2f4", "hidden": false},
+      {"name": "Stone-Crusher Carnifex Brood", "id": "2824-3997-2b6f-02e4", "hidden": false},
+      {"name": "Thornback Brood", "id": "2a07-c0bd-44ba-564d", "hidden": false},
+      {"name": "Monstrous Overlord", "id": "bfbf-1562-741a-2663", "hidden": false},
+      {"name": "Ravernous Brood", "id": "9d38-1959-bd3a-aec5", "hidden": false},
+      {"name": "Imperator Titan", "id": "b22d-6e09-939c-86f4", "hidden": false},
+      {"name": "Adeptus Titanicus", "id": "929b-4131-59f5-644c", "hidden": false}
+    ],
+    "sharedSelectionEntries": [
+      {
+        "name": "Warboss Grimskull",
+        "id": "7b25-8e12-c778-3554",
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "categoryLinks": [
+          {"name": "Epic Hero", "id": "7bba-3eb4-b4b9-2bdd", "hidden": false, "primary": true, "targetId": "4f3a-f0f7-6647-348d"},
+          {"name": "Character", "id": "0368-cf7d-8d02-f7d8", "hidden": false, "primary": false, "targetId": "9cfd-1c32-585f-7d5c"},
+          {"name": "Infantry", "id": "deab-0410-1ac1-2eff", "hidden": false, "primary": false, "targetId": "cf47-a0d7-7207-29dc"},
+          {"name": "Leader", "id": "71aa-7e0e-e422-70ee", "hidden": false, "primary": false, "targetId": "1556-9b56-fba6-4370"},
+          {"name": "Faction: Orks", "id": "f08c-bacf-c3bd-5957", "hidden": false, "primary": false, "targetId": "56cc-5f43-2403-8da0"},
+          {"name": "DLC", "id": "40a6-1e5e-41c8-b197", "hidden": false, "primary": false, "targetId": "6e27-cd9d-7c91-9d2c"},
+          {"name": "Warboss Grimskull", "id": "2d7b-a2cc-4dcf-59d4", "hidden": false, "primary": false, "targetId": "aa19-2295-f122-0377"}
+        ],
+        "constraints": [{"id": "493a-f974-d188-3aee", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "max", "value": 1}],
+        "costs": [
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 200},
+          {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+          {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+          {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+          {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+          {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+          {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+          {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0}
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "2fdb-c8c5-9f0b-7466",
+                "childName": "Show DLC",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Warboss Grimskull",
+            "id": "0578-1420-c9cf-6bf9",
+            "hidden": false,
+            "typeId": "c547-1836-d8a-ff4f",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "M", "$text": "5\"", "typeId": "e703-ecb6-5ce7-aec1"},
+              {"name": "T", "$text": "8", "typeId": "d29d-cf75-fc2d-34a4"},
+              {"name": "Sv", "$text": "2+", "typeId": "450-a17e-9d5e-29da"},
+              {"name": "W", "$text": "8", "typeId": "750a-a2ec-90d3-21fe"},
+              {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
+              {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
+              {"name": "InSv", "$text": "5+", "typeId": "55a7-5b54-c60d-11dc"},
+              {"name": "Base", "$text": "50mm", "typeId": "nr-base-size"},
+              {"name": "Transport Space", "$text": "3", "typeId": "066b-99aa-fbd6-9a44"}
+            ]
+          },
+          {
+            "name": "I ain't so easy to kill.",
+            "id": "f108-4e9e-7722-b82b",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "The first time this model is **destroyed**, roll one D6 at the end of the phase. On a 2+, set this model back up on the **battlefield** as close as **possible** to where it was **destroyed** and not within **Engagement Range** of any enemy units, with 2D3 wounds remaining.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "SPACE MARINE!",
+            "id": "5ce6-dd88-5e8a-2106",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "While this unit is **engaged** in **combat** add 1 to this units **hit roll**. If the target of this units **melee attack** is an **Adeptus Astartes** this unit can also **re-roll hit rolls** of 1 and if the target contains atleast 1 **Titus** **re-roll wound rolls of 1**.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Leader",
+            "id": "65d7-e200-1079-020b",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [{"name": "Description", "$text": "**Warboss Grimskull** can lead:\n- **Boyz**\n- **Meganobz**", "typeId": "9b8f-694b-e5e-b573"}]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapons",
+            "id": "4237-29e3-7532-984a",
+            "hidden": false,
+            "selectionEntries": [
+              {
+                "name": "Cuztom Twin Big Shoota",
+                "id": "e58f-f3e7-1c8b-95cc",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "9121-ecad-b499-2a31", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "4c32-f530-ad25-7cd0", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "profiles": [
+                  {
+                    "name": "Cuztom Twin Big Shoota",
+                    "id": "5e74-0850-fa44-830d",
+                    "hidden": false,
+                    "typeId": "f77d-b953-8fa4-b762",
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {"name": "Range", "$text": "18\"", "typeId": "9896-9419-16a1-92fc"},
+                      {"name": "A", "$text": "6", "typeId": "3bb-c35f-f54-fb08"},
+                      {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
+                      {"name": "S", "$text": "6", "typeId": "2229-f494-25db-c5d3"},
+                      {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
+                      {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
+                      {"name": "Keywords", "$text": "Twin-Linked, Rapid Fire 6", "typeId": "7f1b-8591-2fcf-d01c"},
+                      {"name": "Weapon Type", "$text": "Bolt", "typeId": "d9da-56f2-8362-c7d8"}
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Grim Claw",
+                "id": "87ef-040c-1c0c-361f",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "e8bd-2cb4-9656-9ac0", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "b4e4-0cbb-0810-3a68", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "profiles": [
+                  {
+                    "name": "Grim Klaw",
+                    "id": "4d5f-5e62-a956-ba94",
+                    "hidden": false,
+                    "typeId": "8a40-4aaa-c780-9046",
+                    "typeName": "Melee Weapons",
+                    "characteristics": [
+                      {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+                      {"name": "A", "$text": "6", "typeId": "2337-daa1-6682-b110"},
+                      {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
+                      {"name": "S", "$text": "15", "typeId": "ab33-d393-96ce-ccba"},
+                      {"name": "AP", "$text": "-3", "typeId": "41a0-1301-112a-e2f2"},
+                      {"name": "D", "$text": "3", "typeId": "3254-9fe6-d824-513e"},
+                      {"name": "Keywords", "$text": "\n", "typeId": "893f-9000-ccf7-648e"},
+                      {"name": "Weapon Type", "$text": "Power, Unqiue", "typeId": "ac37-f66f-253c-2d41"}
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Nemeroth (Standard)",
+        "id": "544c-0f04-3d07-3276",
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "categoryLinks": [
+          {"name": "Epic Hero", "id": "f603-7817-73c1-9d7d", "hidden": false, "primary": true, "targetId": "4f3a-f0f7-6647-348d"},
+          {"name": "Character", "id": "44d6-df61-88d8-5ae1", "hidden": false, "primary": false, "targetId": "9cfd-1c32-585f-7d5c"},
+          {"name": "Infantry", "id": "cc96-4324-c292-a091", "hidden": false, "primary": false, "targetId": "cf47-a0d7-7207-29dc"},
+          {"name": "Leader", "id": "a95b-386c-6197-ddd2", "hidden": false, "primary": false, "targetId": "1556-9b56-fba6-4370"},
+          {"name": "Faction: Heretic Astartes", "id": "e75d-13d0-4675-e20e", "hidden": false, "primary": false, "targetId": "1e42-dfae-cbdd-207d"},
+          {"name": "DLC", "id": "8de0-25fa-c85f-94a3", "hidden": false, "primary": false, "targetId": "6e27-cd9d-7c91-9d2c"},
+          {"name": "Nemeroth", "id": "0500-c18c-a67f-cc59", "hidden": false, "primary": false, "targetId": "a83c-97a5-0b03-9950"},
+          {"name": "Psyker", "id": "8213-6306-df3a-59e9", "hidden": false, "primary": false, "targetId": "13bf-2bee-3ae0-b414"}
+        ],
+        "constraints": [{"id": "200f-5c59-0e0a-72d2", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "max", "value": 1}],
+        "costs": [
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 200},
+          {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+          {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+          {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+          {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+          {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+          {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+          {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0}
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "2fdb-c8c5-9f0b-7466",
+                "childName": "Show DLC",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Nemeroth",
+            "id": "4db6-b900-665a-bc9e",
+            "hidden": false,
+            "typeId": "c547-1836-d8a-ff4f",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "M", "$text": "5\"", "typeId": "e703-ecb6-5ce7-aec1"},
+              {"name": "T", "$text": "6", "typeId": "d29d-cf75-fc2d-34a4"},
+              {"name": "Sv", "$text": "2+", "typeId": "450-a17e-9d5e-29da"},
+              {"name": "W", "$text": "7", "typeId": "750a-a2ec-90d3-21fe"},
+              {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
+              {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
+              {"name": "InSv", "$text": "4+", "typeId": "55a7-5b54-c60d-11dc"},
+              {"name": "Base", "$text": "50mm", "typeId": "nr-base-size"},
+              {"name": "Transport Space", "$text": "2", "typeId": "066b-99aa-fbd6-9a44"}
+            ]
+          },
+          {
+            "name": "Deamonic Incursion (Psychic Level 2)",
+            "id": "33af-8587-2bfd-9218",
+            "hidden": false,
+            "typeId": "7e03-38c2-7fea-e955",
+            "typeName": "Psychic Abilities",
+            "characteristics": [
+              {
+                "name": "Descriptions",
+                "$text": "In your **command phase** if **Nemeroth** is not battle shocked you can use this ability. Make a **psichic roll** on 1D6:\n- On a 1: This unit is **battle-shocked**\n- Else: You can **Deep Strike** a **Deamon infantry** unit withing 3\" of **Nemeroth** and insted of 8\" they must be at least 3\" away from all other **enemy** units.",
+                "typeId": "1917-301f-5d49-2f76"
+              }
+            ]
+          },
+          {
+            "name": "Dark Gift (Psyker level 2)",
+            "id": "f67a-9454-c368-4837",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [{"name": "Description", "$text": "This model has the psychic abilities listed in the Psychic Abilities section (see left).", "typeId": "9b8f-694b-e5e-b573"}]
+          }
+        ],
+        "rules": [
+          {
+            "name": "Dark Gifts",
+            "id": "8c10-aa02-ff31-c292",
+            "description": "**Nemeroth** has a psyker level of 1 of higher, specified in that unit's abilities. Each Psychic ability has a psychic level of 1 or higher, specified in that ability's name. \n\n\nIn a battle round he can use a number of psychic abilities whose total psychic level does not exceed his psyker level",
+            "hidden": false
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapons",
+            "id": "1909-2d37-ab15-9adc",
+            "hidden": false,
+            "selectionEntries": [
+              {
+                "name": "Pair of Accursed Lightning Claws",
+                "id": "e71f-bce5-4e81-1e21",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "c708-2b4f-9e35-24d2", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "4467-ec82-f5a4-6294", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "infoLinks": [{"name": "Twin-linked", "id": "b936-dd2f-c0b9-fb50", "hidden": false, "targetId": "cf93-ad4d-2f08-a79d", "type": "rule"}],
+                "profiles": [
+                  {
+                    "name": "Pair of Accursed Lightning Claws",
+                    "id": "47a5-4210-fafd-c281",
+                    "hidden": false,
+                    "typeId": "8a40-4aaa-c780-9046",
+                    "typeName": "Melee Weapons",
+                    "characteristics": [
+                      {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+                      {"name": "A", "$text": "8", "typeId": "2337-daa1-6682-b110"},
+                      {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
+                      {"name": "S", "$text": "6", "typeId": "ab33-d393-96ce-ccba"},
+                      {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
+                      {"name": "D", "$text": "2", "typeId": "3254-9fe6-d824-513e"},
+                      {"name": "Keywords", "$text": "Twin-Linked", "typeId": "893f-9000-ccf7-648e"},
+                      {"name": "Weapon Type", "$text": "Corrupted, Power", "typeId": "ac37-f66f-253c-2d41"}
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Stone-Crusher Carnifex Brood",
+        "id": "cfde-5f9d-6e2d-1e42",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "Monster", "id": "53b7-b6d2-d7ed-9eb8", "hidden": false, "primary": true, "targetId": "9693-cf84-fe69-37a9"},
+          {"name": "Faction: Tyranids", "id": "9465-5a15-bc08-7516", "hidden": false, "primary": false, "targetId": "d1d8-6ae0-1be7-e9e"},
+          {"name": "Stone-Crusher Carnifex Brood", "id": "7ce1-f34a-0bac-43ec", "hidden": false, "primary": false, "targetId": "2824-3997-2b6f-02e4"},
+          {"name": "DLC", "id": "87b5-e426-8fe5-05fd", "hidden": false, "primary": false, "targetId": "6e27-cd9d-7c91-9d2c"}
+        ],
+        "constraints": [{"id": "330a-d198-af1c-e5ad", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "max", "value": 3}],
+        "costs": [
+          {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+          {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+          {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+          {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+          {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+          {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+          {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0}
+        ],
+        "infoLinks": [
+          {
+            "name": "Deadly Demise",
+            "id": "024d-27d3-5a7c-618b",
+            "hidden": false,
+            "targetId": "b68a-5ded-65ac-98c",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "append", "value": 1}]
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "2fdb-c8c5-9f0b-7466",
+                "childName": "Show DLC",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "affects": "self.entries",
+            "field": "category",
+            "type": "set-primary",
+            "value": "e338-111e-d0c6-b687",
+            "conditions": [
+              {
+                "childId": "5c79-ed71-c3c7-9541",
+                "childName": "Monstrous Brood ",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "affects": "self.entries.recursive",
+            "field": "category",
+            "type": "add",
+            "value": "9d38-1959-bd3a-aec5",
+            "conditions": [
+              {
+                "childId": "bfbf-1562-741a-2663",
+                "childName": "Monstrous Overlord",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "self",
+                "shared": true,
+                "traverseAssociationGroup": true,
+                "type": "instanceOf",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "330a-d198-af1c-e5ad",
+            "type": "set",
+            "value": 3,
+            "conditions": [
+              {
+                "childId": "5c79-ed71-c3c7-9541",
+                "childName": "Monstrous Brood ",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Carapace Chitin Rams",
+            "id": "bde8-7055-0000-5731",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Each time this unit finishes a **charge move**, you can select 1 **enemy unit** that is within **engagement range** and roll 1D6 per model in this unit; on a 4+ that unit suffers D3 **mortal wounds** unless the target is a **Vehicle** or **Monster** then it suffers D6 **Mortal Wounds**. On turn this unit charges add 1 to the **hit roll** for all **melee attacks** made by this unit for the turn.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Stone-Crusher Carnifex",
+            "id": "da12-45d0-bcaf-a788",
+            "hidden": false,
+            "import": true,
+            "type": "model",
+            "constraints": [
+              {"id": "b650-c058-cc38-d678", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "7831-d6a5-6955-7398", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2}
+            ],
+            "costs": [
+              {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 120},
+              {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+              {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+              {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+              {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+              {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+              {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+              {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0}
+            ],
+            "modifiers": [
+              {
+                "field": "7831-d6a5-6955-7398",
+                "type": "increment",
+                "value": 2,
+                "conditions": [{"childId": "9d38-1959-bd3a-aec5", "childName": "Ravernous Brood", "field": "selections", "scope": "parent", "shared": true, "type": "instanceOf", "value": 1}]
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Stone-Crusher Carnifex",
+                "id": "b827-7817-6d6a-2655",
+                "hidden": false,
+                "typeId": "c547-1836-d8a-ff4f",
+                "typeName": "Unit",
+                "characteristics": [
+                  {"name": "M", "$text": "7\"", "typeId": "e703-ecb6-5ce7-aec1"},
+                  {"name": "T", "$text": "7", "typeId": "d29d-cf75-fc2d-34a4"},
+                  {"name": "Sv", "$text": "3+", "typeId": "450-a17e-9d5e-29da"},
+                  {"name": "W", "$text": "8", "typeId": "750a-a2ec-90d3-21fe"},
+                  {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
+                  {"name": "OC", "$text": "3", "typeId": "bef7-942a-1a23-59f8"},
+                  {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
+                  {"name": "Base", "$text": "60mm", "typeId": "nr-base-size"},
+                  {"name": "Transport Space", "$text": "-", "typeId": "066b-99aa-fbd6-9a44"}
+                ]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "Weapons",
+                "id": "5ffb-47df-23d1-3751",
+                "hidden": false,
+                "selectionEntries": [
+                  {
+                    "name": "Thresher Scythe",
+                    "id": "b7ec-3dd9-b93d-8a97",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "constraints": [
+                      {"id": "644c-078f-70e1-b3ec", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "30f0-f00c-d42d-ba43", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Thresher Scythe",
+                        "id": "2c39-33c3-6423-775c",
+                        "hidden": false,
+                        "typeId": "8a40-4aaa-c780-9046",
+                        "typeName": "Melee Weapons",
+                        "characteristics": [
+                          {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+                          {"name": "A", "$text": "12", "typeId": "2337-daa1-6682-b110"},
+                          {"name": "WS", "$text": "4+", "typeId": "95d1-95f-45b4-11d6"},
+                          {"name": "S", "$text": "4", "typeId": "ab33-d393-96ce-ccba"},
+                          {"name": "AP", "$text": "-1", "typeId": "41a0-1301-112a-e2f2"},
+                          {"name": "D", "$text": "1", "typeId": "3254-9fe6-d824-513e"},
+                          {"name": "Keywords", "$text": "Extra Attacks", "typeId": "893f-9000-ccf7-648e"},
+                          {"name": "Weapon Type", "$text": "Slashing", "typeId": "ac37-f66f-253c-2d41"}
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "selectionEntryGroups": [
+                  {
+                    "name": "Arm Weapons",
+                    "id": "85a9-4791-c39f-be4a",
+                    "hidden": false,
+                    "constraints": [
+                      {"id": "8e00-647a-ccb6-0e40", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "c87c-2887-7478-330a", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ],
+                    "selectionEntries": [
+                      {
+                        "name": "Twin Wrecker Claws",
+                        "id": "9798-b3a1-0fad-eeaf",
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "costs": [
+                          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 10},
+                          {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+                          {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+                          {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+                          {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+                          {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+                          {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+                          {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0}
+                        ],
+                        "profiles": [
+                          {
+                            "name": "Twin Wrecker Claws",
+                            "id": "e8f9-5753-adc7-3bb0",
+                            "hidden": false,
+                            "typeId": "8a40-4aaa-c780-9046",
+                            "typeName": "Melee Weapons",
+                            "characteristics": [
+                              {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+                              {"name": "A", "$text": "5", "typeId": "2337-daa1-6682-b110"},
+                              {"name": "WS", "$text": "4+", "typeId": "95d1-95f-45b4-11d6"},
+                              {"name": "S", "$text": "14", "typeId": "ab33-d393-96ce-ccba"},
+                              {"name": "AP", "$text": "-3", "typeId": "41a0-1301-112a-e2f2"},
+                              {"name": "D", "$text": "3", "typeId": "3254-9fe6-d824-513e"},
+                              {"name": "Keywords", "$text": "Devastating Wounds [**Monster**/**Vehicle**], Twin-Linked", "typeId": "893f-9000-ccf7-648e"},
+                              {"name": "Weapon Type", "$text": "Crushing", "typeId": "ac37-f66f-253c-2d41"}
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "name": "Wrecker Claw and Bio-Flail",
+                        "id": "9966-d14a-7cb8-3f00",
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "selectionEntries": [
+                          {
+                            "name": "Bio-Flail",
+                            "id": "a725-69f5-a19b-6680",
+                            "hidden": false,
+                            "import": true,
+                            "type": "upgrade",
+                            "constraints": [
+                              {"id": "935e-d507-ba5c-a71c", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                              {"id": "7c5d-1e34-aeea-5bc5", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                            ],
+                            "profiles": [
+                              {
+                                "name": "Bio-Flail",
+                                "id": "9928-95f2-c208-3169",
+                                "hidden": false,
+                                "typeId": "8a40-4aaa-c780-9046",
+                                "typeName": "Melee Weapons",
+                                "characteristics": [
+                                  {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+                                  {"name": "A", "$text": "4", "typeId": "2337-daa1-6682-b110"},
+                                  {"name": "WS", "$text": "4+", "typeId": "95d1-95f-45b4-11d6"},
+                                  {"name": "S", "$text": "8", "typeId": "ab33-d393-96ce-ccba"},
+                                  {"name": "AP", "$text": "-1", "typeId": "41a0-1301-112a-e2f2"},
+                                  {"name": "D", "$text": "2", "typeId": "3254-9fe6-d824-513e"},
+                                  {"name": "Keywords", "$text": "Cleave 1", "typeId": "893f-9000-ccf7-648e"},
+                                  {"name": "Weapon Type", "$text": "Bio", "typeId": "ac37-f66f-253c-2d41"}
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "name": "Wrecker Claw",
+                            "id": "ca91-b0d1-a6cb-c0ef",
+                            "hidden": false,
+                            "import": true,
+                            "type": "upgrade",
+                            "constraints": [
+                              {"id": "0eff-fbad-9be5-d796", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                              {"id": "9a33-9986-67db-3138", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                            ],
+                            "profiles": [
+                              {
+                                "name": "Twin Wrecker Claws",
+                                "id": "76b5-f37e-d8b7-4fd2",
+                                "hidden": false,
+                                "typeId": "8a40-4aaa-c780-9046",
+                                "typeName": "Melee Weapons",
+                                "characteristics": [
+                                  {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+                                  {"name": "A", "$text": "3", "typeId": "2337-daa1-6682-b110"},
+                                  {"name": "WS", "$text": "4+", "typeId": "95d1-95f-45b4-11d6"},
+                                  {"name": "S", "$text": "14", "typeId": "ab33-d393-96ce-ccba"},
+                                  {"name": "AP", "$text": "-3", "typeId": "41a0-1301-112a-e2f2"},
+                                  {"name": "D", "$text": "3", "typeId": "3254-9fe6-d824-513e"},
+                                  {"name": "Keywords", "$text": "Devastating Wounds [**Monster**/**Vehicle**]", "typeId": "893f-9000-ccf7-648e"},
+                                  {"name": "Weapon Type", "$text": "Crushing", "typeId": "ac37-f66f-253c-2d41"}
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Wargear",
+                "id": "7620-5f36-96c1-06d2",
+                "hidden": false,
+                "selectionEntries": [
+                  {
+                    "name": "Adrenal Glands",
+                    "id": "e0e4-8c74-5b11-1403",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "constraints": [{"id": "f0f6-5aab-0ba6-cf34", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                    "costs": [
+                      {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 10},
+                      {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+                      {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+                      {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+                      {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+                      {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+                      {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+                      {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0}
+                    ],
+                    "modifiers": [
+                      {"affects": "self.entries.recursive.profiles.Unit", "field": "e703-ecb6-5ce7-aec1", "scope": "parent", "type": "increment", "value": 1},
+                      {"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "ab33-d393-96ce-ccba", "scope": "parent", "type": "increment", "value": 1}
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Adrenal Glands",
+                        "id": "9fff-bcc6-f752-9026",
+                        "hidden": false,
+                        "typeId": "9cc3-6d83-4dd3-9b64",
+                        "typeName": "Abilities",
+                        "characteristics": [{"name": "Description", "$text": "This model has +1 to **movement** and **strength**", "typeId": "9b8f-694b-e5e-b573"}]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Enhanced Senses",
+                    "id": "42e3-7f32-c1ae-1bdf",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "constraints": [{"id": "f25b-7deb-3b39-395e", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                    "costs": [
+                      {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 10},
+                      {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+                      {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+                      {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+                      {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+                      {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+                      {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+                      {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0}
+                    ],
+                    "modifiers": [{"affects": "self.entries.recursive.profiles.Ranged Weapons", "field": "94d-8a98-cf90-183e", "scope": "parent", "type": "set", "value": "3+"}],
+                    "profiles": [
+                      {
+                        "name": "Enhanced Senses",
+                        "id": "cd77-3dd4-5f8c-5123",
+                        "hidden": false,
+                        "typeId": "9cc3-6d83-4dd3-9b64",
+                        "typeName": "Abilities",
+                        "characteristics": [{"name": "Description", "$text": "A model with this has +1 **BS**", "typeId": "9b8f-694b-e5e-b573"}]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Toxin Sacs",
+                    "id": "6e45-f8c6-8a19-2c7b",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "constraints": [{"id": "9258-f28e-3030-a8c0", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                    "costs": [
+                      {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 5},
+                      {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+                      {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+                      {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+                      {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+                      {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+                      {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+                      {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0}
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Toxin Sacs",
+                        "id": "76a7-0eb4-c246-bcc6",
+                        "hidden": false,
+                        "typeId": "9cc3-6d83-4dd3-9b64",
+                        "typeName": "Abilities",
+                        "characteristics": [{"name": "Description", "$text": "This units **melee weapons** gain **[Devastating Wounds [non-Vehicle/Walker]]**", "typeId": "9b8f-694b-e5e-b573"}]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Thornback Brood",
+        "id": "e0a2-4e87-2818-4ecd",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "Monster", "id": "7ba6-54c4-9c3c-3086", "hidden": false, "primary": true, "targetId": "9693-cf84-fe69-37a9"},
+          {"name": "Faction: Tyranids", "id": "3c18-2661-5de3-4323", "hidden": false, "primary": false, "targetId": "d1d8-6ae0-1be7-e9e"},
+          {"name": "Thornback Brood", "id": "47ac-f07c-b149-ce33", "hidden": false, "primary": false, "targetId": "2a07-c0bd-44ba-564d"},
+          {"name": "DLC", "id": "b4c5-420a-a53a-9f8f", "hidden": false, "primary": false, "targetId": "6e27-cd9d-7c91-9d2c"}
+        ],
+        "constraints": [{"id": "8844-61c2-436f-5aa7", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "max", "value": 3}],
+        "infoLinks": [
+          {
+            "name": "Deadly Demise",
+            "id": "30ae-b581-7902-ea4d",
+            "hidden": false,
+            "targetId": "b68a-5ded-65ac-98c",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "append", "value": 1}]
+          }
+        ],
+        "modifiers": [
+          {
+            "affects": "self.entries.group.recursive.profiles.Ranged Weapons",
+            "field": "7f1b-8591-2fcf-d01c",
+            "join": ", ",
+            "skipIfPresent": "Lethal Hits",
+            "type": "append",
+            "value": "Lethal Hits [**Infantry**]"
+          },
+          {
+            "affects": "self.entries.group.recursive.profiles.Ranged Weapons",
+            "field": "7f1b-8591-2fcf-d01c",
+            "join": ", ",
+            "skipIfPresent": "Ignores Cover",
+            "type": "append",
+            "value": "Ignores Cover"
+          },
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "2fdb-c8c5-9f0b-7466",
+                "childName": "Show DLC",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "affects": "self.entries",
+            "field": "category",
+            "type": "set-primary",
+            "value": "e338-111e-d0c6-b687",
+            "conditions": [
+              {
+                "childId": "5c79-ed71-c3c7-9541",
+                "childName": "Monstrous Brood ",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "affects": "self.entries.recursive",
+            "field": "category",
+            "type": "add",
+            "value": "9d38-1959-bd3a-aec5",
+            "conditions": [
+              {
+                "childId": "bfbf-1562-741a-2663",
+                "childName": "Monstrous Overlord",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "self",
+                "shared": true,
+                "traverseAssociationGroup": true,
+                "type": "instanceOf",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "8844-61c2-436f-5aa7",
+            "type": "increment",
+            "value": 3,
+            "conditions": [
+              {
+                "childId": "5c79-ed71-c3c7-9541",
+                "childName": "Monstrous Brood ",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Armoured Exoskeleton",
+            "id": "088b-6938-9e45-63dd",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Each time an attack is allocated to a model with this reduce the damage characteristic of it by 1 to a minimum of 1. In addition if that weapon has **[Melta X]** Reduce x by 1 to a minimum of 0.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Blistering Assault",
+            "id": "16aa-1783-c06e-a183",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "In your opponent’s Shooting phase, when an enemy unit has shot, if a model in this unit lost a wound as a result of those attacks, this unit can make a **surge move** of up to D6+2\".",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Vicous Hunters",
+            "id": "6ad5-ced0-675a-ca25",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [{"name": "Description", "$text": "This units ranged weapons have:\n- **[Ignores Cover]**\n- **[Lethal Hits [ *Infantry* ]]**", "typeId": "9b8f-694b-e5e-b573"}]
+          },
+          {
+            "name": "Chitin Thorns",
+            "id": "ab00-8df9-493a-fd33",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {"name": "Description", "$text": "Models with this have +1 AP when targetting a **infantry** unit with its **melee attacks**.", "typeId": "9b8f-694b-e5e-b573"}
+            ]
+          },
+          {
+            "name": "Monstrous Brood",
+            "id": "816b-c153-fc03-905a",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "At the start of the Declare Battle Formations step, before any units have been set up, this unit can be split up to 3 units, each containing at least 1 model.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Thornback",
+            "id": "ff0c-c1dc-a40c-8c03",
+            "hidden": false,
+            "import": true,
+            "type": "model",
+            "constraints": [
+              {"id": "3741-f995-3135-e79c", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "5da5-10db-0b71-25a4", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 3}
+            ],
+            "costs": [
+              {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 75},
+              {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+              {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+              {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+              {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+              {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+              {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+              {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0}
+            ],
+            "infoLinks": [{"name": "Assault", "id": "04a1-9d44-0f5b-99a8", "hidden": false, "targetId": "fc8a-8c24-bae9-cc1c", "type": "rule"}],
+            "modifiers": [
+              {
+                "field": "5da5-10db-0b71-25a4",
+                "type": "increment",
+                "value": 2,
+                "conditions": [{"childId": "9d38-1959-bd3a-aec5", "childName": "Ravernous Brood", "field": "selections", "scope": "parent", "shared": true, "type": "instanceOf", "value": 1}]
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Thornback",
+                "id": "ba3f-b450-f0cf-1c51",
+                "hidden": false,
+                "typeId": "c547-1836-d8a-ff4f",
+                "typeName": "Unit",
+                "characteristics": [
+                  {"name": "M", "$text": "6\"", "typeId": "e703-ecb6-5ce7-aec1"},
+                  {"name": "T", "$text": "7", "typeId": "d29d-cf75-fc2d-34a4"},
+                  {"name": "Sv", "$text": "2+", "typeId": "450-a17e-9d5e-29da"},
+                  {"name": "W", "$text": "9", "typeId": "750a-a2ec-90d3-21fe"},
+                  {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
+                  {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
+                  {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
+                  {"name": "Base", "$text": "105mm x 70mm", "typeId": "nr-base-size"},
+                  {"name": "Transport Space", "$text": "-", "typeId": "066b-99aa-fbd6-9a44"}
+                ]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "Wargear",
+                "id": "1b70-f48b-4e71-087f",
+                "hidden": false,
+                "selectionEntries": [
+                  {
+                    "name": "Adrenal Glands",
+                    "id": "2f39-e098-41d6-f627",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "constraints": [{"id": "cbb0-b836-8e81-4d6d", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                    "costs": [
+                      {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 10},
+                      {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+                      {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+                      {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+                      {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+                      {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+                      {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+                      {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0}
+                    ],
+                    "modifiers": [
+                      {"affects": "self.entries.recursive.profiles.Unit", "field": "e703-ecb6-5ce7-aec1", "scope": "parent", "type": "increment", "value": 1},
+                      {"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "ab33-d393-96ce-ccba", "scope": "parent", "type": "increment", "value": 1}
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Adrenal Glands",
+                        "id": "0420-4421-7484-e76a",
+                        "hidden": false,
+                        "typeId": "9cc3-6d83-4dd3-9b64",
+                        "typeName": "Abilities",
+                        "characteristics": [{"name": "Description", "$text": "This model has +1 to **movement** and **strength**", "typeId": "9b8f-694b-e5e-b573"}]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Enhanced Senses",
+                    "id": "4732-1c9a-07ad-14b6",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "constraints": [{"id": "43b9-dcf9-804f-0c15", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                    "costs": [
+                      {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 10},
+                      {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+                      {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+                      {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+                      {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+                      {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+                      {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+                      {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0}
+                    ],
+                    "modifiers": [{"affects": "self.entries.recursive.profiles.Ranged Weapons", "field": "94d-8a98-cf90-183e", "scope": "parent", "type": "set", "value": "3+"}],
+                    "profiles": [
+                      {
+                        "name": "Enhanced Senses",
+                        "id": "9e8d-e771-de45-2413",
+                        "hidden": false,
+                        "typeId": "9cc3-6d83-4dd3-9b64",
+                        "typeName": "Abilities",
+                        "characteristics": [{"name": "Description", "$text": "A model with this has +1 **BS**", "typeId": "9b8f-694b-e5e-b573"}]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Toxin Sacs",
+                    "id": "f345-f698-1736-a36a",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "constraints": [{"id": "33aa-451b-0741-c5d5", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                    "costs": [
+                      {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 5},
+                      {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+                      {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+                      {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+                      {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+                      {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+                      {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+                      {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0}
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Toxin Sacs",
+                        "id": "cb98-3767-bc43-19f3",
+                        "hidden": false,
+                        "typeId": "9cc3-6d83-4dd3-9b64",
+                        "typeName": "Abilities",
+                        "characteristics": [{"name": "Description", "$text": "This units **melee weapons** gain **[Devastating Wounds [non-Vehicle/Walker]]**", "typeId": "9b8f-694b-e5e-b573"}]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Weapons",
+                "id": "239c-4e1d-6bd5-8167",
+                "hidden": false,
+                "selectionEntries": [
+                  {
+                    "name": "Spine Banks",
+                    "id": "5f1f-aaa1-923b-bb92",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "constraints": [{"id": "104f-685e-d0e8-6f4f", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                    "costs": [
+                      {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 5},
+                      {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+                      {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+                      {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+                      {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+                      {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+                      {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+                      {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0}
+                    ],
+                    "infoLinks": [{"name": "Assault", "id": "7ae3-6cfb-deae-1241", "hidden": false, "targetId": "fc8a-8c24-bae9-cc1c", "type": "rule"}],
+                    "profiles": [
+                      {
+                        "name": "Spine banks",
+                        "id": "65f2-bc32-90b9-0887",
+                        "hidden": false,
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {"name": "Range", "$text": "6\"", "typeId": "9896-9419-16a1-92fc"},
+                          {"name": "A", "$text": "5", "typeId": "3bb-c35f-f54-fb08"},
+                          {"name": "BS", "$text": "4+", "typeId": "94d-8a98-cf90-183e"},
+                          {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
+                          {"name": "AP", "$text": "0", "typeId": "9ead-8a10-520-de15"},
+                          {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
+                          {"name": "Keywords", "$text": "Assault", "typeId": "7f1b-8591-2fcf-d01c"},
+                          {"name": "Weapon Type", "$text": "Bio, Spike", "typeId": "d9da-56f2-8362-c7d8"}
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Thresher Scythe",
+                    "id": "b2a1-fd6a-6625-2228",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "constraints": [{"id": "0816-8edd-3fd7-47a7", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                    "costs": [
+                      {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 5},
+                      {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+                      {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+                      {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+                      {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+                      {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+                      {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+                      {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0}
+                    ],
+                    "infoLinks": [{"name": "Extra Attacks", "id": "9180-c788-f78c-9dc8", "hidden": false, "targetId": "115b-79dc-f723-d761", "type": "rule"}],
+                    "profiles": [
+                      {
+                        "name": "Thresher Scythe",
+                        "id": "b993-aecb-8049-b02a",
+                        "hidden": false,
+                        "typeId": "8a40-4aaa-c780-9046",
+                        "typeName": "Melee Weapons",
+                        "characteristics": [
+                          {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+                          {"name": "A", "$text": "6", "typeId": "2337-daa1-6682-b110"},
+                          {"name": "WS", "$text": "3+", "typeId": "95d1-95f-45b4-11d6"},
+                          {"name": "S", "$text": "9", "typeId": "ab33-d393-96ce-ccba"},
+                          {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
+                          {"name": "D", "$text": "3", "typeId": "3254-9fe6-d824-513e"},
+                          {"name": "Keywords", "$text": "Extra Attack", "typeId": "893f-9000-ccf7-648e"},
+                          {"name": "Weapon Type", "$text": "Slashing", "typeId": "ac37-f66f-253c-2d41"}
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "selectionEntryGroups": [
+                  {
+                    "name": "Primary",
+                    "id": "70a6-1aaa-e486-fc26",
+                    "hidden": false,
+                    "constraints": [
+                      {"id": "a73f-cc4c-e51a-63bb", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "7929-066e-1da7-9f59", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ],
+                    "selectionEntries": [
+                      {
+                        "name": "2x Devoures with Brainleech worms",
+                        "id": "cf50-2acb-d49a-a256",
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "selectionEntries": [
+                          {
+                            "name": "Devourers with brainleech worms",
+                            "id": "113c-09ca-b574-bcb6",
+                            "hidden": false,
+                            "import": true,
+                            "type": "upgrade",
+                            "constraints": [
+                              {"id": "80d2-f337-dff6-c0ea", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 2},
+                              {"id": "0be6-d568-2783-c3bf", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2}
+                            ],
+                            "profiles": [
+                              {
+                                "name": "Devourers with brainleech worms",
+                                "id": "da48-ddc5-5cca-7ecc",
+                                "hidden": false,
+                                "typeId": "f77d-b953-8fa4-b762",
+                                "typeName": "Ranged Weapons",
+                                "characteristics": [
+                                  {"name": "Range", "$text": "18\"", "typeId": "9896-9419-16a1-92fc"},
+                                  {"name": "A", "$text": "12", "typeId": "3bb-c35f-f54-fb08"},
+                                  {"name": "BS", "$text": "4+", "typeId": "94d-8a98-cf90-183e"},
+                                  {"name": "S", "$text": "6", "typeId": "2229-f494-25db-c5d3"},
+                                  {"name": "AP", "$text": "0", "typeId": "9ead-8a10-520-de15"},
+                                  {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
+                                  {"name": "Keywords", "$text": "", "typeId": "7f1b-8591-2fcf-d01c"},
+                                  {"name": "Weapon Type", "$text": "Bio", "typeId": "d9da-56f2-8362-c7d8"}
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "name": "2x Devoures with slimer maggots",
+                        "id": "0cd1-84c3-f5fc-1e87",
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "selectionEntries": [
+                          {
+                            "name": "Deathspitters with slimer maggots",
+                            "id": "a289-08fa-de1b-8f9d",
+                            "hidden": false,
+                            "import": true,
+                            "type": "upgrade",
+                            "constraints": [
+                              {"id": "e3c0-c20c-f6de-66f4", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 2},
+                              {"id": "93c1-97b2-8e03-f211", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2}
+                            ],
+                            "profiles": [
+                              {
+                                "name": "Deathspitters with slimer maggots",
+                                "id": "39d5-ac53-e745-7a99",
+                                "hidden": false,
+                                "typeId": "f77d-b953-8fa4-b762",
+                                "typeName": "Ranged Weapons",
+                                "characteristics": [
+                                  {"name": "Range", "$text": "24\"", "typeId": "9896-9419-16a1-92fc"},
+                                  {"name": "A", "$text": "6", "typeId": "3bb-c35f-f54-fb08"},
+                                  {"name": "BS", "$text": "4+", "typeId": "94d-8a98-cf90-183e"},
+                                  {"name": "S", "$text": "7", "typeId": "2229-f494-25db-c5d3"},
+                                  {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
+                                  {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
+                                  {"name": "Keywords", "$text": "", "typeId": "7f1b-8591-2fcf-d01c"},
+                                  {"name": "Weapon Type", "$text": "Bio", "typeId": "d9da-56f2-8362-c7d8"}
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Secondary",
+                    "id": "b430-516c-0e62-64ab",
+                    "defaultSelectionEntryId": "4502-ca8b-4acb-6166",
+                    "hidden": false,
+                    "constraints": [
+                      {"id": "55c9-4551-97ca-18e5", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "2f3f-db04-e865-7a6d", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ],
+                    "selectionEntries": [
+                      {
+                        "name": "2 Scything Talons",
+                        "id": "4502-ca8b-4acb-6166",
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "selectionEntries": [
+                          {
+                            "name": "Scything Talons",
+                            "id": "f543-acd8-ae16-946f",
+                            "hidden": false,
+                            "import": true,
+                            "type": "upgrade",
+                            "constraints": [
+                              {"id": "60fc-469e-206c-85f2", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 2},
+                              {"id": "3211-f151-8c4f-098a", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2}
+                            ],
+                            "profiles": [
+                              {
+                                "name": "Sything Talons",
+                                "id": "2a82-d072-d2ed-1375",
+                                "hidden": false,
+                                "typeId": "8a40-4aaa-c780-9046",
+                                "typeName": "Melee Weapons",
+                                "characteristics": [
+                                  {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+                                  {"name": "A", "$text": "6", "typeId": "2337-daa1-6682-b110"},
+                                  {"name": "WS", "$text": "3+", "typeId": "95d1-95f-45b4-11d6"},
+                                  {"name": "S", "$text": "9", "typeId": "ab33-d393-96ce-ccba"},
+                                  {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
+                                  {"name": "D", "$text": "3", "typeId": "3254-9fe6-d824-513e"},
+                                  {"name": "Keywords", "$text": "", "typeId": "893f-9000-ccf7-648e"},
+                                  {"name": "Weapon Type", "$text": "Slashing", "typeId": "ac37-f66f-253c-2d41"}
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "name": "Stranglethorn cannon",
+                        "id": "a729-ad6c-b21a-4169",
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "costs": [
+                          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 10},
+                          {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+                          {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+                          {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+                          {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+                          {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+                          {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+                          {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0}
+                        ],
+                        "infoLinks": [{"name": "Blast", "id": "8164-a7b8-5caa-c8e4", "hidden": false, "targetId": "6c1f-1cf7-ff25-c99e", "type": "rule"}],
+                        "profiles": [
+                          {
+                            "name": "Stranglethorn cannon",
+                            "id": "b67b-d82a-1cb2-bd36",
+                            "hidden": false,
+                            "typeId": "f77d-b953-8fa4-b762",
+                            "typeName": "Ranged Weapons",
+                            "characteristics": [
+                              {"name": "Range", "$text": "36\"", "typeId": "9896-9419-16a1-92fc"},
+                              {"name": "A", "$text": "D6+1", "typeId": "3bb-c35f-f54-fb08"},
+                              {"name": "BS", "$text": "4+", "typeId": "94d-8a98-cf90-183e"},
+                              {"name": "S", "$text": "7", "typeId": "2229-f494-25db-c5d3"},
+                              {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
+                              {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
+                              {"name": "Keywords", "$text": "Blast", "typeId": "7f1b-8591-2fcf-d01c"},
+                              {"name": "Weapon Type", "$text": "Bio, Auto", "typeId": "d9da-56f2-8362-c7d8"}
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Monstrous Brood ",
+        "id": "5c79-ed71-c3c7-9541",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 1,
+        "type": "upgrade",
+        "categoryLinks": [
+          {"name": "Purge the Foe", "id": "9a87-175b-ddcb-bf8d", "hidden": false, "primary": true, "targetId": "6fe0-3dbe-f7e0-10bb"},
+          {"name": "Monsterous Behmouths", "id": "59b3-caa8-708d-d8bb", "hidden": false, "primary": false, "targetId": "dd94-8fb2-abab-6231"}
+        ],
+        "constraints": [{"id": "1a32-f57a-bb07-1df7", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+        "costs": [
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
+          {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+          {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+          {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+          {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+          {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+          {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 1},
+          {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0}
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [{"childId": "1d6e-2579-8e7f-1ed4", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Monstrous Brood ",
+            "id": "9c87-ac99-48bf-972c",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "- **Carnifex**, **Stone-crusher Carnifex**, **Thronback** gain **Battleline**\n- If **Old One Eye**is your warlord he gains +1 to his **[Feel No Pain]**, +2 **melee attacks** and increase the number of models that can be taken if he is leading a unit by 2",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Imperator Titan",
+        "id": "fbfc-130d-2321-6ae5",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "categoryLinks": [
+          {"name": "Allies: Adeptus Titanicus", "id": "e4d1-aaa5-0c9e-7c97", "hidden": false, "primary": true, "targetId": "9988-6b5e-660e-d973"},
+          {"name": "Vehicle", "id": "a7ef-9935-3c72-d68e", "hidden": false, "primary": false, "targetId": "dbd4-63-af05-998"},
+          {"name": "Walker", "id": "1c99-a56a-6d1d-240a", "hidden": false, "primary": false, "targetId": "6dda-e157-334d-e93a"},
+          {"name": "Titanic", "id": "acc5-42ea-ccbe-8e45", "hidden": false, "primary": false, "targetId": "5929-ad51-d006-e008"},
+          {"name": "Towering", "id": "b0a3-4062-3350-631e", "hidden": false, "primary": false, "targetId": "d666-e2c9-b6cc-5716"},
+          {"name": "Imperator Titan", "id": "2182-f3db-60bf-169f", "hidden": false, "primary": false, "targetId": "b22d-6e09-939c-86f4"},
+          {"name": "Adeptus Titanicus", "id": "acbf-5d32-5fa9-01af", "hidden": false, "primary": false, "targetId": "929b-4131-59f5-644c"},
+          {"name": "Imperium", "id": "0655-734c-6d65-ed6f", "hidden": false, "primary": false, "targetId": "aff3-d6a3-2a95-9dc"},
+          {"name": "DLC", "id": "6266-5c81-c5be-d112", "hidden": false, "primary": false, "targetId": "6e27-cd9d-7c91-9d2c"}
+        ],
+        "constraints": [{"id": "6a13-0756-834d-8d2a", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "max", "value": 1}],
+        "costs": [
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 5000},
+          {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+          {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+          {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+          {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+          {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+          {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+          {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0}
+        ],
+        "infoLinks": [
+          {
+            "name": "Deadly Demise",
+            "id": "b3ff-85ae-cb77-16a8",
+            "hidden": false,
+            "targetId": "b68a-5ded-65ac-98c",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "append", "value": "3D6+9"}]
+          },
+          {"name": "Super-Heavy Walker", "id": "5e91-5559-9e28-ea71", "hidden": false, "targetId": "5e13-1624-d280-418d", "type": "rule"}
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "2fdb-c8c5-9f0b-7466",
+                "childName": "Show DLC",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Imperator Titan",
+            "id": "7d4e-941e-b8e7-fc87",
+            "hidden": false,
+            "typeId": "c547-1836-d8a-ff4f",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "M", "$text": "8\"", "typeId": "e703-ecb6-5ce7-aec1"},
+              {"name": "T", "$text": "20", "typeId": "d29d-cf75-fc2d-34a4"},
+              {"name": "Sv", "$text": "1+", "typeId": "450-a17e-9d5e-29da"},
+              {"name": "W", "$text": "150", "typeId": "750a-a2ec-90d3-21fe"},
+              {"name": "LD", "$text": "5+", "typeId": "58d2-b879-49c7-43bc"},
+              {"name": "OC", "$text": "50", "typeId": "bef7-942a-1a23-59f8"},
+              {"name": "InSv", "$text": "4+", "typeId": "55a7-5b54-c60d-11dc"},
+              {"name": "Base", "$text": "FRAME", "typeId": "nr-base-size"},
+              {"name": "Transport Space", "$text": "-", "typeId": "066b-99aa-fbd6-9a44"}
+            ]
+          },
+          {
+            "name": "City Titan",
+            "id": "4977-f5a5-2766-ccd1",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": " Each time you target this model with a **Stratagem**, you must spend 5 times that Stratagem’s stated **command Point** cost to do so.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Omnissiah's Shard",
+            "id": "4a96-3c72-35d4-0ff7",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Every **unit** this model makes an **attack** against must take a **battle-shock** test at -2",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Damaged - 1-50 Wounds Remaining",
+            "id": "f049-2748-8aae-46af",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "While this model has 1-50 wounds remaining, subtract 25 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the Hit roll.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Weapons",
+            "id": "0772-5fd8-ce28-c18e",
+            "hidden": false,
+            "selectionEntryGroups": [
+              {
+                "name": "Arm Weapons",
+                "id": "c48b-a544-d70d-2ed0",
+                "hidden": false,
+                "constraints": [
+                  {"id": "9bc1-38d8-4ddc-c8ee", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 2},
+                  {"id": "462a-f6f9-37df-4568", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2}
+                ],
+                "selectionEntries": [
+                  {
+                    "name": "Plasma Annihilator",
+                    "id": "d11b-e979-5e8a-d4ec",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "infoLinks": [
+                      {"name": "Blast", "id": "6207-4495-2fce-a715", "hidden": false, "targetId": "6c1f-1cf7-ff25-c99e", "type": "rule"},
+                      {"name": "Hazardous", "id": "0a63-d276-ebb3-ad95", "hidden": false, "targetId": "8367-374c-f87-c627", "type": "rule"}
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Plasma Annihilator - Standard",
+                        "id": "b73e-2d6c-26f4-6df7",
+                        "hidden": false,
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {"name": "Range", "$text": "86\"", "typeId": "9896-9419-16a1-92fc"},
+                          {"name": "A", "$text": "3D6+9", "typeId": "3bb-c35f-f54-fb08"},
+                          {"name": "BS", "$text": "2+", "typeId": "94d-8a98-cf90-183e"},
+                          {"name": "S", "$text": "15", "typeId": "2229-f494-25db-c5d3"},
+                          {"name": "AP", "$text": "-5", "typeId": "9ead-8a10-520-de15"},
+                          {"name": "D", "$text": "7", "typeId": "a354-c1c8-a745-f9e3"},
+                          {"name": "Keywords", "$text": "Blast 2", "typeId": "7f1b-8591-2fcf-d01c"},
+                          {"name": "Weapon Type", "$text": "Plasma", "typeId": "d9da-56f2-8362-c7d8"}
+                        ]
+                      },
+                      {
+                        "name": "Plasma Annihilator - Supercharge",
+                        "id": "c559-25cf-2ed9-1573",
+                        "hidden": false,
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {"name": "Range", "$text": "86\"", "typeId": "9896-9419-16a1-92fc"},
+                          {"name": "A", "$text": "3D6+9", "typeId": "3bb-c35f-f54-fb08"},
+                          {"name": "BS", "$text": "2+", "typeId": "94d-8a98-cf90-183e"},
+                          {"name": "S", "$text": "18", "typeId": "2229-f494-25db-c5d3"},
+                          {"name": "AP", "$text": "-5", "typeId": "9ead-8a10-520-de15"},
+                          {"name": "D", "$text": "12", "typeId": "a354-c1c8-a745-f9e3"},
+                          {"name": "Keywords", "$text": "Blast 2, Hazardous", "typeId": "7f1b-8591-2fcf-d01c"},
+                          {"name": "Weapon Type", "$text": "Plasma", "typeId": "d9da-56f2-8362-c7d8"}
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Hellstorm Cannon",
+                    "id": "7f5a-5111-fc09-2278",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "infoLinks": [
+                      {"name": "Devastating Wounds", "id": "cd8f-5ea3-89ac-a563", "hidden": false, "targetId": "be1e-ac8e-1e2c-3528", "type": "rule"},
+                      {"name": "Anti", "id": "5a4c-fc7b-ddd2-f7a5", "hidden": false, "targetId": "4111-82e3-9444-e942", "type": "rule"}
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Hellstorm Cannon",
+                        "id": "7083-16a6-5d3b-76ee",
+                        "hidden": false,
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {"name": "Range", "$text": "96\"", "typeId": "9896-9419-16a1-92fc"},
+                          {"name": "A", "$text": "6", "typeId": "3bb-c35f-f54-fb08"},
+                          {"name": "BS", "$text": "2+", "typeId": "94d-8a98-cf90-183e"},
+                          {"name": "S", "$text": "32", "typeId": "2229-f494-25db-c5d3"},
+                          {"name": "AP", "$text": "-6", "typeId": "9ead-8a10-520-de15"},
+                          {"name": "D", "$text": "6", "typeId": "a354-c1c8-a745-f9e3"},
+                          {"name": "Keywords", "$text": "Devastating Wounds, Anti-Towering 2+", "typeId": "7f1b-8591-2fcf-d01c"},
+                          {"name": "Weapon Type", "$text": "Destroyer", "typeId": "d9da-56f2-8362-c7d8"}
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Carapace Weapons",
+                "id": "c2c3-cb19-2faf-2a2f",
+                "hidden": false,
+                "constraints": [
+                  {"id": "7ace-b79c-4e71-ca29", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 6},
+                  {"id": "116a-0238-62b6-e816", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 6}
+                ],
+                "selectionEntries": [
+                  {
+                    "name": "Laser Blaster",
+                    "id": "5e42-c112-5bda-3451",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "profiles": [
+                      {
+                        "name": "Laser Blaster",
+                        "id": "31e1-f79a-ab12-f46b",
+                        "hidden": false,
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {"name": "Range", "$text": "72\"", "typeId": "9896-9419-16a1-92fc"},
+                          {"name": "A", "$text": "6", "typeId": "3bb-c35f-f54-fb08"},
+                          {"name": "BS", "$text": "2+", "typeId": "94d-8a98-cf90-183e"},
+                          {"name": "S", "$text": "16", "typeId": "2229-f494-25db-c5d3"},
+                          {"name": "AP", "$text": "-4", "typeId": "9ead-8a10-520-de15"},
+                          {"name": "D", "$text": "D6+3", "typeId": "a354-c1c8-a745-f9e3"},
+                          {"name": "Keywords", "$text": "Blast 1", "typeId": "7f1b-8591-2fcf-d01c"},
+                          {"name": "Weapon Type", "$text": "Las", "typeId": "d9da-56f2-8362-c7d8"}
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Plasma Destructor",
+                    "id": "9cfa-83ae-c5ae-86bc",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "profiles": [
+                      {
+                        "name": "Plasma Destructor - Standard",
+                        "id": "b291-a75c-92d1-64e7",
+                        "hidden": false,
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {"name": "Range", "$text": "72\"", "typeId": "9896-9419-16a1-92fc"},
+                          {"name": "A", "$text": "2D6+6", "typeId": "3bb-c35f-f54-fb08"},
+                          {"name": "BS", "$text": "2+", "typeId": "94d-8a98-cf90-183e"},
+                          {"name": "S", "$text": "10", "typeId": "2229-f494-25db-c5d3"},
+                          {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
+                          {"name": "D", "$text": "5", "typeId": "a354-c1c8-a745-f9e3"},
+                          {"name": "Keywords", "$text": "Blast 1", "typeId": "7f1b-8591-2fcf-d01c"},
+                          {"name": "Weapon Type", "$text": "Plasma", "typeId": "d9da-56f2-8362-c7d8"}
+                        ]
+                      },
+                      {
+                        "name": "Plasma Annihilator - Supercharge",
+                        "id": "7271-341f-9913-244e",
+                        "hidden": false,
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {"name": "Range", "$text": "72\"", "typeId": "9896-9419-16a1-92fc"},
+                          {"name": "A", "$text": "2D6+6", "typeId": "3bb-c35f-f54-fb08"},
+                          {"name": "BS", "$text": "2+", "typeId": "94d-8a98-cf90-183e"},
+                          {"name": "S", "$text": "12", "typeId": "2229-f494-25db-c5d3"},
+                          {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
+                          {"name": "D", "$text": "8", "typeId": "a354-c1c8-a745-f9e3"},
+                          {"name": "Keywords", "$text": "Blast 1, Hazardous", "typeId": "7f1b-8591-2fcf-d01c"},
+                          {"name": "Weapon Type", "$text": "Plasma", "typeId": "d9da-56f2-8362-c7d8"}
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Inferno Guns",
+                    "id": "44c5-2a40-48c3-ed0a",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "infoLinks": [{"name": "Torrent", "id": "2204-5edd-2e04-d7de", "hidden": false, "targetId": "5edf-d619-23e0-9b56", "type": "rule"}],
+                    "profiles": [
+                      {
+                        "name": "Inferno Guns",
+                        "id": "bf30-ee2a-4479-56d4",
+                        "hidden": false,
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {"name": "Range", "$text": "24\"", "typeId": "9896-9419-16a1-92fc"},
+                          {"name": "A", "$text": "3D6", "typeId": "3bb-c35f-f54-fb08"},
+                          {"name": "BS", "$text": "-", "typeId": "94d-8a98-cf90-183e"},
+                          {"name": "S", "$text": "7", "typeId": "2229-f494-25db-c5d3"},
+                          {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
+                          {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
+                          {"name": "Keywords", "$text": "Torrent", "typeId": "7f1b-8591-2fcf-d01c"},
+                          {"name": "Weapon Type", "$text": "Flame", "typeId": "d9da-56f2-8362-c7d8"}
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Gatling Blaster",
+                    "id": "a972-4b09-c77b-4024",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "infoLinks": [{"name": "Sustained Hits", "id": "b32f-d410-2b5c-9efe", "hidden": false, "targetId": "1897-c22c-9597-12b1", "type": "rule"}],
+                    "profiles": [
+                      {
+                        "name": "Gatling Blaster",
+                        "id": "6f79-1ad4-95a2-8d08",
+                        "hidden": false,
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {"name": "Range", "$text": "72\"", "typeId": "9896-9419-16a1-92fc"},
+                          {"name": "A", "$text": "12", "typeId": "3bb-c35f-f54-fb08"},
+                          {"name": "BS", "$text": "2+", "typeId": "94d-8a98-cf90-183e"},
+                          {"name": "S", "$text": "8", "typeId": "2229-f494-25db-c5d3"},
+                          {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
+                          {"name": "D", "$text": "3", "typeId": "a354-c1c8-a745-f9e3"},
+                          {"name": "Keywords", "$text": "Sustained Hits 1", "typeId": "7f1b-8591-2fcf-d01c"},
+                          {"name": "Weapon Type", "$text": "", "typeId": "d9da-56f2-8362-c7d8"}
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Melta Cannon",
+                    "id": "6f29-b543-ceef-40b5",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "infoLinks": [
+                      {"name": "Melta", "id": "f610-c3ea-4956-1997", "hidden": false, "targetId": "7cdb-fb99-44a9-8849", "type": "rule"},
+                      {"name": "Blast", "id": "e249-e506-07cc-a84e", "hidden": false, "targetId": "6c1f-1cf7-ff25-c99e", "type": "rule"}
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Melta Cannon",
+                        "id": "8d23-d5dd-1d4f-598a",
+                        "hidden": false,
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {"name": "Range", "$text": "48\"", "typeId": "9896-9419-16a1-92fc"},
+                          {"name": "A", "$text": "D6+2", "typeId": "3bb-c35f-f54-fb08"},
+                          {"name": "BS", "$text": "2+", "typeId": "94d-8a98-cf90-183e"},
+                          {"name": "S", "$text": "13", "typeId": "2229-f494-25db-c5d3"},
+                          {"name": "AP", "$text": "-4", "typeId": "9ead-8a10-520-de15"},
+                          {"name": "D", "$text": "6", "typeId": "a354-c1c8-a745-f9e3"},
+                          {"name": "Keywords", "$text": "Blast 1, Melta 4", "typeId": "7f1b-8591-2fcf-d01c"},
+                          {"name": "Weapon Type", "$text": "Melta", "typeId": "d9da-56f2-8362-c7d8"}
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Quake Cannon",
+                    "id": "9348-da12-47b8-0abb",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "infoLinks": [
+                      {"name": "Ignores Cover", "id": "b6dc-756c-5dd7-61ff", "hidden": false, "targetId": "4640-43e7-30b-215a", "type": "rule"},
+                      {"name": "Blast", "id": "a0fe-ebec-50d3-bf71", "hidden": false, "targetId": "6c1f-1cf7-ff25-c99e", "type": "rule"}
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Quake Cannon",
+                        "id": "6595-13f9-54e9-e8d6",
+                        "hidden": false,
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {"name": "Range", "$text": "72\"", "typeId": "9896-9419-16a1-92fc"},
+                          {"name": "A", "$text": "D6+6", "typeId": "3bb-c35f-f54-fb08"},
+                          {"name": "BS", "$text": "2+", "typeId": "94d-8a98-cf90-183e"},
+                          {"name": "S", "$text": "16", "typeId": "2229-f494-25db-c5d3"},
+                          {"name": "AP", "$text": "-4", "typeId": "9ead-8a10-520-de15"},
+                          {"name": "D", "$text": "4", "typeId": "a354-c1c8-a745-f9e3"},
+                          {"name": "Keywords", "$text": "Blast 1, Ignores Cover", "typeId": "7f1b-8591-2fcf-d01c"},
+                          {"name": "Weapon Type", "$text": "Ordanence", "typeId": "d9da-56f2-8362-c7d8"}
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Apocalypse Missile Launchers",
+                    "id": "ae02-c6ef-ae0e-2fb6",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "infoLinks": [
+                      {"name": "Indirect Fire", "id": "87d1-af6f-534a-a933", "hidden": false, "targetId": "4ddd-4e29-acdd-5e6d", "type": "rule"},
+                      {"name": "Blast", "id": "afe3-b102-fef6-64d6", "hidden": false, "targetId": "6c1f-1cf7-ff25-c99e", "type": "rule"}
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Apocalypse Missile Launchers",
+                        "id": "f04a-81d7-b55a-e5c1",
+                        "hidden": false,
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {"name": "Range", "$text": "200\"", "typeId": "9896-9419-16a1-92fc"},
+                          {"name": "A", "$text": "20", "typeId": "3bb-c35f-f54-fb08"},
+                          {"name": "BS", "$text": "2+", "typeId": "94d-8a98-cf90-183e"},
+                          {"name": "S", "$text": "8", "typeId": "2229-f494-25db-c5d3"},
+                          {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
+                          {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
+                          {"name": "Keywords", "$text": "`Blast 1, Indirect Fire", "typeId": "7f1b-8591-2fcf-d01c"},
+                          {"name": "Weapon Type", "$text": "Missile", "typeId": "d9da-56f2-8362-c7d8"}
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Vortex Missile Launchers",
+                    "id": "9595-676d-5bf9-08e0",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "infoLinks": [{"name": "Blast", "id": "1991-a9ad-244e-b92b", "hidden": false, "targetId": "6c1f-1cf7-ff25-c99e", "type": "rule"}],
+                    "profiles": [
+                      {
+                        "name": "Vortex Missile Launchers",
+                        "id": "9ce5-9645-687d-f664",
+                        "hidden": false,
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {"name": "Range", "$text": "N/A", "typeId": "9896-9419-16a1-92fc"},
+                          {"name": "A", "$text": "3D6", "typeId": "3bb-c35f-f54-fb08"},
+                          {"name": "BS", "$text": "2+", "typeId": "94d-8a98-cf90-183e"},
+                          {"name": "S", "$text": "24", "typeId": "2229-f494-25db-c5d3"},
+                          {"name": "AP", "$text": "-6", "typeId": "9ead-8a10-520-de15"},
+                          {"name": "D", "$text": "4", "typeId": "a354-c1c8-a745-f9e3"},
+                          {"name": "Keywords", "$text": "Blast 1, Vortex Warhead", "typeId": "7f1b-8591-2fcf-d01c"},
+                          {"name": "Weapon Type", "$text": "Destroyer", "typeId": "d9da-56f2-8362-c7d8"}
+                        ]
+                      },
+                      {
+                        "name": "Vortex Missile Launchers",
+                        "id": "8875-af8c-26aa-6e1f",
+                        "hidden": false,
+                        "typeId": "9cc3-6d83-4dd3-9b64",
+                        "typeName": "Abilities",
+                        "characteristics": [
+                          {
+                            "name": "Description",
+                            "$text": "In your Shooting phase, each time this model is selected to shoot, if it has not shot with its **Vortex Missile Launchers** this battle, you can do one of the following in addition to resolving this model’s ranged attacks:\nDesignate Target: If this model does not have a Deathstrike Target marker on the battlefield, place a unique **Vortex Missile** Target marker for this model anywhere on the battlefield.\nAdjust Target: If this model has a **Vortex Missile** Target marker on the battlefield, move that marker to anywhere else on the battlefield.",
+                            "typeId": "9b8f-694b-e5e-b573"
+                          }
+                        ]
+                      }
+                    ],
+                    "rules": [
+                      {
+                        "name": "Vortex Warhead",
+                        "id": "50d6-722d-fc4a-13da",
+                        "description": "The bearer can only shoot with this weapon in your Shooting phase, and only if it Remained Stationary this turn and you did not use its **Vortex Missile Launcher** ability to Designate Target or Adjust Target this phase. When the bearer shoots with this weapon, do not select a target. Instead, resolve this weapon’s attacks, rolling for each unit within 9\" of the centre of its **Vortex Missile** Target marker individually.",
+                        "hidden": false
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
